@@ -35,6 +35,24 @@
       "duration": "106 min"
     },
     {
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
+      "year": "2026",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
+      "type": "movie",
+      "duration": "173 min"
+    },
+    {
       "title": "Los Juegos del Hambre: Amanecer en la cosecha",
       "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "rating": 7.31,
@@ -69,24 +87,6 @@
       "tmdbId": "1458300",
       "type": "movie",
       "duration": "128 min"
-    },
-    {
-      "title": "Hechizo: Bienvenidos a Hexe",
-      "synopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-      "rating": 5.5,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Fantasía",
-        "Familia"
-      ],
-      "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Henry Winkler",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "slug": "hechizo-bienvenidos-a-hexe",
-      "tmdbId": "1538497",
-      "type": "movie",
-      "duration": "103 min"
     },
     {
       "title": "El camino del pequeño guerrero",
@@ -125,19 +125,20 @@
       "type": "series"
     },
     {
-      "title": "Las esposas cazadoras",
-      "synopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
-      "rating": 6.97,
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.53,
       "year": "2025",
       "genres": [
+        "Crimen",
         "Drama",
         "Misterio"
       ],
-      "cast": "Brittany Snow, Malin Akerman, Dermot Mulroney, Jaime Ray Newman, George Ferrier",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
-      "slug": "las-esposas-cazadoras",
-      "tmdbId": "244447",
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     },
     {
@@ -159,20 +160,19 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.53,
+      "title": "Las esposas cazadoras",
+      "synopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
+      "rating": 6.97,
       "year": "2025",
       "genres": [
-        "Crimen",
         "Drama",
         "Misterio"
       ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
+      "cast": "Brittany Snow, Malin Akerman, Dermot Mulroney, Jaime Ray Newman, George Ferrier",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
+      "slug": "las-esposas-cazadoras",
+      "tmdbId": "244447",
       "type": "series"
     },
     {
@@ -218,6 +218,22 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "The JLO Show",
+          "synopsis": "Tracing her journey from the Bronx to global icon, Jennifer Lopez delivers a production that is as intimate as it is spectacular, backed by a full orchestra, vocal ensemble, and 16 dancers. The show blends her most iconic hits with personal storytelling, featuring the artists and songs that influenced her. The result is a show that feels modern, nostalgic, and timeless.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Música"
+          ],
+          "cast": "Jennifer Lopez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
+          "slug": "the-jlo-show",
+          "tmdbId": "1773727",
+          "type": "movie",
+          "duration": "109 min"
+        },
         {
           "title": "Avatar: Fuego y ceniza",
           "synopsis": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
@@ -378,26 +394,6 @@
           "tmdbId": "1538497",
           "type": "movie",
           "duration": "103 min"
-        },
-        {
-          "title": "El secreto de los hermanos Grimm",
-          "synopsis": "Alemania, siglo XIX. Jake y Will Grimm son dos hermanos que se dedican a recorrer los pueblos embaucando a los pobres lugareños: primero les cuentan historias de maldiciones, espíritus y fantasmas que los acechan y después fingen salvarlos por medio de exorcismos y rituales varios. Pero, un día, llegan a un pueblo sobre el que pesa una maldición real, un pueblo situado cerca de un bosque encantado en el que recientemente han desaparecido varias niñas. Los Grimm tendrán entonces que demostrar su valentía y coraje para salvar al pueblo de una amenaza terrorífica.",
-          "rating": 5.88,
-          "year": "2005",
-          "genres": [
-            "Aventura",
-            "Fantasía",
-            "Acción",
-            "Comedia",
-            "Suspenso"
-          ],
-          "cast": "Matt Damon, Heath Ledger, Lena Headey, Peter Stormare, Monica Bellucci",
-          "posterUrl": "https://image.tmdb.org/t/p/original/AacjzP79CNGfoJ8GmXsChA7nOnb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/aDfGKWdtNHzDmnHkdDyXz7zoDuy.jpg",
-          "slug": "el-secreto-de-los-hermanos-grimm",
-          "tmdbId": "4442",
-          "type": "movie",
-          "duration": "118 min"
         }
       ]
     },
@@ -591,6 +587,104 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Expediente Linares",
+          "synopsis": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [],
+          "cast": "",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
+          "slug": "expediente-linares",
+          "tmdbId": "343835",
+          "type": "series"
+        },
+        {
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+          "rating": 7.3,
+          "year": "2023",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía",
+            "Drama",
+            "Familia"
+          ],
+          "cast": "Walker Scobell, Leah Sava Jeffries, Aryan Simhadri, Charlie Bushnell, Tamara Smart",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+          "slug": "percy-jackson-y-los-dioses-del-olimpo",
+          "tmdbId": "103540",
+          "type": "series"
+        },
+        {
+          "title": "Tulsa King",
+          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+          "rating": 8.32,
+          "year": "2022",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+          "slug": "tulsa-king",
+          "tmdbId": "153312",
+          "type": "series"
+        },
+        {
+          "title": "Dexter: Resurrección",
+          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+          "rating": 8.5,
+          "year": "2025",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+          "slug": "dexter-resurreccion",
+          "tmdbId": "259909",
+          "type": "series"
+        },
+        {
+          "title": "Sacrifice",
+          "synopsis": "The series follows Daniella Hernandez, a highly sought-after entertainment lawyer in Los Angeles, as she navigates the nefarious lives of her rich and famous clients while dealing with her own complicated personal life as a recovering alcoholic who compensates for her suppressed addiction with men and the adrenaline of defending the worst in the entertainment world against an over-zealous D.A. sworn to bring them all to justice. She is the classic conundrum of doing good for bad reasons and doing bad for good reasons.",
+          "rating": 7.4,
+          "year": "2021",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Paula Patton",
+          "posterUrl": "https://image.tmdb.org/t/p/original/wo272z8k2OBJu8j4vjxJovCEAcZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5tMQYIpLEnzzCtEybLY9LdSlqnP.jpg",
+          "slug": "sacrifice",
+          "tmdbId": "137948",
+          "type": "series"
+        },
+        {
+          "title": "Yellowjackets",
+          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
+          "rating": 7.4,
+          "year": "2021",
+          "genres": [
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+          "slug": "yellowjackets",
+          "tmdbId": "117488",
+          "type": "series"
+        },
+        {
           "title": "Strange: relatos de Junji Ito para noches en vela",
           "synopsis": "Las pesadillas de Junji Ito cobran vida en acción real, retorciendo vidas cotidianas en lo extraño, lo grotesco y lo inevitable.",
           "rating": 8,
@@ -651,104 +745,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
           "slug": "servicio-de-urgencias",
           "tmdbId": "338930",
-          "type": "series"
-        },
-        {
-          "title": "Las esposas cazadoras",
-          "synopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
-          "rating": 6.97,
-          "year": "2025",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Brittany Snow, Malin Akerman, Dermot Mulroney, Jaime Ray Newman, George Ferrier",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
-          "slug": "las-esposas-cazadoras",
-          "tmdbId": "244447",
-          "type": "series"
-        },
-        {
-          "title": "El secuestro de Toos van der Valk",
-          "synopsis": "Tras el secuestro en 1982 de la matriarca de un poderoso imperio hotelero neerlandés, su familia hará lo imposible para conseguir su rescate",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Lies Visschedijk, Frank Lammers, Gijs Blom, Victor Löw, Ronald Kalter",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
-          "slug": "el-secuestro-de-toos-van-der-valk",
-          "tmdbId": "302837",
-          "type": "series"
-        },
-        {
-          "title": "Verdades ocultas",
-          "synopsis": "Un librero en Tulsa (Arizona) se convierte en periodista de investigación para destapar la corrupción local. Cuando sus pesquisas dan con conexiones siniestras, tendrá que proteger tanto a su familia como a la verdad.",
-          "rating": 7,
-          "year": "2025",
-          "genres": [
-            "Comedia",
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Ethan Hawke, JD McPherson, Ethan Hawke",
-          "posterUrl": "https://image.tmdb.org/t/p/original/jgfHT7oLJtBDlRABiTTEp2AEret.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg",
-          "slug": "the-lowdown",
-          "tmdbId": "273247",
-          "type": "series"
-        },
-        {
-          "title": "Navidades filipinas",
-          "synopsis": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eALQmPitULqRLKi6QTI8IE3SUrA.jpg",
-          "slug": "navidades-filipinas",
-          "tmdbId": "313701",
-          "type": "series"
-        },
-        {
-          "title": "Sin senos sí hay paraíso",
-          "synopsis": "Catalina Manrique es hija de Doña Hilda y Albeiro y nació el día en que su madre se enteró que su hija mayor había sido asesinada. Hilda, destrozada por la muerte de su hija Catalina, la grande decidió que su segunda hija llevaría el mismo nombre. La infancia de Catalina, la pequeña estará marcada por el fantasma de su difunta hermana, ya que su madre y su padre harán todo lo posible para alejarla del entorno de mafiosos que acabaron con la vida de su primera hija. Catalina tendrá que desenterrar los dolorosos secretos de sus padres y soportar la maldad de La Diabla, quien tratará de convencerla de operarse los senos para ofrecerle su inocencia y virginidad a los narcos y políticos poderosos. Pero lo que muchos no saben es que Catalina tiene una personalidad desafiante y demostrará que sin senos sí hay paraíso.",
-          "rating": 7.58,
-          "year": "2016",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Carmen Villalobos, Carolina Gaitán, Fabián Ríos, Catherine Siachoque, Juan Pablo Urrego",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7lBJ6lOS0uQqsH13U9iMTikawQS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
-          "slug": "sin-senos-si-hay-paraiso",
-          "tmdbId": "67335",
-          "type": "series"
-        },
-        {
-          "title": "LOL: Last One Laughing Argentina",
-          "synopsis": "El experimento social encabezado por la icónica Susana Giménez buscará encontrar al próximo “10” de la comedia y coronar al primer ganador de LOL ARGENTINA. El que se ríe pierde, y el que logra aguantar hasta el final y provocar más risas de sus rivales será el ganador de la temporada.",
-          "rating": 4.8,
-          "year": "2023",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Marcelo Tinelli, Marti Benza, Darío Lopilato, Sebastián Almada, Mica Suárez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/jMq6SAdD3wIjCsfzSvQU682sPk9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/nz3QzQUij1MaiOMZBaoezdIsHsT.jpg",
-          "slug": "lol-last-one-laughing-argentina",
-          "tmdbId": "222598",
           "type": "series"
         }
       ]
