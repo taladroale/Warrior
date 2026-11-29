@@ -18,26 +18,9 @@
       "duration": "120 min"
     },
     {
-      "title": "Quasimodo, el alma de París",
-      "synopsis": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
-      "rating": 8.6,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky",
-      "posterUrl": "https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-      "slug": "quasimodo-el-alma-de-paris",
-      "tmdbId": "1480665",
-      "type": "movie",
-      "duration": "106 min"
-    },
-    {
       "title": "Clayface",
-      "synopsis": "Una criatura cambiante hecha de arcilla mágica acecha Ciudad Gótica, alternando entre villano y aliado de Batman. Varias figuras trágicas han asumido el manto de Cara de Barro a lo largo de los años.",
-      "rating": 7.42,
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.4,
       "year": "2026",
       "genres": [
         "Terror",
@@ -46,7 +29,7 @@
       ],
       "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
       "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/xSDoxv4pHvs4xZjvTb0Iqg1A6ro.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
       "slug": "clayface",
       "tmdbId": "1400940",
       "type": "movie",
@@ -69,6 +52,23 @@
       "tmdbId": "1300968",
       "type": "movie",
       "duration": "159 min"
+    },
+    {
+      "title": "Quasimodo, el alma de París",
+      "synopsis": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
+      "rating": 8.6,
+      "year": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky",
+      "posterUrl": "https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+      "slug": "quasimodo-el-alma-de-paris",
+      "tmdbId": "1480665",
+      "type": "movie",
+      "duration": "106 min"
     },
     {
       "title": "La Odisea",
@@ -128,7 +128,7 @@
     {
       "title": "El Señor de los Anillos: Los Anillos de Poder",
       "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-      "rating": 7.22,
+      "rating": 7.2,
       "year": "2022",
       "genres": [
         "Acción",
@@ -146,7 +146,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
+      "rating": 8.53,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -154,26 +154,10 @@
         "Misterio"
       ],
       "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Las esposas cazadoras",
-      "synopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
-      "rating": 6.97,
-      "year": "2025",
-      "genres": [
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Brittany Snow, Malin Akerman, Dermot Mulroney, Jaime Ray Newman, George Ferrier",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
-      "slug": "las-esposas-cazadoras",
-      "tmdbId": "244447",
       "type": "series"
     },
     {
@@ -191,6 +175,22 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "slug": "el-cuerpo",
       "tmdbId": "291507",
+      "type": "series"
+    },
+    {
+      "title": "Las esposas cazadoras",
+      "synopsis": "Sophie O'Neil se traslada al profundo este de Texas y sucumbe a los encantos de Margo, una socialité de la zona. Su vida pronto se ve consumida por la obsesión, la seducción y el asesinato",
+      "rating": 6.97,
+      "year": "2025",
+      "genres": [
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Brittany Snow, Malin Akerman, Dermot Mulroney, Jaime Ray Newman, George Ferrier",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1HaPE9JjSjwQpXunsq5otOA8Hdj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/6PerjrTmwTNiRcfn0SpjU8N9Nio.jpg",
+      "slug": "las-esposas-cazadoras",
+      "tmdbId": "244447",
       "type": "series"
     },
     {
@@ -220,76 +220,8 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
-          "title": "The JLO Show",
-          "synopsis": "Tracing her journey from the Bronx to global icon, Jennifer Lopez delivers a production that is as intimate as it is spectacular, backed by a full orchestra, vocal ensemble, and 16 dancers. The show blends her most iconic hits with personal storytelling, featuring the artists and songs that influenced her. The result is a show that feels modern, nostalgic, and timeless.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Música"
-          ],
-          "cast": "Jennifer Lopez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6uc4X6ytnytrZ9cWP9NI6mihqdb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/qBSWU70e99BH6t06DsNjzQovyyK.jpg",
-          "slug": "the-jlo-show",
-          "tmdbId": "1773727",
-          "type": "movie",
-          "duration": "109 min"
-        },
-        {
-          "title": "Avatar: Fuego y ceniza",
-          "synopsis": "Jake Sully y Neytiri enfrentan una nueva amenaza en Pandora: los Ash People, una tribu Na'vi violenta y sedienta de poder, liderada por la implacable Varang. Tras la devastadora guerra contra la RDA y la pérdida de su hijo mayor, la familia de Jake deberá luchar por su supervivencia y el futuro de Pandora en un conflicto que llevará a los personajes a sus límites emocionales y físicos. Con nuevos y antiguos aliados, esta épica visual y emocional redefine el destino de un mundo al borde del abismo.",
-          "rating": 7.64,
-          "year": "2025",
-          "genres": [
-            "Ciencia ficción",
-            "Aventura",
-            "Fantasía"
-          ],
-          "cast": "Sam Worthington, Zoe Saldaña, Sigourney Weaver, Stephen Lang, Oona Chaplin",
-          "posterUrl": "https://image.tmdb.org/t/p/original/4n1U0Mwn7djux6VKNYDRWPgS2x6.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/u8DU5fkLoM5tTRukzPC31oGPxaQ.jpg",
-          "slug": "avatar-fuego-y-ceniza",
-          "tmdbId": "83533",
-          "type": "movie",
-          "duration": "198 min"
-        },
-        {
-          "title": "Quasimodo, el alma de París",
-          "synopsis": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
-          "rating": 8.6,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Romance"
-          ],
-          "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky",
-          "posterUrl": "https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-          "slug": "quasimodo-el-alma-de-paris",
-          "tmdbId": "1480665",
-          "type": "movie",
-          "duration": "106 min"
-        },
-        {
-          "title": "Ghost World",
-          "synopsis": "Enid y Rebecca, dos rebeldes adolescentes amigas desde hace años, no saben cómo pasar el rato ahora que ya han acabado los estudios de secundaria. Pese a sus tímidos esfuerzos por encontrar trabajo, a menudo acaban deambulando por las calles, escrutando el comportamiento de la gente que les rodea. Atraídas por los personajes excéntricos, suelen mirar los anuncios personales del periódico local. Enid llama al autor del anuncio más lamentable, un hombre solitario de cuarenta años, coleccionista de discos, y le invita a una cita a ciegas. Ambas acudirán al restaurante convenido para espiarle y saber cómo es su vida...",
-          "rating": 7.08,
-          "year": "2001",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Thora Birch, Scarlett Johansson, Steve Buscemi, Brad Renfro, Illeana Douglas",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yYB8BzkNDvv9eQwdZNweeh0sQ7G.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6zIOO1NrTehQkDaNfvga4luSRQc.jpg",
-          "slug": "ghost-world",
-          "tmdbId": "1548",
-          "type": "movie",
-          "duration": "111 min"
-        },
-        {
-          "title": "Mickey: Solo en casa",
-          "synopsis": "Cuando la pandilla se deja en casa sin querer a Mickey y Pluto por Navidad, la pareja debe proteger su cena de Nochebuena de unos peludos ladrones. Mientras, Minnie y sus amigos vuelven corriendo a casa.",
+          "title": "Bob Esponja: Feliz Navidad, Sr. Plankton",
+          "synopsis": "Cuando Plankton toma el Polo Norte, Bob Esponja, Don Cangrejo y un grupo de inadaptados se unen para salvar la Navidad.",
           "rating": 0,
           "year": "2026",
           "genres": [
@@ -297,104 +229,166 @@
             "Familia",
             "Comedia"
           ],
-          "cast": "Bret Iwan, Kaitlyn Robrock, Tony Anselmo, Tress MacNeille, Bill Farmer",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yBPfZmi3Ou38aiZUxyzhPfhiquR.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg",
-          "slug": "mickey-solo-en-casa",
-          "tmdbId": "1715686",
+          "cast": "Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown, Mr. Lawrence",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sZiPj77l3AzazIuZSckzat2stpy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+          "slug": "bob-esponja-feliz-navidad-sr-plankton",
+          "tmdbId": "1723884",
           "type": "movie",
-          "duration": "27 min"
+          "duration": "45 min"
         },
         {
-          "title": "El bosque petrificado",
-          "synopsis": "Un grupo de gángsters llega a un bar de carretera en el famoso Bosque Petrificado de Arizona, con el propósito de tomar a los ocupantes como rehenes.",
-          "rating": 7.11,
-          "year": "1936",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Romance",
-            "Suspenso"
-          ],
-          "cast": "Leslie Howard, Bette Davis, Humphrey Bogart, Genevieve Tobin, Dick Foran",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xBhsr53yYROx22M9MNoHkYsCZkV.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/g0SCy0sGaJa381iDQRxqonCMTGN.jpg",
-          "slug": "el-bosque-petrificado",
-          "tmdbId": "17030",
-          "type": "movie",
-          "duration": "83 min"
-        },
-        {
-          "title": "Al rojo vivo",
-          "synopsis": "Cody Jarrett y su banda asaltan un tren que transporta 300.000 dólares, asesinan a los conductores y huyen con el dinero. Poco después, los agentes federales inician la persecución, convencidos de que él es el autor del asalto. Cody se entrega a la policía y es condenado a sólo dos años de prisión, ya que ha preparado una coartada perfecta. Sin embargo, los agentes del tesoro están convencidos de que fue el cerebro del asalto y le tienden una trampa.",
-          "rating": 7.65,
-          "year": "1949",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Suspenso"
-          ],
-          "cast": "James Cagney, Virginia Mayo, Edmond O'Brien, Margaret Wycherly, Steve Cochran",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ih5QqEMXE6UwrbGEjRFGIcGri83.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cap8458wFeRCJSKxL758dI82TRK.jpg",
-          "slug": "al-rojo-vivo",
-          "tmdbId": "15794",
-          "type": "movie",
-          "duration": "114 min"
-        },
-        {
-          "title": "La reina de África",
-          "synopsis": "Durante la Primera Guerra Mundial, un capitán de barco con tendencia a la bebida y una estirada misionera huyen de las tropas alemanas en una ruinosa embarcación y se ven obligados a remontar un peligroso río. Son, a primera vista, dos seres antagónicos, incompatibles, pero la convivencia y, sobre todo, las penalidades que tendrán que afrontar juntos para sobrevivir harán cambiar radicalmente su relación.",
-          "rating": 7.3,
-          "year": "1952",
-          "genres": [
-            "Aventura",
-            "Romance",
-            "Guerra",
-            "Drama"
-          ],
-          "cast": "Humphrey Bogart, Katharine Hepburn, Robert Morley, Peter Bull, Theodore Bikel",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kKFqbL0Sz26hwTXC792TybDlCdi.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wCJP24CYlsx632qYknoJkMRmvP7.jpg",
-          "slug": "la-reina-de-africa",
-          "tmdbId": "488",
-          "type": "movie",
-          "duration": "105 min"
-        },
-        {
-          "title": "Cuatro mujeres y un destino",
-          "synopsis": "Cuatro bellas mujeres que trabajan en un Saloon se ven obligadas a huir cuando una de ellas, Cody, dispara y mata a un cliente que estaba a punto de violar a Anita. Perseguidas por la justicia, deciden dirigirse al norte y hacerse cargo de unas tierras, propiedad de la dulce Elleen. Pero, cuando Cody decide retirar sus ahorros para poder empezar una nueva vida, el banco es atracado por una banda de forajidos, encabezada por un antiguo amante con el que tiene una cuenta pendiente.",
-          "rating": 5.3,
-          "year": "1994",
-          "genres": [
-            "Romance",
-            "Western"
-          ],
-          "cast": "Madeleine Stowe, Mary Stuart Masterson, Andie MacDowell, Drew Barrymore, James Russo",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vKSrV58p6Fcmn1Y2U2QURACkuFA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lliLm5qfg8lbTCMHSuZ2Dup5HCM.jpg",
-          "slug": "cuatro-mujeres-y-un-destino",
-          "tmdbId": "11853",
-          "type": "movie",
-          "duration": "99 min"
-        },
-        {
-          "title": "Hechizo: Bienvenidos a Hexe",
-          "synopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-          "rating": 5.5,
+          "title": "Las nuevas desventuras de Cliff Booth",
+          "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+          "rating": 7.91,
           "year": "2026",
           "genres": [
-            "Animación",
-            "Fantasía",
-            "Familia"
+            "Suspenso",
+            "Drama",
+            "Comedia"
           ],
-          "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Henry Winkler",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-          "slug": "hechizo-bienvenidos-a-hexe",
-          "tmdbId": "1538497",
+          "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
+          "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+          "slug": "las-nuevas-desventuras-de-cliff-booth",
+          "tmdbId": "1457866",
           "type": "movie",
-          "duration": "103 min"
+          "duration": "141 min"
+        },
+        {
+          "title": "Kickboxer",
+          "synopsis": "Cuando Tong Po, el sanguinario campeón de Kickboxing, deja paralítico a su hermano, Eric jura vengarse del hombre a quienes todos consideran invencible, aunque le cueste la vida.",
+          "rating": 6.8,
+          "year": "1989",
+          "genres": [
+            "Acción",
+            "Suspenso"
+          ],
+          "cast": "Jean-Claude Van Damme, Dennis Alexio, 陳國新, Haskell V. Anderson III, Rochelle Ashana",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tXSD8U5aVdGscQNcyY6C2ANVEuh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sl7hpSJR11FlfcewMJ6ihsbbAuJ.jpg",
+          "slug": "kickboxer",
+          "tmdbId": "10222",
+          "type": "movie",
+          "duration": "98 min"
+        },
+        {
+          "title": "Encuentro de Navidad",
+          "synopsis": "\"Mingle All the Way\" es una aplicación diseñada para encontrar acompañantes para eventos a personas muy ocupadas. Molly, fundadora de la aplicación, está decidida a demostrarle a su familia que esta es un éxito. Para ello, se registra y contacta con Jeff. Cuando se encuentran, se horrorizan al darse cuenta de que ya habían tenido dos desastrosos encuentros. Sin embargo, deciden asistir juntos a sus respectivos eventos navideños. A medida que la pareja se va acercando, descubren que tal vez su acuerdo comercial podría convertirse en algo más.",
+          "rating": 7.07,
+          "year": "2018",
+          "genres": [
+            "Romance",
+            "Comedia"
+          ],
+          "cast": "Jen Lilley, Brant Daugherty, Lindsay Wagner, Casey Manderson, Sandy Sidhu",
+          "posterUrl": "https://image.tmdb.org/t/p/original/k67n7URxnXZt9nn1s0XDmwkv040.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/nlc0Bw9RycIUwVB2fhm4F9mobBK.jpg",
+          "slug": "encuentro-de-navidad",
+          "tmdbId": "550022",
+          "type": "movie",
+          "duration": "120 min"
+        },
+        {
+          "title": "Homemade Christmas",
+          "synopsis": "Every year, Megan, an ambitious young woman uses the weeks leading up to Christmas to become the ultimate holiday freelance assistant for hire, helping with any Christmas related tasks for extra income. But when the opportunity arrives to save a Christmas party and dazzle her crush, she must choose between the man of her aspirations and Mr. Right.",
+          "rating": 5.8,
+          "year": "2020",
+          "genres": [
+            "Romance"
+          ],
+          "cast": "Michelle Argyris, Travis Nelson, Connor McMahon, Margarita Valderrama, Tiara Johnny",
+          "posterUrl": "https://image.tmdb.org/t/p/original/m0epYJ0AeltTYypaomExnip06Sx.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/7jZWs3r7lCyUFc0VB53D5ezi1vg.jpg",
+          "slug": "homemade-christmas",
+          "tmdbId": "744940",
+          "type": "movie",
+          "duration": "80 min"
+        },
+        {
+          "title": "Clayface",
+          "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+          "rating": 7.4,
+          "year": "2026",
+          "genres": [
+            "Terror",
+            "Suspenso",
+            "Ciencia ficción"
+          ],
+          "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+          "slug": "clayface",
+          "tmdbId": "1400940",
+          "type": "movie",
+          "duration": "109 min"
+        },
+        {
+          "title": "El niño",
+          "synopsis": "El 23 de octubre de 1980, una gigantesca explosión de gas mató a 50 niños y 3 adultos en el colegio público de Ortuella, Vizcaya. Este suceso, que conmocionó al pueblo vasco y a toda España, afectó y cambió las vidas de muchas familias. Como la de Nicasio, un octogenario que acostumbra a subir los jueves al cementerio de Ortuella para visitar la tumba de su nieto, uno de los muchos niños que fallecieron en aquella tragedia.",
+          "rating": 7.5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Belén Cuesta, Karra Elejalde, Pep Ambròs, Raquel Ferri, Joan Solé Martí",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/kkierrbus8z4QpsexmSg8QSKqak.jpg",
+          "slug": "el-nino-1506401",
+          "tmdbId": "1506401",
+          "type": "movie",
+          "duration": "106 min"
+        },
+        {
+          "title": "La ventana abierta",
+          "synopsis": "Cuando Rubén llega hasta un remoto pueblo costero andaluz arrastrado por el viento del levante y por el recuerdo de Merche, la mujer con la que ha construido una relación online durante meses, se topa con un paisaje hostil: puertas cerradas, miradas esquivas… y una única ventana abierta. Y detrás de esa ventana solo encuentra a Vera, la hija adolescente de su pareja. Cuanto más habla con ella, más resquebrajado aparece el mundo que Merche le había construido. Entonces, Rubén empieza a sospechar que lo más desconcertante no es la ausencia de Merche… sino todo lo que él creía saber sobre ella.",
+          "rating": 5.8,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Suspenso"
+          ],
+          "cast": "Unax Ugalde, Adriana Camarena, Mara Guil, Alberto López, Adriana Espina",
+          "posterUrl": "https://image.tmdb.org/t/p/original/hUpdCaO4fB21E1k23tUusOkYwiq.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/zcWbH0lZUG9StJcK279CUH4Ws8V.jpg",
+          "slug": "la-ventana-abierta",
+          "tmdbId": "1728647",
+          "type": "movie"
+        },
+        {
+          "title": "Entre mujeres",
+          "synopsis": "Destrozado por la ruptura con su novia Sophia (Elena Anaya), Carter Webb (Adam Brody), un aspirante a escritor, abandona Los Ángeles para irse a vivir con su abuela (Olympia Dukakis) a un suburbio de Detroit. Aunque intenta aislarse para poder escribir, conocerá a sus vecinas las Hardwicke: una familia compuesta por mujeres: Sarah (Meg Ryan) y sus dos hijas: Lucy (Kristen Stewart) y Paige (Makenzie Vega), una precoz niña de once años. Gracias a la relación con su abuela y con estas mujeres, Carter empieza a vislumbrar que lo que le parecía un final no es más que el comienzo de su aventura vital.",
+          "rating": 5.9,
+          "year": "2007",
+          "genres": [
+            "Romance",
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Adam Brody, Meg Ryan, Kristen Stewart, Olympia Dukakis, Makenzie Vega",
+          "posterUrl": "https://image.tmdb.org/t/p/original/3FkkMwxlN9ZTnLth0kxDRg1uKoO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dUEFKK9iUIjadCVLVBaP0azpLce.jpg",
+          "slug": "entre-mujeres",
+          "tmdbId": "13067",
+          "type": "movie",
+          "duration": "97 min"
+        },
+        {
+          "title": "They (Ellos)",
+          "synopsis": "Al principio, Julia (Laura Regan) no se toma en serio las continuas elucubraciones de su amigo Billy (Jon Abrahams) sobre las horribles pesadillas que tenían de niños al tiempo que le recomienda que tenga cuidado con \"Ellos\". Pero a Julia, que es una chica inteligente, lo único que le interesa es su atractivo novio Paul (Marc Blucas) y acabar sus estudios. Cuando empieza a tener pesadillas y a ver extrañas formas entre las sombras, lo achaca a un pasajero retorno de sus miedos infantiles. Mientras tanto, dos amigos de Billy, Sam (Ethan Embry) y Terry (Dagmara Dominczyk), empiezan a creer que las aprensiones de Billy están fundamentadas y no consiguen alejar la sensación de que algo horrible va a ocurrir. De pronto, los monstruos que aterrorizan a Billy se hacen reales, y Julia, preocupada, habla de sus terribles visiones. A partir de ese momento, todos, incluido Paul, empiezan a sospechar que está loca.",
+          "rating": 5,
+          "year": "2002",
+          "genres": [
+            "Terror",
+            "Suspenso"
+          ],
+          "cast": "Laura Regan, Marc Blucas, Ethan Embry, Jon Abrahams, Dagmara Dominczyk",
+          "posterUrl": "https://image.tmdb.org/t/p/original/98B2Dtx4eMrKl0UfRxUpXAuePam.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/cmR0FQlL2JTe0b8Gq1kFjtG8IEv.jpg",
+          "slug": "they-ellos",
+          "tmdbId": "16028",
+          "type": "movie",
+          "duration": "90 min"
         }
       ]
     },
@@ -453,6 +447,24 @@
           "tmdbId": "1773727",
           "type": "movie",
           "duration": "109 min"
+        },
+        {
+          "title": "Bob Esponja: Feliz Navidad, Sr. Plankton",
+          "synopsis": "Cuando Plankton toma el Polo Norte, Bob Esponja, Don Cangrejo y un grupo de inadaptados se unen para salvar la Navidad.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Familia",
+            "Comedia"
+          ],
+          "cast": "Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown, Mr. Lawrence",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sZiPj77l3AzazIuZSckzat2stpy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/at3ipqB0F1ES2viO6sdH97RO9Kq.jpg",
+          "slug": "bob-esponja-feliz-navidad-sr-plankton",
+          "tmdbId": "1723884",
+          "type": "movie",
+          "duration": "45 min"
         },
         {
           "title": "Hershey",
@@ -525,6 +537,24 @@
           "duration": "87 min"
         },
         {
+          "title": "Las nuevas desventuras de Cliff Booth",
+          "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+          "rating": 7.91,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
+          "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+          "slug": "las-nuevas-desventuras-de-cliff-booth",
+          "tmdbId": "1457866",
+          "type": "movie",
+          "duration": "141 min"
+        },
+        {
           "title": "Bronca Navidad",
           "synopsis": "Dos editores rivales, Ryan Michell y Hannah Hendricks, se quedan tirados por una nevada navideña y se ven obligados a alquilar un coche para viajar a Nueva York, donde podrán salvar su carrera. Conforme se acumulan los percances en carretera y los desvíos hacia pueblecitos, el espíritu navideño consigue que su gran rivalidad se convierta en algo inesperado.",
           "rating": 7.11,
@@ -540,41 +570,6 @@
           "tmdbId": "1611767",
           "type": "movie",
           "duration": "110 min"
-        },
-        {
-          "title": "Ahora los suegros son ellos",
-          "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-          "rating": 6.8,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Romance"
-          ],
-          "cast": "Robert De Niro, Ben Stiller, Ariana Grande, Skyler Gisondo, Owen Wilson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/iU2XxFhMxC5Z2gOPASkRmtuDjJQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-          "slug": "ahora-los-suegros-son-ellos",
-          "tmdbId": "1400336",
-          "type": "movie",
-          "duration": "105 min"
-        },
-        {
-          "title": "Perfectos mentirosos",
-          "synopsis": "Bienvenidos a Tagus, donde el poder, el privilegio y los secretos mortales se esconden tras fachadas perfectas. Jude Derry llega a esta exclusiva universidad con una misión oculta: infiltrarse en el círculo de los hermanos Cash para descubrir la verdad sobre la muerte de su hermano. Los tres herederos del imperio familiar, Aegan, el carismático y calculador primogénito, Adrik, el enigmático y misterioso hermano mediano, y Alex, el rebelde e impredecible hermano pequeño, dominan Tagus con un magnetismo al que nadie puede resistirse. Lo que comienza como una venganza personal se transforma en un peligroso triángulo de seducción, atracción prohibida y mentiras cuando Jude queda envuelta en la compleja dinámica familiar de los Cash. Con cada pista que descubre, se acerca más a una verdad que podría no solo destruir a la poderosa familia… sino también desvelar secretos que quizás ella misma no está preparada para enfrentar.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Romance",
-            "Suspenso"
-          ],
-          "cast": "Irene Balmes, Gleb Abrosimov, Pau Simon, Pablo Scapigliati, Asier Etxeandia",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1amYmUeoBi23kGcR2pWQclEzXk2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/OiXyM1w9NxdV450GpV92B0YPMj.jpg",
-          "slug": "perfectos-mentirosos",
-          "tmdbId": "1568060",
-          "type": "movie",
-          "duration": "103 min"
         }
       ]
     }
@@ -585,6 +580,60 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "The Chosen (Los elegidos)",
+          "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+          "rating": 8.9,
+          "year": "2019",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Familia",
+            "Drama"
+          ],
+          "cast": "Elizabeth Tabish",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+          "slug": "the-chosen-los-elegidos",
+          "tmdbId": "85077",
+          "type": "series"
+        },
+        {
+          "title": "100 días de engaño",
+          "synopsis": "La carterista más consumada de Gyeongseong anhela la libertad. Para lograrla, se infiltra en el Gobierno colonial japonés para robar secretos… y se enamora del hijo de su objetivo.",
+          "rating": 9,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Drama"
+          ],
+          "cast": "김유정, Jinyoung, 김현주, 이무생, 진선규",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zOSAKuyQfj3HmnvH4HU6GLu9cU8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+          "slug": "100-dias-de-engano",
+          "tmdbId": "293607",
+          "type": "series"
+        },
+        {
+          "title": "Dragon Ball Super: Beerus",
+          "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
+          "rating": 9.6,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Masako Nozawa, Ryo Horikawa, Naoko Watanabe, Unsho Ishizuka, Koichi Yamadera",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+          "slug": "dragon-ball-super-beerus",
+          "tmdbId": "312359",
+          "type": "series"
+        },
         {
           "title": "Expediente Linares",
           "synopsis": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
@@ -638,7 +687,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.5,
+          "rating": 8.53,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -646,7 +695,7 @@
             "Misterio"
           ],
           "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lZyvtYfG6RMJm3B6sjfJvcTVtFw.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
           "slug": "dexter-resurreccion",
           "tmdbId": "259909",
@@ -697,53 +746,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/6Ofj5BNqmYgI3g2rbriv9gZoRLy.jpg",
           "slug": "strange-relatos-de-junji-ito-para-noches-en-vela",
           "tmdbId": "319990",
-          "type": "series"
-        },
-        {
-          "title": "De nueve a seis",
-          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
-          "rating": 6.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-          "slug": "de-nueve-a-seis",
-          "tmdbId": "310209",
-          "type": "series"
-        },
-        {
-          "title": "Mujeres Asesinas",
-          "synopsis": "Un grupo de mujeres con varios elementos en común. Sus vidas no fueron sencillas, ni serenas, ni felices. Lidiaron con parejas violentas, padres o madres manipuladores, jefes hostiles, situaciones de humillación e historias de venganza.",
-          "rating": 7.3,
-          "year": "2022",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ek71Mmm4QPDGwgp8ar1OWY75KG7.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/c5WSrPlM8q9c4skA8hfxhgX4h7L.jpg",
-          "slug": "mujeres-asesinas",
-          "tmdbId": "213834",
-          "type": "series"
-        },
-        {
-          "title": "Servicio de Urgencias",
-          "synopsis": "En unas Urgencias saturadas de Oslo, un entregado equipo de profesionales médicos lidia con problemas personales, presiones políticas y una arriesgada incorporación.",
-          "rating": 8.13,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Sara Khorami, Thorbjørn Harr, Jan Gunnar Røise, Silje Storstein, Oddgeir Thune",
-          "posterUrl": "https://image.tmdb.org/t/p/original/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7JBjCdmH8kddW41YoipVVwQJllm.jpg",
-          "slug": "servicio-de-urgencias",
-          "tmdbId": "338930",
           "type": "series"
         }
       ]
