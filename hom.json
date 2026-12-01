@@ -1,6 +1,40 @@
 {
   "movieHero": [
     {
+      "title": "Whalefall",
+      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
+      "rating": 6.58,
+      "year": "2026",
+      "genres": [
+        "Suspenso"
+      ],
+      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
+      "posterUrl": "https://image.tmdb.org/t/p/original/jmGVSLOrH9IxtcffbldrEHX4IfB.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/shW2jHkQLZVv4Fko2rJDqTGU0gx.jpg",
+      "slug": "whalefall",
+      "tmdbId": "1255833",
+      "type": "movie",
+      "duration": "106 min"
+    },
+    {
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.31,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "tmdbId": "1300968",
+      "type": "movie",
+      "duration": "159 min"
+    },
+    {
       "title": "Clayface",
       "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
       "rating": 7.4,
@@ -34,24 +68,6 @@
       "tmdbId": "1153576",
       "type": "movie",
       "duration": "120 min"
-    },
-    {
-      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
-      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.31,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
-      "tmdbId": "1300968",
-      "type": "movie",
-      "duration": "159 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -88,23 +104,6 @@
       "tmdbId": "1538497",
       "type": "movie",
       "duration": "103 min"
-    },
-    {
-      "title": "Quasimodo, el alma de París",
-      "synopsis": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
-      "rating": 8.6,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky",
-      "posterUrl": "https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-      "slug": "quasimodo-el-alma-de-paris",
-      "tmdbId": "1480665",
-      "type": "movie",
-      "duration": "106 min"
     }
   ],
   "seriesHero": [
@@ -218,6 +217,43 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "La niñera mágica",
+          "synopsis": "Los siete hermanos Brown, Simon, Tora, Eric, Lily, Christianna, Sebastian y la pequeña Aggy, posiblemente sean los niños más traviesos que jamás hayan existido. Cuidar de su prole y trabajar en la funeraria local es más de lo que puede hacer su pobre y agobiado padre.Todo el mundo le dice al Sr. Brown que necesita a una niñera. La familia Brown necesita un milagro, y llega Nanny McPhee, una niñera muy especial.",
+          "rating": 6.7,
+          "year": "2005",
+          "genres": [
+            "Fantasía",
+            "Comedia",
+            "Familia"
+          ],
+          "cast": "Emma Thompson, Colin Firth, Kelly Macdonald, Thomas Brodie-Sangster, Eliza Bennett",
+          "posterUrl": "https://image.tmdb.org/t/p/original/65oeFSIfvSuNi2g28slZaFJ8L86.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ijmKdhQQ86L18ZUywjHjM7h7YgO.jpg",
+          "slug": "la-ninera-magica",
+          "tmdbId": "11283",
+          "type": "movie",
+          "duration": "97 min"
+        },
+        {
+          "title": "Golpe en la pequeña China",
+          "synopsis": "Jack Burton es un camionero que, en una de sus paradas en el barrio de Chinatown, en San Francisco, le gana una gran cantidad de dinero a Wang Chi. Este le convence para que le lleve al aeropuerto a recoger a su prometida Miao Yin, tras lo cual le entregará el dinero que le debe. Cuando Miao Yin es secuestrada por unos gángsters chinos, Jack se verá envuelto en una gran aventura para rescatarla, entrando en un tenebroso mundo gobernado por Lo Pan, un mago de 2.000 años que gobierna sin piedad el mundo de los espíritus. Esquivando demonios y haciendo frente a temores incomprensibles, Jack lucha a su manera en los oscuros dominios de Lo Pan en una loca carrera para salvar a la chica.",
+          "rating": 7.21,
+          "year": "1986",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Comedia",
+            "Fantasía"
+          ],
+          "cast": "Kurt Russell, Kim Cattrall, Dennis Dun, James Hong, Victor Wong",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5uriF7cQQzfcgwWblJD80tIE7gu.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mAxA5ltgqNXLXlm7PO5XrWSo9U1.jpg",
+          "slug": "golpe-en-la-pequena-china",
+          "tmdbId": "6978",
+          "type": "movie",
+          "duration": "99 min"
+        },
         {
           "title": "Bob Esponja: Feliz Navidad, Sr. Plankton",
           "synopsis": "Cuando Plankton toma el Polo Norte, Bob Esponja, Don Cangrejo y un grupo de inadaptados se unen para salvar la Navidad.",
@@ -353,41 +389,6 @@
           "slug": "la-ventana-abierta",
           "tmdbId": "1728647",
           "type": "movie"
-        },
-        {
-          "title": "Entre mujeres",
-          "synopsis": "Destrozado por la ruptura con su novia Sophia (Elena Anaya), Carter Webb (Adam Brody), un aspirante a escritor, abandona Los Ángeles para irse a vivir con su abuela (Olympia Dukakis) a un suburbio de Detroit. Aunque intenta aislarse para poder escribir, conocerá a sus vecinas las Hardwicke: una familia compuesta por mujeres: Sarah (Meg Ryan) y sus dos hijas: Lucy (Kristen Stewart) y Paige (Makenzie Vega), una precoz niña de once años. Gracias a la relación con su abuela y con estas mujeres, Carter empieza a vislumbrar que lo que le parecía un final no es más que el comienzo de su aventura vital.",
-          "rating": 5.9,
-          "year": "2007",
-          "genres": [
-            "Romance",
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Adam Brody, Meg Ryan, Kristen Stewart, Olympia Dukakis, Makenzie Vega",
-          "posterUrl": "https://image.tmdb.org/t/p/original/3FkkMwxlN9ZTnLth0kxDRg1uKoO.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dUEFKK9iUIjadCVLVBaP0azpLce.jpg",
-          "slug": "entre-mujeres",
-          "tmdbId": "13067",
-          "type": "movie",
-          "duration": "97 min"
-        },
-        {
-          "title": "They (Ellos)",
-          "synopsis": "Al principio, Julia (Laura Regan) no se toma en serio las continuas elucubraciones de su amigo Billy (Jon Abrahams) sobre las horribles pesadillas que tenían de niños al tiempo que le recomienda que tenga cuidado con \"Ellos\". Pero a Julia, que es una chica inteligente, lo único que le interesa es su atractivo novio Paul (Marc Blucas) y acabar sus estudios. Cuando empieza a tener pesadillas y a ver extrañas formas entre las sombras, lo achaca a un pasajero retorno de sus miedos infantiles. Mientras tanto, dos amigos de Billy, Sam (Ethan Embry) y Terry (Dagmara Dominczyk), empiezan a creer que las aprensiones de Billy están fundamentadas y no consiguen alejar la sensación de que algo horrible va a ocurrir. De pronto, los monstruos que aterrorizan a Billy se hacen reales, y Julia, preocupada, habla de sus terribles visiones. A partir de ese momento, todos, incluido Paul, empiezan a sospechar que está loca.",
-          "rating": 5,
-          "year": "2002",
-          "genres": [
-            "Terror",
-            "Suspenso"
-          ],
-          "cast": "Laura Regan, Marc Blucas, Ethan Embry, Jon Abrahams, Dagmara Dominczyk",
-          "posterUrl": "https://image.tmdb.org/t/p/original/98B2Dtx4eMrKl0UfRxUpXAuePam.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cmR0FQlL2JTe0b8Gq1kFjtG8IEv.jpg",
-          "slug": "they-ellos",
-          "tmdbId": "16028",
-          "type": "movie",
-          "duration": "90 min"
         }
       ]
     },
@@ -580,6 +581,23 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "El instituto",
+          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
+          "rating": 7.48,
+          "year": "2025",
+          "genres": [
+            "Misterio",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+          "slug": "el-instituto",
+          "tmdbId": "253372",
+          "type": "series"
+        },
+        {
           "title": "La mesa final",
           "synopsis": "La Mesa: K-chef 2026 reúne a los mejores chefs coreanos para competir por el título de mejor chef. Chris K, misterioso y famosísimo chef, conocido como Kang Han, Song-yi, que quiere salvar su restaurante, Woo-jin, chef estrella perfeccionista, entre otros, se enfrentan en una feroz batalla culinaria. Más allá de la competición, encuentran consuelo en la comida y los unos en los otros.",
           "rating": 9,
@@ -597,7 +615,7 @@
         {
           "title": "The Chosen (Los elegidos)",
           "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-          "rating": 8.9,
+          "rating": 8.87,
           "year": "2019",
           "genres": [
             "Acción",
@@ -729,22 +747,6 @@
           "slug": "sacrifice",
           "tmdbId": "137948",
           "type": "series"
-        },
-        {
-          "title": "Yellowjackets",
-          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
-          "year": "2021",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-          "slug": "yellowjackets",
-          "tmdbId": "117488",
-          "type": "series"
         }
       ]
     },
@@ -831,7 +833,7 @@
         {
           "title": "Blade Runner 2099",
           "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-          "rating": 5.69,
+          "rating": 6.1,
           "year": "2026",
           "genres": [
             "Ciencia ficción",
