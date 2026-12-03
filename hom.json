@@ -1,38 +1,40 @@
 {
   "movieHero": [
     {
-      "title": "Whalefall",
-      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
-      "rating": 6.7,
+      "title": "En busca del saco mágico",
+      "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "rating": 5.9,
       "year": "2026",
       "genres": [
-        "Suspenso"
+        "Fantasía",
+        "Comedia",
+        "Familia",
+        "Acción"
       ],
-      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "slug": "whalefall",
-      "tmdbId": "1255833",
+      "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "slug": "en-busca-del-saco-magico",
+      "tmdbId": "1137888",
       "type": "movie",
-      "duration": "106 min"
+      "duration": "114 min"
     },
     {
-      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
-      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.31,
+      "title": "Atrapada en las vacaciones",
+      "synopsis": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+      "rating": 6,
       "year": "2026",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Romance",
+        "Comedia"
       ],
-      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
-      "tmdbId": "1300968",
+      "cast": "Maddie Ziegler, Rob Lowe, Graham Phillips, Elias Kacavas, Patton Oswalt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
+      "slug": "atrapada-en-las-vacaciones",
+      "tmdbId": "1588626",
       "type": "movie",
-      "duration": "159 min"
+      "duration": "107 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -53,39 +55,20 @@
       "duration": "145 min"
     },
     {
-      "title": "Clayface",
-      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "rating": 7.4,
+      "title": "Whalefall",
+      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
+      "rating": 6.7,
       "year": "2026",
       "genres": [
-        "Terror",
-        "Suspenso",
-        "Ciencia ficción"
+        "Suspenso"
       ],
-      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "slug": "clayface",
-      "tmdbId": "1400940",
+      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "slug": "whalefall",
+      "tmdbId": "1255833",
       "type": "movie",
-      "duration": "109 min"
-    },
-    {
-      "title": "Street Fighter",
-      "synopsis": "En 1993, los distanciados luchadores callejeros Ryu y Ken Masters se ven arrastrados de nuevo al combate cuando la misteriosa Chun-Li los recluta para el próximo Torneo World Warrior: un enfrentamiento brutal de puños, destino y furia. Sin embargo, tras esta gran batalla se esconde una conspiración mortal que los obliga a enfrentarse tanto entre sí como a los demonios de su pasado. Y si no lo logran... ¡será el fin de la partida!",
-      "rating": 6.26,
-      "year": "2026",
-      "genres": [
-        "Acción",
-        "Fantasía"
-      ],
-      "cast": "Andrew Koji, Noah Centineo, Callina Liang, David Dastmalchian, Andrew Schulz",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2kdEEUkbkJe08kTDMCUbBrZ71Aw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
-      "slug": "street-fighter-1153576",
-      "tmdbId": "1153576",
-      "type": "movie",
-      "duration": "120 min"
+      "duration": "106 min"
     },
     {
       "title": "La Odisea",
@@ -104,6 +87,24 @@
       "tmdbId": "1368337",
       "type": "movie",
       "duration": "173 min"
+    },
+    {
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.4,
+      "year": "2026",
+      "genres": [
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
+      ],
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
+      "type": "movie",
+      "duration": "109 min"
     }
   ],
   "seriesHero": [
@@ -125,9 +126,42 @@
       "type": "series"
     },
     {
+      "title": "Mono malo",
+      "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+      "rating": 7.2,
+      "year": "2024",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+      "posterUrl": "https://image.tmdb.org/t/p/original/jwyANqqtgm8JkzDhHXodF7vFhMt.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "slug": "mono-malo",
+      "tmdbId": "130853",
+      "type": "series"
+    },
+    {
+      "title": "El cuerpo",
+      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+      "rating": 7.9,
+      "year": "2026",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "slug": "el-cuerpo",
+      "tmdbId": "291507",
+      "type": "series"
+    },
+    {
       "title": "Blade Runner 2099",
       "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "rating": 6.16,
+      "rating": 6.2,
       "year": "2026",
       "genres": [
         "Ciencia ficción",
@@ -139,22 +173,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
       "slug": "blade-runner-2099",
       "tmdbId": "171802",
-      "type": "series"
-    },
-    {
-      "title": "Mono malo",
-      "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-      "rating": 7.3,
-      "year": "2024",
-      "genres": [
-        "Comedia",
-        "Crimen"
-      ],
-      "cast": "Vince Vaughn, L. Scott Caldwell, Rob Delaney, Meredith Hagner, Natalie Martinez",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1O9U18Qk11DQ57GBEQw79JC2kTh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yj8g84iczcJVg3zCxVGpfdEMMxg.jpg",
-      "slug": "mono-malo",
-      "tmdbId": "130853",
       "type": "series"
     },
     {
@@ -176,37 +194,20 @@
       "type": "series"
     },
     {
-      "title": "El cuerpo",
-      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "rating": 7.9,
+      "title": "100 días de engaño",
+      "synopsis": "La carterista más consumada de Gyeongseong anhela la libertad. Para lograrla, se infiltra en el Gobierno colonial japonés para robar secretos… y se enamora del hijo de su objetivo.",
+      "rating": 9,
       "year": "2026",
       "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
+        "Acción",
+        "Aventura",
+        "Drama"
       ],
-      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "slug": "el-cuerpo",
-      "tmdbId": "291507",
-      "type": "series"
-    },
-    {
-      "title": "Farsante",
-      "synopsis": "La serie sigue a Sonny, un adolescente que despierta en el hospital después de sufrir un accidente de coche y descubre que su madre, su única figura parental y su mejor amiga, parece haber sido sustituida por una impostora.",
-      "rating": 7.3,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Connie Britton, Sam Nivola, Grace Brennan, Maliq Johnson, Meera Syal",
-      "posterUrl": "https://image.tmdb.org/t/p/original/bTVmNxsVAKzZVx6nU2KEJ3ulHS.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "slug": "farsante",
-      "tmdbId": "275139",
+      "cast": "김유정, Jinyoung, 김현주, 이무생, 진선규",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zOSAKuyQfj3HmnvH4HU6GLu9cU8.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
+      "slug": "100-dias-de-engano",
+      "tmdbId": "293607",
       "type": "series"
     }
   ],
@@ -217,179 +218,180 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
-          "title": "On the Last Day of Christmas",
-          "synopsis": "Christmas Eve becomes a night of terror when demonic beings invade an apartment building and begin hunting everyone inside. Trapped with her teenage son Curtis, Sadie must battle alongside a group of survivors as their home is transformed into a nightmare. But as the night grows bloodier, they discover these creatures haven’t come by chance. They’re searching for something in particular and they’ll slaughter everyone in the building to find it.",
-          "rating": 2,
-          "year": "2026",
-          "genres": [
-            "Terror",
-            "Comedia"
-          ],
-          "cast": "Tanyell Waivers, Ellis Hobbs IV, David Jensen, Brandon Gilpin, Royce Johnson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1IfozMOp09BtUVLhEQ5wpaU6iig.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kUZnShj8I8wJW3KA6fBqBKNo8fO.jpg",
-          "slug": "on-the-last-day-of-christmas",
-          "tmdbId": "1828828",
-          "type": "movie",
-          "duration": "108 min"
-        },
-        {
-          "title": "El planeta del tesoro",
-          "synopsis": "Jim, un surfista solar, se enfrenta a una cacería intergaláctica de tesoros cuando cae en sus manos un legendario mapa que le llevará a buscar la fortuna más grande del Universo. A bordo de un espectacular 'galeón solar', Jim se convierte en el ayudante del cocinero del barco, John Silver -mitad hombre, mitad máquina-, que le enseña a ser un buen explorador del espacio.",
-          "rating": 7.58,
-          "year": "2002",
-          "genres": [
-            "Ciencia ficción",
-            "Aventura",
-            "Animación",
-            "Familia",
-            "Fantasía"
-          ],
-          "cast": "Joseph Gordon-Levitt, Brian Murray, Emma Thompson, David Hyde Pierce, Martin Short",
-          "posterUrl": "https://image.tmdb.org/t/p/original/cwwRIK1V1R6QQKromGi0OaJLD8l.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-          "slug": "el-planeta-del-tesoro",
-          "tmdbId": "9016",
-          "type": "movie",
-          "duration": "96 min"
-        },
-        {
-          "title": "Padre de familia: The Peter Clause",
-          "synopsis": "Brian descubre que el chocolate le da una voz angelical, pero le advierten que si come demasiado, morirá. Mientras tanto, Peter está devastado porque eligen a Cleveland para hacer de Papá Noel en su lugar.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Animación"
-          ],
-          "cast": "Seth MacFarlane, Alex Borstein, Seth Green, Mila Kunis, Mike Henry",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sacCcCWSpdSafOL95f7F8IwIjnW.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/m3x3TS4Oe2Q6lw9Fgyg4fY7ueex.jpg",
-          "slug": "padre-de-familia-the-peter-clause",
-          "tmdbId": "1827764",
-          "type": "movie",
-          "duration": "24 min"
-        },
-        {
-          "title": "El mito",
-          "synopsis": "En el 221 A.C. el primer emperador de China, Qin Shihuang, comenzó a edificar una tumba real pese a pretender ser inmortal. El mausoleo se finalizó en 37 años. La leyenda estableció que para asegurar el más absoluto secreto, todos cuantos trabajaron en el proyecto fueron enterrados en vida junto al emperador difunto. No hubo supervivientes. A lo largo de los siguientes 2.000 años, historiadores, buscadores de tumbas, y aventureros sin escrúpulos han estado buscando el tesoro real oculto en el interior. Pero nadie ha logrado localizar siquiera la entrada al mausoleo. Así, el tesoro del primer emperador, en el que se supone que está el célebre y legendario elixir de la juventud, permanece intacto.",
-          "rating": 6.4,
-          "year": "2005",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Comedia",
-            "Drama",
-            "Fantasía"
-          ],
-          "cast": "Jackie Chan, 김희선, 梁家輝, Mallika Sherawat, 邵兵",
-          "posterUrl": "https://image.tmdb.org/t/p/original/hFNwX6AxfWgsZEISJUtr6PxCEH9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xChyWmjDeEH8zOVi9dwVrtIJEfd.jpg",
-          "slug": "el-mito",
-          "tmdbId": "11653",
-          "type": "movie",
-          "duration": "118 min"
-        },
-        {
-          "title": "Rammbock",
-          "synopsis": "El film se centra en Michael, que llega a Berlín a visitar a su ex-novia Gabi cuando un terrible virus se empieza a propagar por la ciudad de manera vertiginosa, convirtiendo a las personas en maniacos homicidas sin control.",
-          "rating": 5.9,
-          "year": "2010",
-          "genres": [
-            "Terror",
-            "Suspenso"
-          ],
-          "cast": "Michael Fuith, Theo Trebs, Anka Graczyk, Emily Cox, Steffen Münster",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rZiQZSSgkUByHGpva5FsYo7Drzi.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/phEbxNAUCN5uPZ2X4Ui8qTRv6Eu.jpg",
-          "slug": "rammbock",
-          "tmdbId": "49901",
-          "type": "movie",
-          "duration": "63 min"
-        },
-        {
-          "title": "Whalefall",
-          "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
-          "rating": 6.7,
-          "year": "2026",
-          "genres": [
-            "Suspenso"
-          ],
-          "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-          "slug": "whalefall",
-          "tmdbId": "1255833",
-          "type": "movie",
-          "duration": "106 min"
-        },
-        {
-          "title": "The Scout",
-          "synopsis": "A location scout is tasked with finding the perfect interiors for a television pilot. She drives around New York City over the course of a single day, interacting with strangers and taking photos of their cozy apartments and eclectic shops while trying to satisfy the demands of her erratic employers.",
-          "rating": 0,
-          "year": "2026",
+          "title": "Un simple accidente",
+          "synopsis": "Un hombre conduce de noche con su esposa embarazada cuando atropella y mata a un perro, lo que le obliga a llevar el coche a un taller dirigido por un hombre que se parece al oficial que lo torturó en prisión.",
+          "rating": 7.15,
+          "year": "2025",
           "genres": [
             "Drama",
-            "Comedia"
+            "Suspenso",
+            "Crimen",
+            "Misterio"
           ],
-          "cast": "Mimi Davila, Rutanya Alda, Max Rosen, Otmara Marrero, Matt Barats",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6cKjHu5Jog6wb65leue376lgSqY.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ePQ5qND4Y2vfcOO7NN07GojnGCr.jpg",
-          "slug": "the-scout",
-          "tmdbId": "1403519",
-          "type": "movie",
-          "duration": "89 min"
-        },
-        {
-          "title": "Tyson Fury",
-          "synopsis": "Fue el campeón de los pesos pesados... hasta la vida lo dejó fuera de combate. En este documental, el célebre boxeador Tyson Fury cuenta su auge, caída y redención.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Documental",
-            "Drama"
-          ],
-          "cast": "Tyson Fury, Paris Fury, John Fury",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wAffyCmjFZOI3uvmVvpg7Lz8Yn5.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6bmg6cWBM6PzHM3ibeLDCNskABq.jpg",
-          "slug": "tyson-fury",
-          "tmdbId": "1811599",
+          "cast": "وحید مبصری, مریم افشاری, ابراهیم عزیزی, حدیث پاک‌باطن, مجید پناهی",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xEOFCfTqmee7nmuC2r4UEsMI39a.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+          "slug": "un-simple-accidente",
+          "tmdbId": "1456349",
           "type": "movie",
           "duration": "103 min"
         },
         {
-          "title": "Reporte de un asesino",
-          "synopsis": "La historia de un asesino en serie, Yeong-Hoon, que asesinó a 11 personas, ofreciendo una entrevista exclusiva a Seon-Joo, una reportera veterana desesperada por conseguir una gran exclusiva.",
-          "rating": 7.2,
-          "year": "2025",
+          "title": "En busca del saco mágico",
+          "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+          "rating": 5.9,
+          "year": "2026",
           "genres": [
-            "Drama",
-            "Suspenso"
+            "Fantasía",
+            "Comedia",
+            "Familia",
+            "Acción"
           ],
-          "cast": "Cho Yeo-jeong, 정성일, 황지아, 김태한, 최수임",
-          "posterUrl": "https://image.tmdb.org/t/p/original/pj9thZDvYYTXO7JeofXyg4EF0Rf.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/71AwUbnqsXrPHJBwHpfGEEawSqK.jpg",
-          "slug": "murderer-report",
-          "tmdbId": "1151766",
+          "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+          "slug": "en-busca-del-saco-magico",
+          "tmdbId": "1137888",
           "type": "movie",
-          "duration": "108 min"
+          "duration": "114 min"
         },
         {
-          "title": "Holiday Ever After: Un deseo de Navidad en Disney",
-          "synopsis": "Tras una desastrosa cita a ciegas, Lindsey y Philip se reencuentran en Walt Disney World Resort, donde un deseo navideño los hace pasar del \"jamás\" al \"para siempre\".",
-          "rating": 7.7,
+          "title": "Atrapada en las vacaciones",
+          "synopsis": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+          "rating": 6,
           "year": "2026",
           "genres": [
             "Romance",
             "Comedia"
           ],
-          "cast": "Lacey Chabert, Travis Van Winkle, Christy Carlson Romano, Richard Kind, Bryce Durfee",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-          "slug": "holiday-ever-after-un-deseo-de-navidad-en-disney",
-          "tmdbId": "1594516",
+          "cast": "Maddie Ziegler, Rob Lowe, Graham Phillips, Elias Kacavas, Patton Oswalt",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
+          "slug": "atrapada-en-las-vacaciones",
+          "tmdbId": "1588626",
           "type": "movie",
-          "duration": "85 min"
+          "duration": "107 min"
+        },
+        {
+          "title": "Dead Eyes",
+          "synopsis": "After the death of his sister, Sean and his friends venture into a remote forest to search for his missing father, only to uncover his dark secrets, where grief has become a bridge between the living and the dead.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "Rijen Laine, Ana Thu Nguyen, Charles Cottier, Alea O'Shea, Mischa Heywood",
+          "posterUrl": "https://image.tmdb.org/t/p/original/o7MYJveV146pg2HQbQuv2LFK09y.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tjnEZJUVP9aiDzANC3ZTUM2jCiD.jpg",
+          "slug": "dead-eyes",
+          "tmdbId": "1571900",
+          "type": "movie",
+          "duration": "81 min"
+        },
+        {
+          "title": "Vitória",
+          "synopsis": "Basada en una historia real, la película cuenta la historia de una mujer de 80 años que desmanteló ella sola una trama de narcotráfico en Copacabana.",
+          "rating": 7.8,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Fernanda Montenegro, Alan Rocha, Linn da Quebrada, Thawan Lucas, Ramon Francisco",
+          "posterUrl": "https://image.tmdb.org/t/p/original/pT1j9Y9bpyYKE3wFpARyNK4NdBe.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oMa31OjTXCqZoee4YhYv8enFFMH.jpg",
+          "slug": "vitoria",
+          "tmdbId": "1043808",
+          "type": "movie",
+          "duration": "112 min"
+        },
+        {
+          "title": "Víctimas del día",
+          "synopsis": "Elder y Daiane son una pareja en medio de una guerra urbana: mientras él lucha por sobrevivir, su primer hijo está a punto de nacer.",
+          "rating": 8.3,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Crimen",
+            "Suspenso"
+          ],
+          "cast": "Amaury Lorenzo, Jéssica Ellen, Belize Pombal, Grace Passô, Bete Mendes",
+          "posterUrl": "https://image.tmdb.org/t/p/original/AkNV3r4vobzovSaIbLI7P1VkNRS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/6ImfTFosCO4Z1iqJpOo1yk2Kmaz.jpg",
+          "slug": "victimas-del-dia",
+          "tmdbId": "1270339",
+          "type": "movie",
+          "duration": "77 min"
+        },
+        {
+          "title": "Margaret",
+          "synopsis": "Lisa, una estudiante neoyorquina de 17 años, está convencida de haber provocado, aunque involuntariamente, un accidente de tráfico que le ha costado la vida a una mujer. Se siente tan impotente y desolada que empieza a tratar con crueldad a su familia, amigos, profesores y, sobre todo, a sí misma. Y es que las circunstancias la han colocado frente a una verdad esencial: sus ideales de juventud no se corresponden con la realidad y las responsabilidades que implica el mundo adulto.",
+          "rating": 6.38,
+          "year": "2011",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Anna Paquin, J. Smith-Cameron, Mark Ruffalo, Jeannie Berlin, Jean Reno",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9dKkj4R9r2W1Td3aW4cGUxn8TPy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ugDpO1cu2RxL1URucxPLkT31KG3.jpg",
+          "slug": "margaret",
+          "tmdbId": "44754",
+          "type": "movie",
+          "duration": "150 min"
+        },
+        {
+          "title": "Confia: Sonho de Cria",
+          "synopsis": "Nando dreams of being a great Trap singer, but until his dream comes true, he makes deliveries for Lanchudo, a snack bar in Copacabana.",
+          "rating": 7.5,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Comedia",
+            "Romance",
+            "Música"
+          ],
+          "cast": "MC Cabelinho, Malía, Daniel Rocha, Rejane Faria, Amir Haddad",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6m5ryNvYBc4xZxZkPD4hJSJzQh8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/bpyzpbS2El4vKrz3NQEP0nO0ghi.jpg",
+          "slug": "confia-sonho-de-cria",
+          "tmdbId": "1303087",
+          "type": "movie",
+          "duration": "84 min"
+        },
+        {
+          "title": "Suburbios del alma",
+          "synopsis": "Mediado de los años '90, ciudad costera. Clara y Miguel son dos personas solas que se encuentran. Luis y Viviana son un matrimonio que lidia con su hijo adolescente, Marcos. Lorena es una joven ingenua. El mar y la arena serán testigos de cómo estas vidas comunes son entrelazadas por los hilos del destino que desnudan los más profundos rincones de su alma.",
+          "rating": 6,
+          "year": "2025",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Loren Acuña, Claudio Santorelli, Fabián Petroni, Marijo Galvan, Taiu Braver Iosovich",
+          "posterUrl": "https://image.tmdb.org/t/p/original/h0eGm77fOcZ2zdrMgo4Z7OBXK8z.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/k0V5k6VJV8V4bcmUeuEQElV1x0Y.jpg",
+          "slug": "suburbios-del-alma",
+          "tmdbId": "1386687",
+          "type": "movie",
+          "duration": "104 min"
+        },
+        {
+          "title": "Guardians of the Night",
+          "synopsis": "Cuenta la historia de Pasha, un joven que una noche rescata a una bella chica de una banda de extraños y poderosos atacantes. Entonces él descubrirá un mundo sobrenatural que vive con nosotros. Esto le llevará a ser contratado por la agencia responsable de mantener la paz entre el mundo humano y el sobrenatural.",
+          "rating": 4.65,
+          "year": "2016",
+          "genres": [
+            "Fantasía",
+            "Acción",
+            "Ciencia ficción",
+            "Suspenso"
+          ],
+          "cast": "Иван Янковский, Lyubov Aksyonova, Леонид Ярмольник, Михаил Евланов, Сабина Ахмедова",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sTaLYIoQJKbrLlh31iiZqAuKVdB.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gLQHmkqzIxYXM6JdGhG7OMVPNMR.jpg",
+          "slug": "guardians-of-the-night",
+          "tmdbId": "402193",
+          "type": "movie",
+          "duration": "97 min"
         }
       ]
     },
@@ -398,6 +400,42 @@
       "type": "movie",
       "seeMoreSlug": "estrenos",
       "items": [
+        {
+          "title": "Atrapada en las vacaciones",
+          "synopsis": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [
+            "Romance",
+            "Comedia"
+          ],
+          "cast": "Maddie Ziegler, Rob Lowe, Graham Phillips, Elias Kacavas, Patton Oswalt",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
+          "slug": "atrapada-en-las-vacaciones",
+          "tmdbId": "1588626",
+          "type": "movie",
+          "duration": "107 min"
+        },
+        {
+          "title": "En busca del saco mágico",
+          "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+          "rating": 5.9,
+          "year": "2026",
+          "genres": [
+            "Fantasía",
+            "Comedia",
+            "Familia",
+            "Acción"
+          ],
+          "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+          "slug": "en-busca-del-saco-magico",
+          "tmdbId": "1137888",
+          "type": "movie",
+          "duration": "114 min"
+        },
         {
           "title": "Padre de familia: The Peter Clause",
           "synopsis": "Brian descubre que el chocolate le da una voz angelical, pero le advierten que si come demasiado, morirá. Mientras tanto, Peter está devastado porque eligen a Cleveland para hacer de Papá Noel en su lugar.",
@@ -534,42 +572,6 @@
           "tmdbId": "1723884",
           "type": "movie",
           "duration": "45 min"
-        },
-        {
-          "title": "Hershey",
-          "synopsis": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
-          "rating": 8.8,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia",
-            "Romance"
-          ],
-          "cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-          "slug": "hershey",
-          "tmdbId": "1461490",
-          "type": "movie",
-          "duration": "110 min"
-        },
-        {
-          "title": "Hechizo: Bienvenidos a Hexe",
-          "synopsis": "Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-          "rating": 5.5,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Fantasía",
-            "Familia"
-          ],
-          "cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins, Henry Winkler",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zPaypaMulDEVhuTCN1hPN1Hg4DI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-          "slug": "hechizo-bienvenidos-a-hexe",
-          "tmdbId": "1538497",
-          "type": "movie",
-          "duration": "103 min"
         }
       ]
     }
@@ -580,6 +582,117 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "Mono malo",
+          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+          "rating": 7.2,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jwyANqqtgm8JkzDhHXodF7vFhMt.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+          "slug": "mono-malo",
+          "tmdbId": "130853",
+          "type": "series"
+        },
+        {
+          "title": "Collect & Praise",
+          "synopsis": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Druski, Mike Epps",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+          "slug": "collect-and-praise",
+          "tmdbId": "340862",
+          "type": "series"
+        },
+        {
+          "title": "Buscando a Wanda",
+          "synopsis": "Cuando desaparece su hija, los Klatt deciden tomar cartas en el asunto y urden un plan disparatado: espiar al vecindario. A medida que avanzan en esta operación de espionaje de poca monta, van desvelando asombrosos secretos.",
+          "rating": 6.6,
+          "year": "2024",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Oliver Lansley",
+          "posterUrl": "https://image.tmdb.org/t/p/original/p3T1XtOvwBVaeG5tpB4sfhikng9.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oWHbBNiTU2vhRSXh0iZ8E7YBUsj.jpg",
+          "slug": "buscando-a-wanda",
+          "tmdbId": "234310",
+          "type": "series"
+        },
+        {
+          "title": "Farsante",
+          "synopsis": "La serie sigue a Sonny, un adolescente que despierta en el hospital después de sufrir un accidente de coche y descubre que su madre, su única figura parental y su mejor amiga, parece haber sido sustituida por una impostora.",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Connie Britton, Sam Nivola, Grace Brennan, Maliq Johnson, Meera Syal",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bTVmNxsVAKzZVx6nU2KEJ3ulHS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+          "slug": "farsante",
+          "tmdbId": "275139",
+          "type": "series"
+        },
+        {
+          "title": "Sticks: Cracks del golf",
+          "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+          "rating": 7.4,
+          "year": "2025",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+          "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+          "slug": "sticks-cracks-del-golf",
+          "tmdbId": "248830",
+          "type": "series"
+        },
+        {
+          "title": "LOL buscando talento",
+          "synopsis": "En la primera temporada de LOL: Buscando Talento, todo es una sorpresa. Eugenio Derbez, Michelle Rodríguez, Capi Pérez y Adal Ramones viajan por México en busca de comediantes con el \"gen LOL\". Desde Monterrey hasta Mérida, los aspirantes se enfrentan a retos inesperados y pruebas extremas. Solo los mejores ganarán un lugar dentro de la Casa LOL, en una intensa competencia por conseguir más risas.",
+          "rating": 7.6,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Eugenio Derbez, Adal Ramones, Carlos 'Capi' Pérez, Michelle Rodríguez, Eugenio Derbez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/70l4rLm9JHMoVncvfizfL8OT5CS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dzcGdFuvkietovVYLuPxdRat2h0.jpg",
+          "slug": "lol-buscando-talento",
+          "tmdbId": "309714",
+          "type": "series"
+        },
+        {
+          "title": "Mírame así, el camino de Noa",
+          "synopsis": "Noa decide emprender un viaje a Argentina tras mantener una relación a distancia durante meses, con la intención de encontrarse con su novio. Sin embargo, ocurre un giro en sus planes cuando conoce a Tomy, un joven que intenta reconciliarse con su pasado y forjar una nueva vida lejos de la música, mientras Noa comienza un viaje de descubrimiento en busca de su identidad musical, enfrentándose a la presión de sus padres y su nueva realidad en Buenos Aires.",
+          "rating": 9,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Familia"
+          ],
+          "cast": "נועה קירל, Agustín Bernasconi, José Giménez-Zapiola, Kevsho, Carolina Domenech",
+          "posterUrl": "https://image.tmdb.org/t/p/original/kH1PdObeImeBO37yK35Vc1RH7Ws.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ir485FZlwSPuTIiw1KEZRlFjV3x.jpg",
+          "slug": "mirame-asi-el-camino-de-noa",
+          "tmdbId": "287556",
+          "type": "series"
+        },
         {
           "title": "Trinity",
           "synopsis": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
@@ -628,125 +741,6 @@
           "slug": "la-emperatriz-divorciada",
           "tmdbId": "279246",
           "type": "series"
-        },
-        {
-          "title": "El instituto",
-          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
-          "rating": 7.48,
-          "year": "2025",
-          "genres": [
-            "Misterio",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-          "slug": "el-instituto",
-          "tmdbId": "253372",
-          "type": "series"
-        },
-        {
-          "title": "La mesa final",
-          "synopsis": "La Mesa: K-chef 2026 reúne a los mejores chefs coreanos para competir por el título de mejor chef. Chris K, misterioso y famosísimo chef, conocido como Kang Han, Song-yi, que quiere salvar su restaurante, Woo-jin, chef estrella perfeccionista, entre otros, se enfrentan en una feroz batalla culinaria. Más allá de la competición, encuentran consuelo en la comida y los unos en los otros.",
-          "rating": 9,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Ahn Hyo Seop, 홍화연, 장률, 정유진, 장영남",
-          "posterUrl": "https://image.tmdb.org/t/p/original/v1VV1eSf5oE4hz6hf2W8niHlCmx.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg",
-          "slug": "la-mesa-final",
-          "tmdbId": "316702",
-          "type": "series"
-        },
-        {
-          "title": "The Chosen (Los elegidos)",
-          "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-          "rating": 8.9,
-          "year": "2019",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Familia",
-            "Drama"
-          ],
-          "cast": "Elizabeth Tabish",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-          "slug": "the-chosen-los-elegidos",
-          "tmdbId": "85077",
-          "type": "series"
-        },
-        {
-          "title": "100 días de engaño",
-          "synopsis": "La carterista más consumada de Gyeongseong anhela la libertad. Para lograrla, se infiltra en el Gobierno colonial japonés para robar secretos… y se enamora del hijo de su objetivo.",
-          "rating": 9,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Drama"
-          ],
-          "cast": "김유정, Jinyoung, 김현주, 이무생, 진선규",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zOSAKuyQfj3HmnvH4HU6GLu9cU8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
-          "slug": "100-dias-de-engano",
-          "tmdbId": "293607",
-          "type": "series"
-        },
-        {
-          "title": "Dragon Ball Super: Beerus",
-          "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
-          "rating": 9.6,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Acción",
-            "Aventura",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Masako Nozawa, Ryo Horikawa, Naoko Watanabe, Unsho Ishizuka, Koichi Yamadera",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-          "slug": "dragon-ball-super-beerus",
-          "tmdbId": "312359",
-          "type": "series"
-        },
-        {
-          "title": "Expediente Linares",
-          "synopsis": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
-          "slug": "expediente-linares",
-          "tmdbId": "343835",
-          "type": "series"
-        },
-        {
-          "title": "Percy Jackson y los dioses del Olimpo",
-          "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-          "rating": 7.3,
-          "year": "2023",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Ciencia ficción",
-            "Fantasía",
-            "Drama",
-            "Familia"
-          ],
-          "cast": "Walker Scobell, Leah Sava Jeffries, Aryan Simhadri, Charlie Bushnell, Tamara Smart",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-          "slug": "percy-jackson-y-los-dioses-del-olimpo",
-          "tmdbId": "103540",
-          "type": "series"
         }
       ]
     },
@@ -770,6 +764,21 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
           "slug": "trinity",
           "tmdbId": "294607",
+          "type": "series"
+        },
+        {
+          "title": "Collect & Praise",
+          "synopsis": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Druski, Mike Epps",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pezW0kNDntXW0kX6UPEG6wPNxIx.jpg",
+          "slug": "collect-and-praise",
+          "tmdbId": "340862",
           "type": "series"
         },
         {
@@ -865,7 +874,7 @@
         {
           "title": "Blade Runner 2099",
           "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-          "rating": 6.16,
+          "rating": 6.2,
           "year": "2026",
           "genres": [
             "Ciencia ficción",
@@ -894,21 +903,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/bn3UWOaVNFPXNOJhuL42W67CSKb.jpg",
           "slug": "los-juicios-de-karen-read",
           "tmdbId": "340615",
-          "type": "series"
-        },
-        {
-          "title": "Dig",
-          "synopsis": "Sigue la historia de cuatro mujeres que trabajan en una excavación arqueológica en Grecia. Cuando el equipo descubre un secreto enterrado hace mucho tiempo con el potencial de reescribir la historia, se ven envueltas en una peligrosa conspiración internacional.",
-          "rating": 7.1,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Amy Poehler, Hugh Laurie, Geraldine Viswanathan, Antonia Thomas, Fina Strazza",
-          "posterUrl": "https://image.tmdb.org/t/p/original/l44uAt5yfDOxJeiB0t3B6xNlbxu.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8onvZbxTmP3XpuzKfLsBSm3WXMg.jpg",
-          "slug": "dig",
-          "tmdbId": "290826",
           "type": "series"
         }
       ]
