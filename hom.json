@@ -18,25 +18,6 @@
       "duration": "94 min"
     },
     {
-      "title": "En busca del saco mágico",
-      "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-      "rating": 5.9,
-      "year": "2026",
-      "genres": [
-        "Fantasía",
-        "Comedia",
-        "Familia",
-        "Acción"
-      ],
-      "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-      "slug": "en-busca-del-saco-magico",
-      "tmdbId": "1137888",
-      "type": "movie",
-      "duration": "114 min"
-    },
-    {
       "title": "Clayface",
       "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
       "rating": 7.4,
@@ -55,22 +36,23 @@
       "duration": "109 min"
     },
     {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
+      "title": "En busca del saco mágico",
+      "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
+      "rating": 5.9,
       "year": "2026",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Fantasía",
+        "Comedia",
+        "Familia",
+        "Acción"
       ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
+      "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
+      "slug": "en-busca-del-saco-magico",
+      "tmdbId": "1137888",
       "type": "movie",
-      "duration": "145 min"
+      "duration": "114 min"
     },
     {
       "title": "La Odisea",
@@ -91,20 +73,40 @@
       "duration": "173 min"
     },
     {
-      "title": "Whalefall",
-      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
-      "rating": 6.7,
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
-        "Suspenso"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "slug": "whalefall",
-      "tmdbId": "1255833",
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
       "type": "movie",
-      "duration": "106 min"
+      "duration": "145 min"
+    },
+    {
+      "title": "El Diario De Greg en Navidad: Volando voy",
+      "synopsis": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
+      "rating": 0,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": "Jacob Isaac Peterson, Chris Diamantopoulos, Erica Cerra, Hunter Dillon, Jude Zarzaur",
+      "posterUrl": "https://image.tmdb.org/t/p/original/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
+      "slug": "el-diario-de-greg-en-navidad-volando-voy",
+      "tmdbId": "1519780",
+      "type": "movie",
+      "duration": "90 min"
     }
   ],
   "seriesHero": [
@@ -219,6 +221,149 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
+          "title": "Talento para matar",
+          "synopsis": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
+          "rating": 7.24,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+          "slug": "talento-para-matar",
+          "tmdbId": "1084409",
+          "type": "movie",
+          "duration": "106 min"
+        },
+        {
+          "title": "Super maderos",
+          "synopsis": "Cinco policiás del estado norteamericano de Vermont, nada reconocidos por sus superiores, crean situaciones de angustia entre los conductores de la autopista. Película escrita y protagonizada por un grupo de cómicos que se autodenomina como \"Broken Lizard\".",
+          "rating": 6.54,
+          "year": "2001",
+          "genres": [
+            "Comedia",
+            "Crimen",
+            "Misterio"
+          ],
+          "cast": "Kevin Heffernan, Steve Lemme, Erik Stolhanske, Brian Cox, Daniel von Bargen",
+          "posterUrl": "https://image.tmdb.org/t/p/original/kDGkofYyMGDTEc8zNV87Z8QGcJq.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/syJIWYB1L14wdIiiH9Q7pft4ga5.jpg",
+          "slug": "super-maderos",
+          "tmdbId": "39939",
+          "type": "movie",
+          "duration": "100 min"
+        },
+        {
+          "title": "Super Maderos 2",
+          "synopsis": "Cuando surge una disputa fronteriza entre los EE. UU. y Canadá, las Super Tropas tienen la tarea de establecer una estación de Patrulla de Carreteras en el área en disputa.",
+          "rating": 5.88,
+          "year": "2018",
+          "genres": [
+            "Comedia",
+            "Crimen",
+            "Misterio"
+          ],
+          "cast": "Kevin Heffernan, Steve Lemme, Erik Stolhanske, Lynda Carter, Emmanuelle Chriqui",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1mqhwGevNTpsH3Vag2Vdbp52LKC.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sMJqDtLCdv9nlgU8BCj4VFfyzAv.jpg",
+          "slug": "super-maderos-2",
+          "tmdbId": "50022",
+          "type": "movie",
+          "duration": "100 min"
+        },
+        {
+          "title": "The Ambush",
+          "synopsis": "Es el invierno de 2018, los hombres y mujeres del ejército de los EAU se despliegan para brindar ayuda. En la base de Mocha, los ánimos están altos ya que tres soldados emiratíes anticipan un regreso inminente a casa. Durante su última patrulla de rutina, los tres soldados, Ali, Bilal y Hindasi, son emboscados por militantes fuertemente armados en su ruta, a través de un estrecho cañón. Atrapados, heridos y fuera del alcance de la comunicación, los tres soldados se dan cuenta de la gravedad de su situación. Se están quedando sin opciones, municiones y tiempo. De vuelta en la base, su comandante recibe noticias y se da cuenta de que el asalto a la patrulla del ejército de los EAU fue premeditado. Rápidamente se pone en marcha una misión de rescate, pero ¿llegará el apoyo aéreo y terrestre a los hombres a tiempo y sobrevivirán?",
+          "rating": 6.02,
+          "year": "2021",
+          "genres": [
+            "Guerra",
+            "Acción",
+            "Drama"
+          ],
+          "cast": "مروان عبدالله, Khalifa Al Jassem, Mohammed Ahmed, Abdulla Saeed Bin Haider, Saeed Alharsh",
+          "posterUrl": "https://image.tmdb.org/t/p/original/66YilIOkU9X3yQ9MzGgsFtA7XXL.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tKQBdl1wf8rhurIr6QnvuDl7e3m.jpg",
+          "slug": "the-ambush",
+          "tmdbId": "884452",
+          "type": "movie",
+          "duration": "110 min"
+        },
+        {
+          "title": "Superfumados",
+          "synopsis": "Un adicto a las drogas (Seth Rogen) es el único testigo de un asesinato cometido por un maléfico capo de la droga (Gary Cole) y una policía corrupta (Rosie Perez). Amenazado de muerte, huye para salvar su vida, arrastrando con él a su camello (James Franco) y su proveedor (Danny McBride), en una divertidísima aventura cubierta de hierba.",
+          "rating": 6.64,
+          "year": "2008",
+          "genres": [
+            "Acción",
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Seth Rogen, James Franco, Gary Cole, Danny McBride, Rosie Perez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6tKtgQ2xMnz1UMLWJAw5a0eqvm2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/aO6Z7ErkEoahGFKYdEs4k4ilWFe.jpg",
+          "slug": "superfumados",
+          "tmdbId": "10189",
+          "type": "movie",
+          "duration": "112 min"
+        },
+        {
+          "title": "Un lugar para soñar",
+          "synopsis": "En “Un lugar para soñar” conocemos a Benjamin Mee, un columnista de prensa y escritor de artículos de aventuras que, como padre viudo, se enfrenta al desafío de criar a sus dos hijos pequeños. Con la esperanza de que partir de cero y llevar una nueva vida restablecerá el espíritu familiar, Mee deja su empleo y compra una vieja casa rural situada en un terreno de unas ocho hectáreas fuera de la ciudad que incluye una irrepetible particularidad añadida: un zoológico denominado el Parque de Animales Rosemoor, residencia de docenas de animales encomendados al cuidado de la jefa de guardas Kelly Foster y su entusiasta equipo. Sin experiencia, con poco tiempo y reducidísimo presupuesto, Mee se propone, con el apoyo de su familia y de la gente de la localidad, reabrir el zoo. Ahora, Benjamin ya no cuenta una historia de aventuras, sino que vive la suya propia.",
+          "rating": 6.84,
+          "year": "2011",
+          "genres": [
+            "Drama",
+            "Comedia",
+            "Familia"
+          ],
+          "cast": "Matt Damon, Scarlett Johansson, Thomas Haden Church, Colin Ford, Maggie Elizabeth Jones",
+          "posterUrl": "https://image.tmdb.org/t/p/original/vgbx0mlSdwVT8sNqx7x2KtO2FpS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3epmRoQFyUpLATk1JKgnKKQp0kM.jpg",
+          "slug": "un-lugar-para-sonar",
+          "tmdbId": "74465",
+          "type": "movie",
+          "duration": "124 min"
+        },
+        {
+          "title": "Hope",
+          "synopsis": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
+          "rating": 6.93,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Misterio",
+            "Acción"
+          ],
+          "cast": "황정민, 조인성, 정호연, Alicia Vikander, Michael Fassbender",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
+          "slug": "hope-1058424",
+          "tmdbId": "1058424",
+          "type": "movie",
+          "duration": "157 min"
+        },
+        {
+          "title": "Breeder",
+          "synopsis": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
+          "rating": 7.08,
+          "year": "2026",
+          "genres": [
+            "Terror",
+            "Suspenso"
+          ],
+          "cast": "Daniel Doheny, Dot-Marie Jones, Maddie Phillips, Tanaya Beatty, Lillian Doucet-Roche",
+          "posterUrl": "https://image.tmdb.org/t/p/original/oq7U5ll7FG16WbVecLckJeE3FNG.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+          "slug": "breeder",
+          "tmdbId": "1496696",
+          "type": "movie",
+          "duration": "97 min"
+        },
+        {
           "title": "Marte necesita madres",
           "synopsis": "Un niño, fanático del legendario grupo musical Kiss, es muy desobediente con su madre, pero una noche, un grupo de marcianos la secuestran y se la llevan a Marte. El niño tendrá que embarcarse en la aventura de su búsqueda para así poder rescatar a su madre.",
           "rating": 6.01,
@@ -255,149 +400,6 @@
           "tmdbId": "24100",
           "type": "movie",
           "duration": "95 min"
-        },
-        {
-          "title": "El origen de los guardianes",
-          "synopsis": "Una aventura épica y mágica que cuenta la historia de Santa Claus, el Conejo de Pascua, el Hada de los Dientes y Jack Escarcha; personajes legendarios con desconocidas habilidades extraordinarias. Cuando un espíritu maligno, conocido como Sombra, decide inundar de miedo los corazones de los niños, los Guardianes inmortales unen sus fuerzas para proteger los deseos, las creencias y la imaginación de los niños.",
-          "rating": 7.38,
-          "year": "2012",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Animación",
-            "Familia",
-            "Fantasía"
-          ],
-          "cast": "Chris Pine, Alec Baldwin, Jude Law, Isla Fisher, Hugh Jackman",
-          "posterUrl": "https://image.tmdb.org/t/p/original/deTVL9lgx1yegoN4JXSdRcrVr6m.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/46IGtYNjpIvQYRIQlb2X493Wh8x.jpg",
-          "slug": "el-origen-de-los-guardianes",
-          "tmdbId": "81188",
-          "type": "movie",
-          "duration": "97 min"
-        },
-        {
-          "title": "El Diario De Greg en Navidad: Volando voy",
-          "synopsis": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Comedia",
-            "Familia"
-          ],
-          "cast": "Jacob Isaac Peterson, Chris Diamantopoulos, Erica Cerra, Hunter Dillon, Jude Zarzaur",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
-          "slug": "el-diario-de-greg-en-navidad-volando-voy",
-          "tmdbId": "1519780",
-          "type": "movie",
-          "duration": "90 min"
-        },
-        {
-          "title": "Amarte",
-          "synopsis": "He lives in his own universe. She is a famous soap opera star who needs to disappear from hers. When they meet by accident, what seems like a bad idea becomes a getaway as absurd as it is irresistible. As they flee from the press, between increasingly out of place situations, delirious moments and a connection that no one saw coming, both discover that escaping from reality can be much more fun... and dangerously irresistible for the heart. But when the real world reaches them again, they will have to decide if that encounter was just a perfect fantasy or if it is worth the risk of experiencing something real.",
-          "rating": 8,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Romance"
-          ],
-          "cast": "Cassandra Sánchez Navarro, José María de Tavira, Jesús Zavala, David Chocarro",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8doPFVzmVpXUUc2ZZH890RPEaOJ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/s1Uoi2ges2bwflWlHzX5DubGgfx.jpg",
-          "slug": "amarte",
-          "tmdbId": "1751598",
-          "type": "movie",
-          "duration": "96 min"
-        },
-        {
-          "title": "La batalla de los malditos",
-          "synopsis": "Nos encontramos en el futuro, lejos de la civilización, en un planeta donde un puñado de supervivientes sobrevive con un pequeño arsenal de armas contra los infectados. Todo fue debido a un fallo de seguridad que provocó un estallido vírico que dejo centenares de muertos o mutados que acechan a los que quedan vivos. Encabezados por Max Gatling (Lundgren), nuestros héroes aprenderán a luchar contra los infectados con la esperanza de un rescate que venga desde el exterior. Lo que no se esperan es que aparezca otra amenaza aun mayor. El fallo de seguridad también ha dejado escapar a un grupo de prototipos de robot en mal funcionamiento. Armados e increíblemente peligrosos, los robots pueden ser un peligro mortal… o un inesperado aliado en su lucha contra los infectados.",
-          "rating": 4.43,
-          "year": "2013",
-          "genres": [
-            "Acción",
-            "Ciencia ficción",
-            "Aventura"
-          ],
-          "cast": "Dolph Lundgren, Melanie Zanetti, Matt Doran, David Field, Jen Sung",
-          "posterUrl": "https://image.tmdb.org/t/p/original/cwCjQCyY6sWjJfPKphcoeUA8j4K.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kvDJrJ9A7duUJL8oMrm8dNu7QSS.jpg",
-          "slug": "la-batalla-de-los-malditos",
-          "tmdbId": "185471",
-          "type": "movie",
-          "duration": "89 min"
-        },
-        {
-          "title": "Los Fraguel: Un regalo navideño",
-          "synopsis": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Familia",
-            "Música"
-          ],
-          "cast": "Nicole Scherzinger, Donna Kimball, John Tartaglia, Dave Goelz, Karen Prell",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lCOJ4ZqBAkwlz3uCtIn0mOUgfxS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-          "slug": "los-fraguel-un-regalo-navideno",
-          "tmdbId": "1801852",
-          "type": "movie",
-          "duration": "35 min"
-        },
-        {
-          "title": "Las locuras de mi novia feminista",
-          "synopsis": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
-          "rating": 6.5,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Comedia"
-          ],
-          "cast": "永野芽郁, 木戸大聖, 戸塚純貴, 野波麻帆, 田中壮太郎",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-          "slug": "las-locuras-de-mi-novia-feminista",
-          "tmdbId": "1591961",
-          "type": "movie",
-          "duration": "99 min"
-        },
-        {
-          "title": "The Gallerist",
-          "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-          "rating": 6.2,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
-          "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-          "slug": "the-gallerist",
-          "tmdbId": "1379537",
-          "type": "movie",
-          "duration": "94 min"
-        },
-        {
-          "title": "The Folks",
-          "synopsis": "When Mary's husband dies from a freak accident, her estranged in-laws show up at her doorstep. She offers them a room and in doing so invites an unimaginable evil into her home.",
-          "rating": 5.5,
-          "year": "2022",
-          "genres": [
-            "Terror",
-            "Suspenso",
-            "Misterio"
-          ],
-          "cast": "Davina Reeves, Жан-Марк Бирхольц, Paxton Kubitz, 瀬戸 玄, Петар Зекавица",
-          "posterUrl": "https://image.tmdb.org/t/p/original/gJzlCwduziZk8GTXKofWbdaOHe9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/unEVY5DcESYOSUrmcKgFxAX8s6k.jpg",
-          "slug": "the-folks",
-          "tmdbId": "1029132",
-          "type": "movie",
-          "duration": "89 min"
         }
       ]
     },
@@ -590,9 +592,24 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Todo el amor que guardamos",
+          "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+          "rating": 8.8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali, Ahmed Ali Akbar",
+          "posterUrl": "https://image.tmdb.org/t/p/original/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+          "slug": "todo-el-amor-que-guardamos",
+          "tmdbId": "233732",
+          "type": "series"
+        },
+        {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.53,
+          "rating": 8.54,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -609,7 +626,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
+          "rating": 8.3,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -732,22 +749,6 @@
           "slug": "todas-las-de-la-ley",
           "tmdbId": "258742",
           "type": "series"
-        },
-        {
-          "title": "Amor, dulce amor",
-          "synopsis": "En una idílica isla japonesa, la trabajadora agricultora Karin Shirahama entrega su corazón y alma a cultivar las mejores fresas posibles. Un día, Lee Yubin, un chico de ciudad con mala suerte llega a la isla y, tras un primer encuentro hilarantemente incómodo, ambos terminan pasando mucho más tiempo juntos debido a un malentendido inesperado.",
-          "rating": 7.2,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "지창욱, Mio Imada, 남윤수, Rinka Kumada, 정순원",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kR9tLPOXfLXKxqTv1c7UBGvrAgn.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg",
-          "slug": "amor-dulce-amor",
-          "tmdbId": "305551",
-          "type": "series"
         }
       ]
     },
@@ -756,6 +757,21 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "Todo el amor que guardamos",
+          "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+          "rating": 8.8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali, Ahmed Ali Akbar",
+          "posterUrl": "https://image.tmdb.org/t/p/original/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+          "slug": "todo-el-amor-que-guardamos",
+          "tmdbId": "233732",
+          "type": "series"
+        },
         {
           "title": "Orgullo y Prejuicio",
           "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
@@ -893,22 +909,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/eALQmPitULqRLKi6QTI8IE3SUrA.jpg",
           "slug": "navidades-filipinas",
           "tmdbId": "313701",
-          "type": "series"
-        },
-        {
-          "title": "El secuestro de Toos van der Valk",
-          "synopsis": "Tras el secuestro en 1982 de la matriarca de un poderoso imperio hotelero neerlandés, su familia hará lo imposible para conseguir su rescate",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Lies Visschedijk, Frank Lammers, Gijs Blom, Victor Löw, Ronald Kalter",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yTn41duVqEmiBimV3itSyOpUPnU.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6k5dug3eriqHf1kgJeLHXrfBROc.jpg",
-          "slug": "el-secuestro-de-toos-van-der-valk",
-          "tmdbId": "302837",
           "type": "series"
         }
       ]
