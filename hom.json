@@ -37,21 +37,22 @@
       "duration": "114 min"
     },
     {
-      "title": "Las locuras de mi novia feminista",
-      "synopsis": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
-      "rating": 6.5,
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.4,
       "year": "2026",
       "genres": [
-        "Romance",
-        "Comedia"
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
       ],
-      "cast": "永野芽郁, 木戸大聖, 戸塚純貴, 野波麻帆, 田中壮太郎",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-      "slug": "las-locuras-de-mi-novia-feminista",
-      "tmdbId": "1591961",
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
       "type": "movie",
-      "duration": "99 min"
+      "duration": "109 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -72,22 +73,6 @@
       "duration": "145 min"
     },
     {
-      "title": "Whalefall",
-      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
-      "rating": 6.7,
-      "year": "2026",
-      "genres": [
-        "Suspenso"
-      ],
-      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "slug": "whalefall",
-      "tmdbId": "1255833",
-      "type": "movie",
-      "duration": "106 min"
-    },
-    {
       "title": "La Odisea",
       "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
       "rating": 8,
@@ -104,24 +89,25 @@
       "tmdbId": "1368337",
       "type": "movie",
       "duration": "173 min"
+    },
+    {
+      "title": "Whalefall",
+      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
+      "rating": 6.7,
+      "year": "2026",
+      "genres": [
+        "Suspenso"
+      ],
+      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "slug": "whalefall",
+      "tmdbId": "1255833",
+      "type": "movie",
+      "duration": "106 min"
     }
   ],
   "seriesHero": [
-    {
-      "title": "Orgullo y Prejuicio",
-      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-      "rating": 5.3,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "slug": "orgullo-y-prejuicio",
-      "tmdbId": "288672",
-      "type": "series"
-    },
     {
       "title": "La hora del diablo",
       "synopsis": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
@@ -142,7 +128,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
+      "rating": 8.53,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -154,6 +140,21 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
+      "type": "series"
+    },
+    {
+      "title": "Orgullo y Prejuicio",
+      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+      "rating": 5.3,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "slug": "orgullo-y-prejuicio",
+      "tmdbId": "288672",
       "type": "series"
     },
     {
@@ -174,18 +175,22 @@
       "type": "series"
     },
     {
-      "title": "Las llamas del poder",
-      "synopsis": "Una princesa destronada quiere recuperar el trono que le han usurpado a su linaje. En un reino infestado de traición, viste su honra de venganza, lista para derramar la sangre de los que han faltado a su lealtad.",
-      "rating": 7,
-      "year": "2026",
+      "title": "JoJo's Bizarre Adventure",
+      "synopsis": "La trama se desarrolla en torno a la historia del linaje Joestar, una poderosa familia de origen británico destinada a combatir fuerzas sobrenaturales malvadas usando poderes adquiridos; la obra abarca varias generaciones de dicho linaje, las cuales son adaptadas en cada parte poniendo un descendiente como protagonista, empezando con Jonathan en el año 1880.  El nombre «JoJo», presente en el título de la obra, consiste en un juego de palabras compuesto por el nombre de los protagonistas de cada parte, los cuales pueden abreviarse como «Jojo» y usarse a forma de apodo; sin embargo, en las últimas partes de la obra se hacen juegos de palabras más complejos: por ejemplo, Josuke es un juego de palabras en japonés en que la sílaba «suke» (助) se puede leer también como «jo», y el diminutivo de Giorno Giovana (Gio. Gio.) tiene una pronunciación bastante similar a «Jojo». Todos los Joestar se identifican porque tienen una marca de nacimiento en forma de estrella de cinco puntas.",
+      "rating": 8.6,
+      "year": "2012",
       "genres": [
-        "Drama"
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "พิมพ์ชนก ลือวิเศษไพบูลย์, นริลญา กุลมงคลเพชร, เขมนิจ จามิกรณ์, ปริญ สุภารัตน์, Pakorn Chatborirak",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
-      "slug": "las-llamas-del-poder",
-      "tmdbId": "334379",
+      "cast": "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Rie Takahashi, Kenta Miyake",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
+      "slug": "jojos-bizarre-adventure",
+      "tmdbId": "45790",
       "type": "series"
     },
     {
@@ -587,7 +592,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.5,
+          "rating": 8.53,
           "year": "2025",
           "genres": [
             "Crimen",
