@@ -1,6 +1,24 @@
 {
   "movieHero": [
     {
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.6,
+      "year": "2026",
+      "genres": [
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
+      ],
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
+      "type": "movie",
+      "duration": "109 min"
+    },
+    {
       "title": "The Gallerist",
       "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
       "rating": 6.2,
@@ -16,24 +34,6 @@
       "tmdbId": "1379537",
       "type": "movie",
       "duration": "94 min"
-    },
-    {
-      "title": "Clayface",
-      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "rating": 7.4,
-      "year": "2026",
-      "genres": [
-        "Terror",
-        "Suspenso",
-        "Ciencia ficción"
-      ],
-      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "slug": "clayface",
-      "tmdbId": "1400940",
-      "type": "movie",
-      "duration": "109 min"
     },
     {
       "title": "En busca del saco mágico",
@@ -130,7 +130,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.53,
+      "rating": 8.54,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -145,18 +145,18 @@
       "type": "series"
     },
     {
-      "title": "Orgullo y Prejuicio",
-      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-      "rating": 5.3,
+      "title": "Todo el amor que guardamos",
+      "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "rating": 8.8,
       "year": "2026",
       "genres": [
         "Drama"
       ],
-      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "slug": "orgullo-y-prejuicio",
-      "tmdbId": "288672",
+      "cast": "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali, Ahmed Ali Akbar",
+      "posterUrl": "https://image.tmdb.org/t/p/original/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+      "slug": "todo-el-amor-que-guardamos",
+      "tmdbId": "233732",
       "type": "series"
     },
     {
@@ -177,40 +177,35 @@
       "type": "series"
     },
     {
-      "title": "JoJo's Bizarre Adventure",
-      "synopsis": "La trama se desarrolla en torno a la historia del linaje Joestar, una poderosa familia de origen británico destinada a combatir fuerzas sobrenaturales malvadas usando poderes adquiridos; la obra abarca varias generaciones de dicho linaje, las cuales son adaptadas en cada parte poniendo un descendiente como protagonista, empezando con Jonathan en el año 1880.  El nombre «JoJo», presente en el título de la obra, consiste en un juego de palabras compuesto por el nombre de los protagonistas de cada parte, los cuales pueden abreviarse como «Jojo» y usarse a forma de apodo; sin embargo, en las últimas partes de la obra se hacen juegos de palabras más complejos: por ejemplo, Josuke es un juego de palabras en japonés en que la sílaba «suke» (助) se puede leer también como «jo», y el diminutivo de Giorno Giovana (Gio. Gio.) tiene una pronunciación bastante similar a «Jojo». Todos los Joestar se identifican porque tienen una marca de nacimiento en forma de estrella de cinco puntas.",
-      "rating": 8.6,
-      "year": "2012",
+      "title": "Orgullo y Prejuicio",
+      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+      "rating": 5.3,
+      "year": "2026",
       "genres": [
-        "Animación",
-        "Acción",
-        "Aventura",
-        "Ciencia ficción",
-        "Fantasía"
+        "Drama"
       ],
-      "cast": "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Rie Takahashi, Kenta Miyake",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/l2gc2dPRUPe3bAfYCRTjc6uAMmB.jpg",
-      "slug": "jojos-bizarre-adventure",
-      "tmdbId": "45790",
+      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "slug": "orgullo-y-prejuicio",
+      "tmdbId": "288672",
       "type": "series"
     },
     {
-      "title": "12 12 12",
-      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-      "rating": 6.3,
+      "title": "Blade Runner 2099",
+      "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "rating": 6.2,
       "year": "2026",
       "genres": [
-        "Acción",
-        "Aventura",
-        "Crimen",
+        "Ciencia ficción",
+        "Fantasía",
         "Drama"
       ],
-      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "slug": "12-12-12",
-      "tmdbId": "254630",
+      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Cynthia Sikes Yorkin",
+      "posterUrl": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "slug": "blade-runner-2099",
+      "tmdbId": "171802",
       "type": "series"
     }
   ],
@@ -220,6 +215,60 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Persiguiendo a Michael",
+          "synopsis": "Sonia, una joven a la que le diagnostican párkinson y, lejos de venirse abajo, la enfermedad le impulsa a vivir de otra manera. Junto con su grupo de musicoterapia y el profesor, Pedro, buscará la forma de llegar hasta un ilustre enfermo de parkinson: Michael J.Fox.",
+          "rating": 0,
+          "year": "2027",
+          "genres": [
+            "Drama",
+            "Comedia",
+            "Música"
+          ],
+          "cast": "Nuria Herrero, Michel Noher, Lorena López, Paco Tous, Vito Sanz",
+          "posterUrl": "https://image.tmdb.org/t/p/original/vV6UXdEyUZDrNnOSzrTJW5h2TZk.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/cCz4shNAdaNty1E5iuR6nacr27H.jpg",
+          "slug": "persiguiendo-a-michael",
+          "tmdbId": "1825580",
+          "type": "movie",
+          "duration": "101 min"
+        },
+        {
+          "title": "Reawakened Man",
+          "synopsis": "About the events that unfold after longtime job seeker Seok Hwan discovers that he has the ability to resurrect three days after his death.",
+          "rating": 4.6,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Fantasía",
+            "Comedia"
+          ],
+          "cast": "구교환, 신승호, 강기영, 김시아, 김성령",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nLsyRK3SmtdIftozpCd8sGQMRGD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ijpYht2clTKPBeFX9UG3ac3uSTo.jpg",
+          "slug": "reawakened-man",
+          "tmdbId": "961214",
+          "type": "movie",
+          "duration": "102 min"
+        },
+        {
+          "title": "Calcinación",
+          "synopsis": "La vida de Álvaro ha perdido sentido, diluyéndose en una apatía que lo mantiene a la deriva. Cuando una chica irrumpe en su vida y parece devolverle la esperanza, una inquietante tensión comienza a crecer a su alrededor.",
+          "rating": 4,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Drama",
+            "Romance"
+          ],
+          "cast": "Javier Hernández, Vanessa Pámpano, Pablo Liñares, Antonia San Juan, Bernabé Fernández",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xYZHsSPPBZzURHWce6T83vupNb8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/7eeBN9k5meykV79FnosSvy7th5y.jpg",
+          "slug": "calcinacion",
+          "tmdbId": "1579471",
+          "type": "movie",
+          "duration": "90 min"
+        },
         {
           "title": "Talento para matar",
           "synopsis": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
@@ -345,61 +394,6 @@
           "tmdbId": "1058424",
           "type": "movie",
           "duration": "157 min"
-        },
-        {
-          "title": "Breeder",
-          "synopsis": "Un estudiante desesperado por financiar su investigación recurre a una adinerada ex criadora de perros. Pero su oferta oculta una retorcida condición.",
-          "rating": 7.08,
-          "year": "2026",
-          "genres": [
-            "Terror",
-            "Suspenso"
-          ],
-          "cast": "Daniel Doheny, Dot-Marie Jones, Maddie Phillips, Tanaya Beatty, Lillian Doucet-Roche",
-          "posterUrl": "https://image.tmdb.org/t/p/original/oq7U5ll7FG16WbVecLckJeE3FNG.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-          "slug": "breeder",
-          "tmdbId": "1496696",
-          "type": "movie",
-          "duration": "97 min"
-        },
-        {
-          "title": "Marte necesita madres",
-          "synopsis": "Un niño, fanático del legendario grupo musical Kiss, es muy desobediente con su madre, pero una noche, un grupo de marcianos la secuestran y se la llevan a Marte. El niño tendrá que embarcarse en la aventura de su búsqueda para así poder rescatar a su madre.",
-          "rating": 6.01,
-          "year": "2011",
-          "genres": [
-            "Aventura",
-            "Animación",
-            "Familia",
-            "Ciencia ficción"
-          ],
-          "cast": "Seth Green, Seth Robert Dusky, Joan Cusack, Dan Fogler, Breckin Meyer",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xbUoWCdb3v0bAak7XQTc1dmTXtM.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sU9wVEAgWPXPULYQMctd0T5MCdI.jpg",
-          "slug": "marte-necesita-madres",
-          "tmdbId": "50321",
-          "type": "movie",
-          "duration": "88 min"
-        },
-        {
-          "title": "El pequeño vampiro",
-          "synopsis": "Antón, un niño de nueve años, acaba de mudarse con sus padres desde una gran ciudad de Estados Unidos a un pequeño pueblo en un lugar remoto de Escocia. En su nuevo hogar conocerá a Rudiger, un pequeño vampiro del que rápidamente se hace amigo. Entre los dos, emprenderán la búsqueda de un amuleto que permita a Rudiger volver a ser un niño normal. (FILMAFFINITY)",
-          "rating": 7,
-          "year": "2000",
-          "genres": [
-            "Familia",
-            "Aventura",
-            "Comedia",
-            "Fantasía"
-          ],
-          "cast": "Jonathan Lipnicki, Richard E. Grant, Jim Carter, Alice Krige, Rollo Weeks",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bpfeGH259XTg6jfPTfRI9Hi4P8n.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xiVZGT0kKT5wCy7VaYuf5rr6Fnu.jpg",
-          "slug": "el-pequeno-vampiro-24100",
-          "tmdbId": "24100",
-          "type": "movie",
-          "duration": "95 min"
         }
       ]
     },
@@ -592,6 +586,90 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "9-1-1",
+          "synopsis": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
+          "rating": 8.2,
+          "year": "2018",
+          "genres": [
+            "Drama",
+            "Crimen",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Angela Bassett, Jennifer Love Hewitt, Oliver Stark, Aisha Hinds, Kenneth Choi",
+          "posterUrl": "https://image.tmdb.org/t/p/original/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
+          "slug": "9-1-1",
+          "tmdbId": "75219",
+          "type": "series"
+        },
+        {
+          "title": "Amada mía: La esencia del deseo",
+          "synopsis": "Cuando Karan descubre que su mujer, Roshni, tiene una aventura, se dedica en cuerpo y alma a ayudarla a salir adelante... aunque eso le esté destrozando.",
+          "rating": 3.5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "अदिति राव हैदरी, अर्जुन रामपाल, Avinash Tiwary, Ahsaas Channa, Ansh Pandey",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+          "slug": "amada-mia-la-esencia-del-deseo",
+          "tmdbId": "281722",
+          "type": "series"
+        },
+        {
+          "title": "De nueve a seis",
+          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
+          "rating": 4.5,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+          "slug": "de-nueve-a-seis",
+          "tmdbId": "310209",
+          "type": "series"
+        },
+        {
+          "title": "En diciembre llegaban las brisas",
+          "synopsis": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+          "rating": 8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Daniella Reyes, Francisca Estevez, Melanie Dell’Olmo, Valentina Duque, Juan Pablo Urrego",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+          "slug": "en-diciembre-llegaban-las-brisas",
+          "tmdbId": "340516",
+          "type": "series"
+        },
+        {
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+          "rating": 7.3,
+          "year": "2023",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía",
+            "Drama",
+            "Familia"
+          ],
+          "cast": "Walker Scobell, Leah Sava Jeffries, Aryan Simhadri, Charlie Bushnell, Tamara Smart",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+          "slug": "percy-jackson-y-los-dioses-del-olimpo",
+          "tmdbId": "103540",
+          "type": "series"
+        },
+        {
           "title": "Todo el amor que guardamos",
           "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
           "rating": 8.8,
@@ -626,7 +704,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.3,
+          "rating": 8.32,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -670,85 +748,6 @@
           "slug": "las-llamas-del-poder",
           "tmdbId": "334379",
           "type": "series"
-        },
-        {
-          "title": "12 12 12",
-          "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.3,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-          "slug": "12-12-12",
-          "tmdbId": "254630",
-          "type": "series"
-        },
-        {
-          "title": "Nocturno",
-          "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.6,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
-          "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-          "slug": "nocturno",
-          "tmdbId": "292741",
-          "type": "series"
-        },
-        {
-          "title": "Orgullo y Prejuicio",
-          "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-          "rating": 5.3,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-          "slug": "orgullo-y-prejuicio",
-          "tmdbId": "288672",
-          "type": "series"
-        },
-        {
-          "title": "Las Kardashian",
-          "synopsis": "La familia a la que tanto conoces y adoras vuelve con una nueva serie dando acceso pleno a toda su vida. Kris, Kourtney, Kim, Khloé, Kendall y Kylie se exponen ante las cámaras para revelar los secretos que hay tras los titulares. Desde la enorme presión de dirigir negocios multimillonarios hasta los divertidos momentos llenos de juegos y abandono escolar. Esta serie no dejará a ningún espectador indiferente con esta fascinante y honesta historia de amor y vida ante los focos.",
-          "rating": 8.5,
-          "year": "2022",
-          "genres": [],
-          "cast": "Kris Jenner, Kourtney Kardashian Barker, Kim Kardashian, Khloé Kardashian, Kendall Jenner",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-          "slug": "las-kardashian",
-          "tmdbId": "154521",
-          "type": "series"
-        },
-        {
-          "title": "Todas las de la ley",
-          "synopsis": "Un grupo de abogadas especialistas en divorcios abandona un bufete dominado por hombres para abrir su propio y exitoso despacho. Brillantes, feroces y emocionalmente complejas, lidian con rupturas de alto riesgo, escándalos y lealtades cambiantes, tanto en los tribunales como en su círculo íntimo. En un mundo donde el dinero manda y el amor es un campo de batalla, estas mujeres no solo juegan, sino que cambian las reglas.",
-          "rating": 5.1,
-          "year": "2025",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Kim Kardashian, Naomi Watts, Niecy Nash-Betts, Teyana Taylor, Matthew Noszka",
-          "posterUrl": "https://image.tmdb.org/t/p/original/cknig3ABB0NMVRjAnFrX6LUjw9M.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7t55fTjn0KRqCGPOSXM9RUk0zny.jpg",
-          "slug": "todas-las-de-la-ley",
-          "tmdbId": "258742",
-          "type": "series"
         }
       ]
     },
@@ -770,6 +769,36 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
           "slug": "todo-el-amor-que-guardamos",
           "tmdbId": "233732",
+          "type": "series"
+        },
+        {
+          "title": "En diciembre llegaban las brisas",
+          "synopsis": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+          "rating": 8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Daniella Reyes, Francisca Estevez, Melanie Dell’Olmo, Valentina Duque, Juan Pablo Urrego",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
+          "slug": "en-diciembre-llegaban-las-brisas",
+          "tmdbId": "340516",
+          "type": "series"
+        },
+        {
+          "title": "Amada mía: La esencia del deseo",
+          "synopsis": "Cuando Karan descubre que su mujer, Roshni, tiene una aventura, se dedica en cuerpo y alma a ayudarla a salir adelante... aunque eso le esté destrozando.",
+          "rating": 3.5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "अदिति राव हैदरी, अर्जुन रामपाल, Avinash Tiwary, Ahsaas Channa, Ansh Pandey",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
+          "slug": "amada-mia-la-esencia-del-deseo",
+          "tmdbId": "281722",
           "type": "series"
         },
         {
@@ -870,7 +899,7 @@
         {
           "title": "El chico que robó miles de millones",
           "synopsis": "A los 30 años, Sam Bankman-Fried dirigía un imperio de criptomonedas valorado en 32 000 millones de dólares hasta que fue condenado por sustraer 8000 millones de dólares de los fondos de sus clientes, convirtiéndose en uno de los mayores fraudes de la historia de EE. UU. Por primera vez, cuenta su historia desde la cárcel. ¿Fue un fraude o un riesgo que se le fue de las manos?",
-          "rating": 3.2,
+          "rating": 3.63,
           "year": "2026",
           "genres": [
             "Documental",
@@ -881,34 +910,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/8GqWyegGMrMfno6uX4puAJGfzBO.jpg",
           "slug": "el-chico-que-robo-miles-de-millones",
           "tmdbId": "337600",
-          "type": "series"
-        },
-        {
-          "title": "Expediente Linares",
-          "synopsis": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6DbOH4vYYeVHs810TAuAcT92Duv.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
-          "slug": "expediente-linares",
-          "tmdbId": "343835",
-          "type": "series"
-        },
-        {
-          "title": "Navidades filipinas",
-          "synopsis": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eALQmPitULqRLKi6QTI8IE3SUrA.jpg",
-          "slug": "navidades-filipinas",
-          "tmdbId": "313701",
           "type": "series"
         }
       ]
