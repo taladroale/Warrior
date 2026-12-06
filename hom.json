@@ -19,23 +19,6 @@
       "duration": "109 min"
     },
     {
-      "title": "The Gallerist",
-      "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-      "rating": 6.2,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
-      "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-      "slug": "the-gallerist",
-      "tmdbId": "1379537",
-      "type": "movie",
-      "duration": "94 min"
-    },
-    {
       "title": "En busca del saco mágico",
       "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
       "rating": 5.9,
@@ -53,6 +36,23 @@
       "tmdbId": "1137888",
       "type": "movie",
       "duration": "114 min"
+    },
+    {
+      "title": "The Gallerist",
+      "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
+      "rating": 6.2,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
+      "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "slug": "the-gallerist",
+      "tmdbId": "1379537",
+      "type": "movie",
+      "duration": "94 min"
     },
     {
       "title": "La Odisea",
@@ -218,6 +218,162 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
+          "title": "Maserati: The Brothers",
+          "synopsis": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
+          "rating": 3.5,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Historia"
+          ],
+          "cast": "Michele Morrone, Salvatore Esposito, Leonardo Ferrari, Matteo Bassi, Damiano Pacchiani",
+          "posterUrl": "https://image.tmdb.org/t/p/original/uMqSH5wp4BaKBPKPv87BTgcg0cQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+          "slug": "maserati-the-brothers",
+          "tmdbId": "1096831",
+          "type": "movie",
+          "duration": "92 min"
+        },
+        {
+          "title": "Noche de paz 2",
+          "synopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+          "rating": 6.9,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Comedia"
+          ],
+          "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris, Joe Pantoliano",
+          "posterUrl": "https://image.tmdb.org/t/p/original/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+          "slug": "noche-de-paz-2",
+          "tmdbId": "1078446",
+          "type": "movie",
+          "duration": "110 min"
+        },
+        {
+          "title": "Behemoth!",
+          "synopsis": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+          "rating": 7.15,
+          "year": "2026",
+          "genres": [
+            "Música",
+            "Drama"
+          ],
+          "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria",
+          "posterUrl": "https://image.tmdb.org/t/p/original/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+          "slug": "behemoth-1452168",
+          "tmdbId": "1452168",
+          "type": "movie",
+          "duration": "127 min"
+        },
+        {
+          "title": "El rey Mono 2",
+          "synopsis": "En la dinastía Tang, Xuanzang un sacerdote es enviado hacia el oeste para recuperar las escrituras sagradas del budismo. Durante el camino, Xuanzang libera por accidente a Sun Wukong, el Rey Mono, encarcelado hace 500 años. El vigor y el poder del Rey Mono son conocidos por todos. En ningún caso, él se someterá a un sacerdote. Sin embargo, en un frágil equilibrio, el Rey Mono luchará junto a Xuanzang. Será una pelea para encontrar la búsqueda de la verdad y para hacer reinar la paz.",
+          "rating": 5.88,
+          "year": "2016",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Fantasía"
+          ],
+          "cast": "郭富城, 巩俐, 冯绍峰, 小沈阳, 羅子溢",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bh7HsnoPgnogyjJrj6NLZfu3Gp6.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/jQHjvKOc3FG3ShoKTJfp1tXoKnQ.jpg",
+          "slug": "el-rey-mono-2",
+          "tmdbId": "381902",
+          "type": "movie",
+          "duration": "119 min"
+        },
+        {
+          "title": "La Leyenda del Rey Mono: El Regreso del Héroe",
+          "synopsis": "El todopoderoso Rey Mono una vez vagó libremente entre el Cielo y la Tierra, pero después de enfadar a los Dioses, fue encarcelado dentro de una jaula de hielo en las profundidades de las montañas. 500 años después, los monstruos atacan una pequeña aldea y un niño huye a las montañas. Sin saberlo, el niño libera al Rey Mono de su maldición. Con la ayuda y el ánimo de este niño especial, el Rey Mono intentará salvar al pueblo de los malvados monstruos.",
+          "rating": 6.93,
+          "year": "2015",
+          "genres": [
+            "Fantasía",
+            "Animación",
+            "Comedia"
+          ],
+          "cast": "张磊, Lin Zijie, Wenlun Wu, Tong Zirong, Liu Jiurong",
+          "posterUrl": "https://image.tmdb.org/t/p/original/qdoffackpaTEBcrVSgEG4TFv6q8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/xESy6kg2k4JsGzHU0ILkOL9qYec.jpg",
+          "slug": "la-leyenda-del-rey-mono-el-regreso-del-heroe",
+          "tmdbId": "351694",
+          "type": "movie",
+          "duration": "90 min"
+        },
+        {
+          "title": "To Your Island",
+          "synopsis": "A paper crane from his ex-boyfriend, a fantasy island composed of his memory, a rabbit with amnesia, some are covered, traces of separation and love. The film is adapted from the Jinjiang Literature City novel \"To Your Island\".",
+          "rating": 6.4,
+          "year": "2026",
+          "genres": [
+            "Romance",
+            "Animación",
+            "Fantasía"
+          ],
+          "cast": "夏天妹妹, 张福正",
+          "posterUrl": "https://image.tmdb.org/t/p/original/goewchMbcsmo8xtM4tvTHpKA4oB.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
+          "slug": "to-your-island",
+          "tmdbId": "1724637",
+          "type": "movie"
+        },
+        {
+          "title": "Sobreviviendo a la Navidad",
+          "synopsis": "Consciente de que le espera otra Navidad solo, el rico ejecutivo Drew Latham (Ben Affleck) decide regresar a la idílica casa de su infancia para recordar la época navideña con su familia. El único problema es que las personas que ahora viven en la casa no son la familia de Drew. Decidido a disfrutar de unas fiestas navideñas a la vieja usanza, soborna a sus nuevos \"padres\" dándoles una pequeña fortuna con la condición de que le dejen pasar las fiestas en su casa y finjan que es su hijo. Cuando los Valco ya empiezan a preguntarse si hay dinero suficiente para aguantar a Drew y su idea de cómo debe ser la Navidad, su auténtica hija, Alicia, vuelve a casa nada dispuesta a adoptar al nuevo \"hermano\".",
+          "rating": 5.74,
+          "year": "2004",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Ben Affleck, James Gandolfini, Christina Applegate, Catherine O'Hara, Josh Zuckerman",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eCfZl8fByChUZkIdpXWjgtXnvMR.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/7aRm8GSxrPhJK671kVADYgmJy7w.jpg",
+          "slug": "sobreviviendo-a-la-navidad",
+          "tmdbId": "15566",
+          "type": "movie",
+          "duration": "91 min"
+        },
+        {
+          "title": "Kung Fu Soccer",
+          "synopsis": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
+          "rating": 5.8,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Comedia",
+            "Fantasía"
+          ],
+          "cast": "张小斐, 迪丽热巴, 张艺兴, 劉嘉玲, 胡予安",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jc1SybJxwSqZMATFghslCk011Wp.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
+          "slug": "kung-fu-soccer",
+          "tmdbId": "1491920",
+          "type": "movie",
+          "duration": "106 min"
+        },
+        {
+          "title": "Dunhuang Warriors",
+          "synopsis": "During a time of unrest in Shazhou, a once-prosperous Tang Dynasty outpost now under Tibetan control, a rebellion led by Zhang Yichao sparks hope for liberation. As the conflict intensifies, a group of unlikely heroes—including a thief, a deserter, and a general’s daughter—unite to fight for their people’s freedom.",
+          "rating": 6.17,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Historia"
+          ],
+          "cast": "章宇, 窦骁, Lv Liang, 蔡鹭, Zhao Yunzhuo",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zIzru6pQiHi9FNWZ4W3Gx2a9uor.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/qGdeXBDEMCT6MWtM60VqeHmhhx4.jpg",
+          "slug": "dunhuang-warriors",
+          "tmdbId": "1089598",
+          "type": "movie",
+          "duration": "123 min"
+        },
+        {
           "title": "Persiguiendo a Michael",
           "synopsis": "Sonia, una joven a la que le diagnostican párkinson y, lejos de venirse abajo, la enfermedad le impulsa a vivir de otra manera. Junto con su grupo de musicoterapia y el profesor, Pedro, buscará la forma de llegar hasta un ilustre enfermo de parkinson: Michael J.Fox.",
           "rating": 0,
@@ -234,168 +390,6 @@
           "tmdbId": "1825580",
           "type": "movie",
           "duration": "101 min"
-        },
-        {
-          "title": "Reawakened Man",
-          "synopsis": "About the events that unfold after longtime job seeker Seok Hwan discovers that he has the ability to resurrect three days after his death.",
-          "rating": 4.6,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Fantasía",
-            "Comedia"
-          ],
-          "cast": "구교환, 신승호, 강기영, 김시아, 김성령",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nLsyRK3SmtdIftozpCd8sGQMRGD.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ijpYht2clTKPBeFX9UG3ac3uSTo.jpg",
-          "slug": "reawakened-man",
-          "tmdbId": "961214",
-          "type": "movie",
-          "duration": "102 min"
-        },
-        {
-          "title": "Calcinación",
-          "synopsis": "La vida de Álvaro ha perdido sentido, diluyéndose en una apatía que lo mantiene a la deriva. Cuando una chica irrumpe en su vida y parece devolverle la esperanza, una inquietante tensión comienza a crecer a su alrededor.",
-          "rating": 4,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Drama",
-            "Romance"
-          ],
-          "cast": "Javier Hernández, Vanessa Pámpano, Pablo Liñares, Antonia San Juan, Bernabé Fernández",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xYZHsSPPBZzURHWce6T83vupNb8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7eeBN9k5meykV79FnosSvy7th5y.jpg",
-          "slug": "calcinacion",
-          "tmdbId": "1579471",
-          "type": "movie",
-          "duration": "90 min"
-        },
-        {
-          "title": "Talento para matar",
-          "synopsis": "Un joven agente literario (Alden Ehrenreich) es enviado a Suiza para convencer a la famosa escritora Patricia Highsmith (Helen Mirren) de que escriba una última entrega de la antología de Ripley. La confrontación inicial entre la autora y el editor derivará rápidamente en una relación cada vez más extraña y retorcida.",
-          "rating": 7.24,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Helen Mirren, Alden Ehrenreich, Olivia Cooke, Juliet Stevenson, James Faulkner",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zklp1je35Gtzn8GZ1QPuQVggaeJ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-          "slug": "talento-para-matar",
-          "tmdbId": "1084409",
-          "type": "movie",
-          "duration": "106 min"
-        },
-        {
-          "title": "Super maderos",
-          "synopsis": "Cinco policiás del estado norteamericano de Vermont, nada reconocidos por sus superiores, crean situaciones de angustia entre los conductores de la autopista. Película escrita y protagonizada por un grupo de cómicos que se autodenomina como \"Broken Lizard\".",
-          "rating": 6.54,
-          "year": "2001",
-          "genres": [
-            "Comedia",
-            "Crimen",
-            "Misterio"
-          ],
-          "cast": "Kevin Heffernan, Steve Lemme, Erik Stolhanske, Brian Cox, Daniel von Bargen",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kDGkofYyMGDTEc8zNV87Z8QGcJq.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/syJIWYB1L14wdIiiH9Q7pft4ga5.jpg",
-          "slug": "super-maderos",
-          "tmdbId": "39939",
-          "type": "movie",
-          "duration": "100 min"
-        },
-        {
-          "title": "Super Maderos 2",
-          "synopsis": "Cuando surge una disputa fronteriza entre los EE. UU. y Canadá, las Super Tropas tienen la tarea de establecer una estación de Patrulla de Carreteras en el área en disputa.",
-          "rating": 5.88,
-          "year": "2018",
-          "genres": [
-            "Comedia",
-            "Crimen",
-            "Misterio"
-          ],
-          "cast": "Kevin Heffernan, Steve Lemme, Erik Stolhanske, Lynda Carter, Emmanuelle Chriqui",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1mqhwGevNTpsH3Vag2Vdbp52LKC.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sMJqDtLCdv9nlgU8BCj4VFfyzAv.jpg",
-          "slug": "super-maderos-2",
-          "tmdbId": "50022",
-          "type": "movie",
-          "duration": "100 min"
-        },
-        {
-          "title": "The Ambush",
-          "synopsis": "Es el invierno de 2018, los hombres y mujeres del ejército de los EAU se despliegan para brindar ayuda. En la base de Mocha, los ánimos están altos ya que tres soldados emiratíes anticipan un regreso inminente a casa. Durante su última patrulla de rutina, los tres soldados, Ali, Bilal y Hindasi, son emboscados por militantes fuertemente armados en su ruta, a través de un estrecho cañón. Atrapados, heridos y fuera del alcance de la comunicación, los tres soldados se dan cuenta de la gravedad de su situación. Se están quedando sin opciones, municiones y tiempo. De vuelta en la base, su comandante recibe noticias y se da cuenta de que el asalto a la patrulla del ejército de los EAU fue premeditado. Rápidamente se pone en marcha una misión de rescate, pero ¿llegará el apoyo aéreo y terrestre a los hombres a tiempo y sobrevivirán?",
-          "rating": 6.02,
-          "year": "2021",
-          "genres": [
-            "Guerra",
-            "Acción",
-            "Drama"
-          ],
-          "cast": "مروان عبدالله, Khalifa Al Jassem, Mohammed Ahmed, Abdulla Saeed Bin Haider, Saeed Alharsh",
-          "posterUrl": "https://image.tmdb.org/t/p/original/66YilIOkU9X3yQ9MzGgsFtA7XXL.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tKQBdl1wf8rhurIr6QnvuDl7e3m.jpg",
-          "slug": "the-ambush",
-          "tmdbId": "884452",
-          "type": "movie",
-          "duration": "110 min"
-        },
-        {
-          "title": "Superfumados",
-          "synopsis": "Un adicto a las drogas (Seth Rogen) es el único testigo de un asesinato cometido por un maléfico capo de la droga (Gary Cole) y una policía corrupta (Rosie Perez). Amenazado de muerte, huye para salvar su vida, arrastrando con él a su camello (James Franco) y su proveedor (Danny McBride), en una divertidísima aventura cubierta de hierba.",
-          "rating": 6.64,
-          "year": "2008",
-          "genres": [
-            "Acción",
-            "Comedia",
-            "Crimen"
-          ],
-          "cast": "Seth Rogen, James Franco, Gary Cole, Danny McBride, Rosie Perez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6tKtgQ2xMnz1UMLWJAw5a0eqvm2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/aO6Z7ErkEoahGFKYdEs4k4ilWFe.jpg",
-          "slug": "superfumados",
-          "tmdbId": "10189",
-          "type": "movie",
-          "duration": "112 min"
-        },
-        {
-          "title": "Un lugar para soñar",
-          "synopsis": "En “Un lugar para soñar” conocemos a Benjamin Mee, un columnista de prensa y escritor de artículos de aventuras que, como padre viudo, se enfrenta al desafío de criar a sus dos hijos pequeños. Con la esperanza de que partir de cero y llevar una nueva vida restablecerá el espíritu familiar, Mee deja su empleo y compra una vieja casa rural situada en un terreno de unas ocho hectáreas fuera de la ciudad que incluye una irrepetible particularidad añadida: un zoológico denominado el Parque de Animales Rosemoor, residencia de docenas de animales encomendados al cuidado de la jefa de guardas Kelly Foster y su entusiasta equipo. Sin experiencia, con poco tiempo y reducidísimo presupuesto, Mee se propone, con el apoyo de su familia y de la gente de la localidad, reabrir el zoo. Ahora, Benjamin ya no cuenta una historia de aventuras, sino que vive la suya propia.",
-          "rating": 6.84,
-          "year": "2011",
-          "genres": [
-            "Drama",
-            "Comedia",
-            "Familia"
-          ],
-          "cast": "Matt Damon, Scarlett Johansson, Thomas Haden Church, Colin Ford, Maggie Elizabeth Jones",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vgbx0mlSdwVT8sNqx7x2KtO2FpS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/3epmRoQFyUpLATk1JKgnKKQp0kM.jpg",
-          "slug": "un-lugar-para-sonar",
-          "tmdbId": "74465",
-          "type": "movie",
-          "duration": "124 min"
-        },
-        {
-          "title": "Hope",
-          "synopsis": "Los refuerzos se han desviado para combatir los incendios forestales y se han cortado todas las comunicaciones. El jefe del puesto policial de Hope, Bum-seok, y la agente Sung-ae luchan por defender un pueblo de ancianos, mientras que en las montañas, Sung-ki y los lugareños que se han lanzado a la búsqueda de la bestia se ven, por el contrario, acosados por ella. Lo que comienza como ignorancia siembra la semilla del desastre, que se intensifica a través del conflicto humano hasta convertirse en una tragedia de proporciones cósmicas.",
-          "rating": 6.93,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Misterio",
-            "Acción"
-          ],
-          "cast": "황정민, 조인성, 정호연, Alicia Vikander, Michael Fassbender",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lkWqvj24NG3vEgu19ZQ9erG3Vj7.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-          "slug": "hope-1058424",
-          "tmdbId": "1058424",
-          "type": "movie",
-          "duration": "157 min"
         }
       ]
     },
