@@ -55,24 +55,6 @@
       "duration": "94 min"
     },
     {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
-      "year": "2026",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
-      "type": "movie",
-      "duration": "173 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -91,20 +73,40 @@
       "duration": "145 min"
     },
     {
-      "title": "Whalefall",
-      "synopsis": "Tras la muerte de su padre, Jay Gardiner se sumerge en la costa central de California en busca de sus restos, pero es tragado por una ballena. Atrapado en su interior con solo una hora de oxígeno restante, Jay se da cuenta de que las lecciones que su padre le enseñó pueden ser la clave para escapar.",
-      "rating": 6.7,
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
       "year": "2026",
       "genres": [
-        "Suspenso"
+        "Aventura",
+        "Acción",
+        "Fantasía"
       ],
-      "cast": "Austin Abrams, Josh Brolin, Elisabeth Shue, John Ortiz, Jane Levy",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9bU0yIne35yxvReEj59u8juWnDz.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "slug": "whalefall",
-      "tmdbId": "1255833",
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
       "type": "movie",
-      "duration": "106 min"
+      "duration": "173 min"
+    },
+    {
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.31,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "tmdbId": "1300968",
+      "type": "movie",
+      "duration": "159 min"
     }
   ],
   "seriesHero": [
@@ -126,6 +128,24 @@
       "type": "series"
     },
     {
+      "title": "The Chosen (Los elegidos)",
+      "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "rating": 8.88,
+      "year": "2019",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Familia",
+        "Drama"
+      ],
+      "cast": "Elizabeth Tabish",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "slug": "the-chosen-los-elegidos",
+      "tmdbId": "85077",
+      "type": "series"
+    },
+    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "rating": 8.5,
@@ -143,20 +163,18 @@
       "type": "series"
     },
     {
-      "title": "Trinity",
-      "synopsis": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
-      "rating": 5.6,
+      "title": "Orgullo y Prejuicio",
+      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
+      "rating": 5.3,
       "year": "2026",
       "genres": [
-        "Drama",
-        "Guerra",
-        "Crimen"
+        "Drama"
       ],
-      "cast": "Gugu Mbatha-Raw, Richard Madden, J. D. Pardo, Marcia Gay Harden, Jimmy Mulville",
-      "posterUrl": "https://image.tmdb.org/t/p/original/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "slug": "trinity",
-      "tmdbId": "294607",
+      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
+      "slug": "orgullo-y-prejuicio",
+      "tmdbId": "288672",
       "type": "series"
     },
     {
@@ -178,38 +196,20 @@
       "type": "series"
     },
     {
-      "title": "The Chosen (Los elegidos)",
-      "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-      "rating": 8.88,
-      "year": "2019",
+      "title": "La hora del diablo",
+      "synopsis": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
+      "rating": 7.4,
+      "year": "2022",
       "genres": [
-        "Acción",
-        "Aventura",
-        "Familia",
+        "Misterio",
+        "Crimen",
         "Drama"
       ],
-      "cast": "Elizabeth Tabish",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "slug": "the-chosen-los-elegidos",
-      "tmdbId": "85077",
-      "type": "series"
-    },
-    {
-      "title": "El cuerpo",
-      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "rating": 7.9,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "slug": "el-cuerpo",
-      "tmdbId": "291507",
+      "cast": "Jessica Raine, Peter Capaldi, Nikesh Patel, Phil Dunster, Benjamin Chivers",
+      "posterUrl": "https://image.tmdb.org/t/p/original/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/6MJiYe6pTq91g3a8cWosYzF4DXR.jpg",
+      "slug": "la-hora-del-diablo",
+      "tmdbId": "157061",
       "type": "series"
     }
   ],
@@ -219,6 +219,25 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Viaje al Oeste. Las aventuras del Rey Mono",
+          "synopsis": "Sun Wukong, (El Rey Mono) es un mono nacido de una piedra celestial que adquiere poderes sobrenaturales. Tras rebelarse contra el cielo y ser encarcelado bajo una montaña de 500 años, que más tarde acompaña al monje Xuanzang en un viaje a la India. Por lo tanto, según la leyenda, el budismo es llevado a la antigua China. Esta historia muy querido, es una parte tan importante de la cultura asiática como La Ilíada y la Odisea o El mago de Oz se encuentran al oeste. Esta primera entrega de una trilogía de películas de acción en vivo en 3-D es en realidad una precuela de El Viaje al Oeste, la historia mucho hablado de las aventuras del Rey Mono en el camino a la India.",
+          "rating": 5.57,
+          "year": "2014",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Familia",
+            "Fantasía"
+          ],
+          "cast": "Donnie Yen, 郭富城, 陳喬恩, Chow Yun-fat, 何润东",
+          "posterUrl": "https://image.tmdb.org/t/p/original/j1QQuO0QF0K895YO4KuFpW9xZW3.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/js1bXvDkJsDgfiCZftijT8GuBnB.jpg",
+          "slug": "viaje-al-oeste-las-aventuras-del-rey-mono",
+          "tmdbId": "119892",
+          "type": "movie",
+          "duration": "120 min"
+        },
         {
           "title": "Maserati: The Brothers",
           "synopsis": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
@@ -374,24 +393,6 @@
           "tmdbId": "1089598",
           "type": "movie",
           "duration": "123 min"
-        },
-        {
-          "title": "Persiguiendo a Michael",
-          "synopsis": "Sonia, una joven a la que le diagnostican párkinson y, lejos de venirse abajo, la enfermedad le impulsa a vivir de otra manera. Junto con su grupo de musicoterapia y el profesor, Pedro, buscará la forma de llegar hasta un ilustre enfermo de parkinson: Michael J.Fox.",
-          "rating": 0,
-          "year": "2027",
-          "genres": [
-            "Drama",
-            "Comedia",
-            "Música"
-          ],
-          "cast": "Nuria Herrero, Michel Noher, Lorena López, Paco Tous, Vito Sanz",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vV6UXdEyUZDrNnOSzrTJW5h2TZk.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cCz4shNAdaNty1E5iuR6nacr27H.jpg",
-          "slug": "persiguiendo-a-michael",
-          "tmdbId": "1825580",
-          "type": "movie",
-          "duration": "101 min"
         }
       ]
     },
@@ -584,6 +585,58 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Dragon Ball Super: Beerus",
+          "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
+          "rating": 9.61,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Masako Nozawa, Ryo Horikawa, Naoko Watanabe, Unsho Ishizuka, Koichi Yamadera",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
+          "slug": "dragon-ball-super-beerus",
+          "tmdbId": "312359",
+          "type": "series"
+        },
+        {
+          "title": "Ciudad de Dios: La lucha sigue",
+          "synopsis": "Una comunidad atrapada en un conflicto brutal entre traficantes, policía y grupos paramilitares se une para luchar contra sus opresores.",
+          "rating": 7.6,
+          "year": "2024",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "Alexandre Rodrigues, Roberta Rodrigues, Andréia Horta, Sabrina Rosa, Dhonata Augusto",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eYrfhsICvQNMMs0TbxpKCFQtZXJ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
+          "slug": "ciudad-de-dios-la-lucha-sigue",
+          "tmdbId": "223397",
+          "type": "series"
+        },
+        {
+          "title": "El instituto",
+          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
+          "rating": 7.5,
+          "year": "2025",
+          "genres": [
+            "Misterio",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+          "slug": "el-instituto",
+          "tmdbId": "253372",
+          "type": "series"
+        },
+        {
           "title": "The Chosen (Los elegidos)",
           "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
           "rating": 8.88,
@@ -668,7 +721,7 @@
         {
           "title": "Percy Jackson y los dioses del Olimpo",
           "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-          "rating": 7.3,
+          "rating": 7.27,
           "year": "2023",
           "genres": [
             "Acción",
@@ -698,56 +751,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
           "slug": "todo-el-amor-que-guardamos",
           "tmdbId": "233732",
-          "type": "series"
-        },
-        {
-          "title": "Dexter: Resurrección",
-          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.5,
-          "year": "2025",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-          "slug": "dexter-resurreccion",
-          "tmdbId": "259909",
-          "type": "series"
-        },
-        {
-          "title": "Tulsa King",
-          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
-          "year": "2022",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-          "slug": "tulsa-king",
-          "tmdbId": "153312",
-          "type": "series"
-        },
-        {
-          "title": "Yellowjackets",
-          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
-          "year": "2021",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-          "slug": "yellowjackets",
-          "tmdbId": "117488",
           "type": "series"
         }
       ]
