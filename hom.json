@@ -109,6 +109,40 @@
   ],
   "seriesHero": [
     {
+      "title": "Blade Runner 2099",
+      "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "rating": 6.22,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Fantasía",
+        "Drama"
+      ],
+      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Shara Kim",
+      "posterUrl": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "slug": "blade-runner-2099",
+      "tmdbId": "171802",
+      "type": "series"
+    },
+    {
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.5,
+      "year": "2025",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
+      "type": "series"
+    },
+    {
       "title": "Trinity",
       "synopsis": "Tras conocer al secretario de Defensa, una heroica oficial de la Marina destapa un rastro de secretos que podrían vincularlo a una amenaza mundial.",
       "rating": 5.6,
@@ -126,54 +160,39 @@
       "type": "series"
     },
     {
-      "title": "La hora del diablo",
-      "synopsis": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-      "rating": 7.4,
+      "title": "El Señor de los Anillos: Los Anillos de Poder",
+      "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
+      "rating": 7.22,
       "year": "2022",
       "genres": [
-        "Misterio",
-        "Crimen",
-        "Drama"
-      ],
-      "cast": "Jessica Raine, Peter Capaldi, Nikesh Patel, Phil Dunster, Benjamin Chivers",
-      "posterUrl": "https://image.tmdb.org/t/p/original/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6MJiYe6pTq91g3a8cWosYzF4DXR.jpg",
-      "slug": "la-hora-del-diablo",
-      "tmdbId": "157061",
-      "type": "series"
-    },
-    {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.54,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Blade Runner 2099",
-      "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "rating": 6.2,
-      "year": "2026",
-      "genres": [
+        "Acción",
+        "Aventura",
         "Ciencia ficción",
-        "Fantasía",
+        "Fantasía"
+      ],
+      "cast": "Charlie Vickers, Morfydd Clark, Robert Aramayo, Owain Arthur, Sophia Nomvete",
+      "posterUrl": "https://image.tmdb.org/t/p/original/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "slug": "el-senor-de-los-anillos-los-anillos-de-poder",
+      "tmdbId": "84773",
+      "type": "series"
+    },
+    {
+      "title": "The Chosen (Los elegidos)",
+      "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+      "rating": 8.88,
+      "year": "2019",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Familia",
         "Drama"
       ],
-      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Cynthia Sikes Yorkin",
-      "posterUrl": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "slug": "blade-runner-2099",
-      "tmdbId": "171802",
+      "cast": "Elizabeth Tabish",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "slug": "the-chosen-los-elegidos",
+      "tmdbId": "85077",
       "type": "series"
     },
     {
@@ -191,23 +210,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
       "slug": "el-cuerpo",
       "tmdbId": "291507",
-      "type": "series"
-    },
-    {
-      "title": "Tulsa King",
-      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
-      "year": "2022",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "slug": "tulsa-king",
-      "tmdbId": "153312",
       "type": "series"
     }
   ],
@@ -469,6 +471,23 @@
           "duration": "35 min"
         },
         {
+          "title": "Maserati: The Brothers",
+          "synopsis": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
+          "rating": 3.5,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Historia"
+          ],
+          "cast": "Michele Morrone, Salvatore Esposito, Leonardo Ferrari, Matteo Bassi, Damiano Pacchiani",
+          "posterUrl": "https://image.tmdb.org/t/p/original/uMqSH5wp4BaKBPKPv87BTgcg0cQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
+          "slug": "maserati-the-brothers",
+          "tmdbId": "1096831",
+          "type": "movie",
+          "duration": "92 min"
+        },
+        {
           "title": "Atrapada en las vacaciones",
           "synopsis": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
           "rating": 6,
@@ -505,6 +524,40 @@
           "duration": "114 min"
         },
         {
+          "title": "Behemoth!",
+          "synopsis": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
+          "rating": 7.15,
+          "year": "2026",
+          "genres": [
+            "Música",
+            "Drama"
+          ],
+          "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria",
+          "posterUrl": "https://image.tmdb.org/t/p/original/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
+          "slug": "behemoth-1452168",
+          "tmdbId": "1452168",
+          "type": "movie",
+          "duration": "127 min"
+        },
+        {
+          "title": "Noche de paz 2",
+          "synopsis": "Cuando Santa olvida el verdadero significado de la Navidad, se encuentra en el corazón de un animado centro comercial que necesita desesperadamente su ayuda. Sin su magia, deberá buscar otra forma de enfrentarse a los matones que amenazan el lugar, y el tiempo se agota. Santa tendrá que recuperar su fe en la bondad y pedir refuerzos de última hora a la única persona con la que ningún villano quiere meterse: la señora Claus.",
+          "rating": 6.9,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Comedia"
+          ],
+          "cast": "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris, Joe Pantoliano",
+          "posterUrl": "https://image.tmdb.org/t/p/original/umpPayqiHjj6ErEC4c1IJ8N28SN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
+          "slug": "noche-de-paz-2",
+          "tmdbId": "1078446",
+          "type": "movie",
+          "duration": "110 min"
+        },
+        {
           "title": "Padre de familia: The Peter Clause",
           "synopsis": "Brian descubre que el chocolate le da una voz angelical, pero le advierten que si come demasiado, morirá. Mientras tanto, Peter está devastado porque eligen a Cleveland para hacer de Papá Noel en su lugar.",
           "rating": 0,
@@ -520,57 +573,6 @@
           "tmdbId": "1827764",
           "type": "movie",
           "duration": "24 min"
-        },
-        {
-          "title": "Secretos",
-          "synopsis": "Pami, una extrabajadora sexual, ha conseguido llevar una vida tranquila junto a su hija, pero su violento ex vuelve y amenaza con destrozar lo que tanto luchó por proteger.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Drama"
-          ],
-          "cast": "Sha Ine Febriyanti, Abimana Aryasatya, Shenina Cinnamon, Ruth Marini, Aufa Assegaf",
-          "posterUrl": "https://image.tmdb.org/t/p/original/GUku1L12A2adz2f3wzznYAEi3s.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
-          "slug": "secretos",
-          "tmdbId": "1616675",
-          "type": "movie",
-          "duration": "129 min"
-        },
-        {
-          "title": "Holiday Ever After: Un deseo de Navidad en Disney",
-          "synopsis": "Tras una desastrosa cita a ciegas, Lindsey y Philip se reencuentran en Walt Disney World Resort, donde un deseo navideño los hace pasar del \"jamás\" al \"para siempre\".",
-          "rating": 7.7,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Comedia"
-          ],
-          "cast": "Lacey Chabert, Travis Van Winkle, Christy Carlson Romano, Richard Kind, Bryce Durfee",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1Fgnu9qD4sshTWdow5TCxLpU0oh.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-          "slug": "holiday-ever-after-un-deseo-de-navidad-en-disney",
-          "tmdbId": "1594516",
-          "type": "movie",
-          "duration": "85 min"
-        },
-        {
-          "title": "Quasimodo, el alma de París",
-          "synopsis": "París, 1830. Mientras el cólera se extiende, un jorobado al que persiguen para hacer experimentos médicos con él se ve atrapado entre la inestabilidad política y un amor imposible.",
-          "rating": 8.6,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Romance"
-          ],
-          "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky",
-          "posterUrl": "https://image.tmdb.org/t/p/original/4EEuqprSmPmQhgRfGlqzlL97R2b.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-          "slug": "quasimodo-el-alma-de-paris",
-          "tmdbId": "1480665",
-          "type": "movie",
-          "duration": "106 min"
         }
       ]
     }
@@ -581,6 +583,24 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "The Chosen (Los elegidos)",
+          "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
+          "rating": 8.88,
+          "year": "2019",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Familia",
+            "Drama"
+          ],
+          "cast": "Elizabeth Tabish",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+          "slug": "the-chosen-los-elegidos",
+          "tmdbId": "85077",
+          "type": "series"
+        },
         {
           "title": "9-1-1",
           "synopsis": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
@@ -683,7 +703,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.54,
+          "rating": 8.5,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -728,21 +748,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
           "slug": "yellowjackets",
           "tmdbId": "117488",
-          "type": "series"
-        },
-        {
-          "title": "Las llamas del poder",
-          "synopsis": "Una princesa destronada quiere recuperar el trono que le han usurpado a su linaje. En un reino infestado de traición, viste su honra de venganza, lista para derramar la sangre de los que han faltado a su lealtad.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "พิมพ์ชนก ลือวิเศษไพบูลย์, นริลญา กุลมงคลเพชร, เขมนิจ จามิกรณ์, ปริญ สุภารัตน์, Pakorn Chatborirak",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
-          "slug": "las-llamas-del-poder",
-          "tmdbId": "334379",
           "type": "series"
         }
       ]
@@ -895,7 +900,7 @@
         {
           "title": "El chico que robó miles de millones",
           "synopsis": "A los 30 años, Sam Bankman-Fried dirigía un imperio de criptomonedas valorado en 32 000 millones de dólares hasta que fue condenado por sustraer 8000 millones de dólares de los fondos de sus clientes, convirtiéndose en uno de los mayores fraudes de la historia de EE. UU. Por primera vez, cuenta su historia desde la cárcel. ¿Fue un fraude o un riesgo que se le fue de las manos?",
-          "rating": 3.63,
+          "rating": 5,
           "year": "2026",
           "genres": [
             "Documental",
