@@ -19,6 +19,24 @@
       "duration": "109 min"
     },
     {
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
+      "year": "2026",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
+      "type": "movie",
+      "duration": "173 min"
+    },
+    {
       "title": "En busca del saco mágico",
       "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
       "rating": 5.9,
@@ -36,23 +54,6 @@
       "tmdbId": "1137888",
       "type": "movie",
       "duration": "114 min"
-    },
-    {
-      "title": "The Gallerist",
-      "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-      "rating": 6.2,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
-      "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-      "slug": "the-gallerist",
-      "tmdbId": "1379537",
-      "type": "movie",
-      "duration": "94 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -73,60 +74,42 @@
       "duration": "145 min"
     },
     {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
+      "title": "Wildwood: El Bosque Salvaje",
+      "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
+        "Animación",
         "Aventura",
-        "Acción",
         "Fantasía"
       ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
+      "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "slug": "wildwood-el-bosque-salvaje",
+      "tmdbId": "791523",
       "type": "movie",
-      "duration": "173 min"
+      "duration": "132 min"
     },
     {
-      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
-      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.31,
+      "title": "The Gallerist",
+      "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
+      "rating": 6.2,
       "year": "2026",
       "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
+        "Comedia",
+        "Drama"
       ],
-      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
-      "tmdbId": "1300968",
+      "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
+      "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+      "slug": "the-gallerist",
+      "tmdbId": "1379537",
       "type": "movie",
-      "duration": "159 min"
+      "duration": "94 min"
     }
   ],
   "seriesHero": [
-    {
-      "title": "Blade Runner 2099",
-      "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "rating": 6.22,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Fantasía",
-        "Drama"
-      ],
-      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Shara Kim",
-      "posterUrl": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-      "slug": "blade-runner-2099",
-      "tmdbId": "171802",
-      "type": "series"
-    },
     {
       "title": "The Chosen (Los elegidos)",
       "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
@@ -146,41 +129,9 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Orgullo y Prejuicio",
-      "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-      "rating": 5.3,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "slug": "orgullo-y-prejuicio",
-      "tmdbId": "288672",
-      "type": "series"
-    },
-    {
       "title": "El Señor de los Anillos: Los Anillos de Poder",
       "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-      "rating": 7.22,
+      "rating": 7.2,
       "year": "2022",
       "genres": [
         "Acción",
@@ -196,20 +147,72 @@
       "type": "series"
     },
     {
-      "title": "La hora del diablo",
-      "synopsis": "Lucy se despierta todas las noches con visiones aterradoras exactamente a las 3:33 am: la hora del diablo. Cuando el nombre de Lucy se relaciona inexplicablemente con una serie de brutales asesinatos en el área, las respuestas que la han eludido todos estos años finalmente se enfocarán.",
-      "rating": 7.4,
-      "year": "2022",
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.54,
+      "year": "2025",
       "genres": [
-        "Misterio",
         "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
+      "type": "series"
+    },
+    {
+      "title": "Blade Runner 2099",
+      "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
+      "rating": 6.23,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Fantasía",
         "Drama"
       ],
-      "cast": "Jessica Raine, Peter Capaldi, Nikesh Patel, Phil Dunster, Benjamin Chivers",
-      "posterUrl": "https://image.tmdb.org/t/p/original/dlpWn4myksmqq5wolzHmdlKgUjI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6MJiYe6pTq91g3a8cWosYzF4DXR.jpg",
-      "slug": "la-hora-del-diablo",
-      "tmdbId": "157061",
+      "cast": "Michelle Yeoh, Hunter Schafer, Dimitri Abold, Lewis Gribben, Shara Kim",
+      "posterUrl": "https://image.tmdb.org/t/p/original/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+      "slug": "blade-runner-2099",
+      "tmdbId": "171802",
+      "type": "series"
+    },
+    {
+      "title": "Marshals: Una historia de Yellowstone",
+      "synopsis": "Kayce Dutton, un ex SEAL de la Marina, deja el rancho Yellowstone para unirse a los U.S. Marshals. Utiliza sus habilidades como vaquero y militar para luchar contra el crimen en Montana mientras lidia con los lazos familiares y el desgaste mental de las fuerzas del orden.",
+      "rating": 7.99,
+      "year": "2026",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Luke Grimes, Logan Marshall-Green, Arielle Kebbel, Ash Santos, Tatanka Means",
+      "posterUrl": "https://image.tmdb.org/t/p/original/eYY0w7tyAQrwoAT6fpw8gIxeWhv.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg",
+      "slug": "marshals-una-historia-de-yellowstone",
+      "tmdbId": "290856",
+      "type": "series"
+    },
+    {
+      "title": "Nocturno",
+      "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "rating": 7.53,
+      "year": "2026",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
+      "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "slug": "nocturno",
+      "tmdbId": "292741",
       "type": "series"
     }
   ],
@@ -219,6 +222,93 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "1 1/2 Hora",
+          "synopsis": "Toma larga y sin cortes sobre la vida de ANA, quien recientemente se divorció y tiene una hija, ANA ha comenzado una relación pero quiere que alguien sepa al respecto. Esa mañana Ana recibió una llamada diciendo que su hija estaba llamada y que debía recogerla en la escuela, pero en la escuela nadie sabe dónde está su hija. Allí recibe una llamada desconocida del secuestrador que tiene a su hija y comienzan a chantajearla. Si quiere recuperar a su hija, debe hacer cualquier cosa y poco a poco se va aislando. Finalmente ANA se encuentra cara a cara con el secuestrador.",
+          "rating": 5,
+          "year": "2017",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Jennifer Landa, Jorge Verdú, Martín Elorrieta, Eduardo Espí",
+          "posterUrl": "https://image.tmdb.org/t/p/original/geAH9m48gONcbEMt9j1LMxPQOXa.jpg",
+          "backdropUrl": null,
+          "slug": "1-12-hora",
+          "tmdbId": "499819",
+          "type": "movie",
+          "duration": "82 min"
+        },
+        {
+          "title": "DreamQuil",
+          "synopsis": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
+          "rating": 5.96,
+          "year": "2026",
+          "genres": [
+            "Terror",
+            "Misterio",
+            "Ciencia ficción",
+            "Suspenso"
+          ],
+          "cast": "Elizabeth Banks, Juliette Lewis, Kathryn Newton, Sofia Boutella, John C. Reilly",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
+          "slug": "dreamquil",
+          "tmdbId": "1125627",
+          "type": "movie",
+          "duration": "89 min"
+        },
+        {
+          "title": "Wildwood: El Bosque Salvaje",
+          "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+          "rating": 8.5,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Aventura",
+            "Fantasía"
+          ],
+          "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+          "slug": "wildwood-el-bosque-salvaje",
+          "tmdbId": "791523",
+          "type": "movie",
+          "duration": "132 min"
+        },
+        {
+          "title": "Klara y el Sol",
+          "synopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto.",
+          "rating": 6.2,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Drama"
+          ],
+          "cast": "Jenna Ortega, Amy Adams, Mia Tharia, Aran Murphy, Steve Buscemi",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5bHjVU75RMNAbfYRZidFwuDjniD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2Zk5jRXUlrfkU3RsutMPMHey1Y.jpg",
+          "slug": "klara-y-el-sol",
+          "tmdbId": "858035",
+          "type": "movie",
+          "duration": "116 min"
+        },
+        {
+          "title": "S.O.S. Ya es Navidad",
+          "synopsis": "Aunque ama la Navidad, la elfa de Santa, Christine (Summer Glau) ,se pregunta si podría haber más en la vida que hacer juguetes en el Polo Norte. Cuando Papá Noel recibe un deseo de emergencia de un niño pequeño en Los Ángeles, coloca a Christine en una misión especial, enviándola a Los Ángeles para darle a la mamá de la familia VanCamp Sara (Eva La Rue), papá Scott (Dan Gauthier) y sus dos hijos. los niños Ally (Izabela Vidovic) y Will (Mason Cook), un despertador navideño. ¿Fallará  en su tarea y será enviada de regreso al Polo Norte para siempre, o los VanCamps volverán a sentir el significado de la Navidad?",
+          "rating": 6.11,
+          "year": "2012",
+          "genres": [
+            "Familia",
+            "Fantasía"
+          ],
+          "cast": "Summer Glau, Dan Gauthier, Eva LaRue, Izabela Vidovic, Mason Cook",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tyYMrzn96WbQBuyNuk9CfEMtzUU.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eCLpCayt0ww1zZqAXGfxG6UG9x6.jpg",
+          "slug": "sos-ya-es-navidad",
+          "tmdbId": "149235",
+          "type": "movie",
+          "duration": "84 min"
+        },
         {
           "title": "Viaje al Oeste. Las aventuras del Rey Mono",
           "synopsis": "Sun Wukong, (El Rey Mono) es un mono nacido de una piedra celestial que adquiere poderes sobrenaturales. Tras rebelarse contra el cielo y ser encarcelado bajo una montaña de 500 años, que más tarde acompaña al monje Xuanzang en un viaje a la India. Por lo tanto, según la leyenda, el budismo es llevado a la antigua China. Esta historia muy querido, es una parte tan importante de la cultura asiática como La Ilíada y la Odisea o El mago de Oz se encuentran al oeste. Esta primera entrega de una trilogía de películas de acción en vivo en 3-D es en realidad una precuela de El Viaje al Oeste, la historia mucho hablado de las aventuras del Rey Mono en el camino a la India.",
@@ -306,93 +396,6 @@
           "tmdbId": "381902",
           "type": "movie",
           "duration": "119 min"
-        },
-        {
-          "title": "La Leyenda del Rey Mono: El Regreso del Héroe",
-          "synopsis": "El todopoderoso Rey Mono una vez vagó libremente entre el Cielo y la Tierra, pero después de enfadar a los Dioses, fue encarcelado dentro de una jaula de hielo en las profundidades de las montañas. 500 años después, los monstruos atacan una pequeña aldea y un niño huye a las montañas. Sin saberlo, el niño libera al Rey Mono de su maldición. Con la ayuda y el ánimo de este niño especial, el Rey Mono intentará salvar al pueblo de los malvados monstruos.",
-          "rating": 6.93,
-          "year": "2015",
-          "genres": [
-            "Fantasía",
-            "Animación",
-            "Comedia"
-          ],
-          "cast": "张磊, Lin Zijie, Wenlun Wu, Tong Zirong, Liu Jiurong",
-          "posterUrl": "https://image.tmdb.org/t/p/original/qdoffackpaTEBcrVSgEG4TFv6q8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xESy6kg2k4JsGzHU0ILkOL9qYec.jpg",
-          "slug": "la-leyenda-del-rey-mono-el-regreso-del-heroe",
-          "tmdbId": "351694",
-          "type": "movie",
-          "duration": "90 min"
-        },
-        {
-          "title": "To Your Island",
-          "synopsis": "A paper crane from his ex-boyfriend, a fantasy island composed of his memory, a rabbit with amnesia, some are covered, traces of separation and love. The film is adapted from the Jinjiang Literature City novel \"To Your Island\".",
-          "rating": 6.4,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Animación",
-            "Fantasía"
-          ],
-          "cast": "夏天妹妹, 张福正",
-          "posterUrl": "https://image.tmdb.org/t/p/original/goewchMbcsmo8xtM4tvTHpKA4oB.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sUtCmlkUcup2aI10p5XxVELaFbg.jpg",
-          "slug": "to-your-island",
-          "tmdbId": "1724637",
-          "type": "movie"
-        },
-        {
-          "title": "Sobreviviendo a la Navidad",
-          "synopsis": "Consciente de que le espera otra Navidad solo, el rico ejecutivo Drew Latham (Ben Affleck) decide regresar a la idílica casa de su infancia para recordar la época navideña con su familia. El único problema es que las personas que ahora viven en la casa no son la familia de Drew. Decidido a disfrutar de unas fiestas navideñas a la vieja usanza, soborna a sus nuevos \"padres\" dándoles una pequeña fortuna con la condición de que le dejen pasar las fiestas en su casa y finjan que es su hijo. Cuando los Valco ya empiezan a preguntarse si hay dinero suficiente para aguantar a Drew y su idea de cómo debe ser la Navidad, su auténtica hija, Alicia, vuelve a casa nada dispuesta a adoptar al nuevo \"hermano\".",
-          "rating": 5.74,
-          "year": "2004",
-          "genres": [
-            "Comedia",
-            "Romance"
-          ],
-          "cast": "Ben Affleck, James Gandolfini, Christina Applegate, Catherine O'Hara, Josh Zuckerman",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eCfZl8fByChUZkIdpXWjgtXnvMR.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7aRm8GSxrPhJK671kVADYgmJy7w.jpg",
-          "slug": "sobreviviendo-a-la-navidad",
-          "tmdbId": "15566",
-          "type": "movie",
-          "duration": "91 min"
-        },
-        {
-          "title": "Kung Fu Soccer",
-          "synopsis": "Dismissed as underdogs before they even step onto the pitch, the Emei Women's Football Team enters the prestigious Supreme Invincible Cup determined to prove everyone wrong. Led by captain Shuangshuang, star striker Yulong, and mentor Xu Feng, the team combines martial arts mastery with football skill in a thrilling quest for victory. Against mounting challenges and impossible odds, they fight to make their mark and chase their championship dream.",
-          "rating": 5.8,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Comedia",
-            "Fantasía"
-          ],
-          "cast": "张小斐, 迪丽热巴, 张艺兴, 劉嘉玲, 胡予安",
-          "posterUrl": "https://image.tmdb.org/t/p/original/jc1SybJxwSqZMATFghslCk011Wp.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/J1UgJwRxDQS92kw75KgeVFZMHf.jpg",
-          "slug": "kung-fu-soccer",
-          "tmdbId": "1491920",
-          "type": "movie",
-          "duration": "106 min"
-        },
-        {
-          "title": "Dunhuang Warriors",
-          "synopsis": "During a time of unrest in Shazhou, a once-prosperous Tang Dynasty outpost now under Tibetan control, a rebellion led by Zhang Yichao sparks hope for liberation. As the conflict intensifies, a group of unlikely heroes—including a thief, a deserter, and a general’s daughter—unite to fight for their people’s freedom.",
-          "rating": 6.17,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Historia"
-          ],
-          "cast": "章宇, 窦骁, Lv Liang, 蔡鹭, Zhao Yunzhuo",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zIzru6pQiHi9FNWZ4W3Gx2a9uor.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/qGdeXBDEMCT6MWtM60VqeHmhhx4.jpg",
-          "slug": "dunhuang-warriors",
-          "tmdbId": "1089598",
-          "type": "movie",
-          "duration": "123 min"
         }
       ]
     },
@@ -585,6 +588,25 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Sin senos sí hay paraíso",
+          "synopsis": "Catalina Manrique es hija de Doña Hilda y Albeiro y nació el día en que su madre se enteró que su hija mayor había sido asesinada. Hilda, destrozada por la muerte de su hija Catalina, la grande decidió que su segunda hija llevaría el mismo nombre. La infancia de Catalina, la pequeña estará marcada por el fantasma de su difunta hermana, ya que su madre y su padre harán todo lo posible para alejarla del entorno de mafiosos que acabaron con la vida de su primera hija. Catalina tendrá que desenterrar los dolorosos secretos de sus padres y soportar la maldad de La Diabla, quien tratará de convencerla de operarse los senos para ofrecerle su inocencia y virginidad a los narcos y políticos poderosos. Pero lo que muchos no saben es que Catalina tiene una personalidad desafiante y demostrará que sin senos sí hay paraíso.",
+          "rating": 7.6,
+          "year": "2016",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Carmen Villalobos, Carolina Gaitán, Fabián Ríos, Catherine Siachoque, Juan Pablo Urrego",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7lBJ6lOS0uQqsH13U9iMTikawQS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oAkpvVvoyZWMo9cpNk3aQoVKsjM.jpg",
+          "slug": "sin-senos-si-hay-paraiso",
+          "tmdbId": "67335",
+          "type": "series"
+        },
+        {
           "title": "Dragon Ball Super: Beerus",
           "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
           "rating": 9.61,
@@ -721,7 +743,7 @@
         {
           "title": "Percy Jackson y los dioses del Olimpo",
           "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-          "rating": 7.27,
+          "rating": 7.3,
           "year": "2023",
           "genres": [
             "Acción",
@@ -736,21 +758,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
           "slug": "percy-jackson-y-los-dioses-del-olimpo",
           "tmdbId": "103540",
-          "type": "series"
-        },
-        {
-          "title": "Todo el amor que guardamos",
-          "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
-          "rating": 8.8,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali, Ahmed Ali Akbar",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
-          "slug": "todo-el-amor-que-guardamos",
-          "tmdbId": "233732",
           "type": "series"
         }
       ]
