@@ -110,6 +110,21 @@
   ],
   "seriesHero": [
     {
+      "title": "Maxton Hall: Un mundo entre nosotros",
+      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "rating": 8.3,
+      "year": "2024",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "slug": "maxton-hall-die-welt-zwischen-uns",
+      "tmdbId": "250670",
+      "type": "series"
+    },
+    {
       "title": "Solo asesinatos en el edificio",
       "synopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
       "rating": 8.4,
@@ -127,41 +142,9 @@
       "type": "series"
     },
     {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.35,
-      "year": "2024",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "",
-      "posterUrl": "https://image.tmdb.org/t/p/original/mHmuHBEKJ8muABCzhAUd8g3WHVK.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dkhjP3GK44gkxmKzrgYzHs8hbtf.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
-      "type": "series"
-    },
-    {
-      "title": "El cuerpo",
-      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "rating": 7.9,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "slug": "el-cuerpo",
-      "tmdbId": "291507",
-      "type": "series"
-    },
-    {
       "title": "Blade Runner 2099",
       "synopsis": "Cora, una fugitiva convertida en Blade Runner, se alía con Olwen, una replicante moribunda, para dar caza a un fugitivo en un Los Ángeles renacido. Juntas descubren una verdad que amenaza con destruir su frágil ciudad.",
-      "rating": 6.24,
+      "rating": 6.29,
       "year": "2026",
       "genres": [
         "Ciencia ficción",
@@ -176,38 +159,53 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.54,
-      "year": "2025",
+      "title": "Mono malo",
+      "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+      "rating": 7.18,
+      "year": "2024",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
+        "Comedia",
+        "Crimen"
       ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
+      "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+      "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "slug": "mono-malo",
+      "tmdbId": "130853",
       "type": "series"
     },
     {
-      "title": "The Chosen (Los elegidos)",
-      "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-      "rating": 8.88,
-      "year": "2019",
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
       "genres": [
-        "Acción",
-        "Aventura",
-        "Familia",
+        "Misterio",
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
+      "type": "series"
+    },
+    {
+      "title": "Sticks: Cracks del golf",
+      "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+      "rating": 7.35,
+      "year": "2025",
+      "genres": [
+        "Comedia",
         "Drama"
       ],
-      "cast": "Elizabeth Tabish",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "slug": "the-chosen-los-elegidos",
-      "tmdbId": "85077",
+      "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+      "slug": "sticks-cracks-del-golf",
+      "tmdbId": "248830",
       "type": "series"
     }
   ],
@@ -217,6 +215,40 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Las chicas no lloran",
+          "synopsis": "En un pueblo de Nueva Zelanda en 2006, una chica de 14 años lucha por parecer mayor mientras lidia con sus sentimientos. La llegada de su hermana y su amiga Freya despierta en Sid una búsqueda de autoconocimiento en medio de fiestas y amistades.",
+          "rating": 5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Ani Palmer, Rain Spencer, Noah Taylor, Tara Canton, Beatrix Wolfe",
+          "posterUrl": "https://image.tmdb.org/t/p/original/gqF1aeQb2NuX1r5JPmX66HI4J2L.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5SXqcE79Jn210KsFgIyIy7t1Kdo.jpg",
+          "slug": "las-chicas-no-lloran",
+          "tmdbId": "1477963",
+          "type": "movie",
+          "duration": "100 min"
+        },
+        {
+          "title": "November 1963",
+          "synopsis": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
+          "rating": 5.9,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Suspenso",
+            "Drama"
+          ],
+          "cast": "John Travolta, Dermot Mulroney, Mandy Patinkin, Jefferson White, Robert Carlyle",
+          "posterUrl": "https://image.tmdb.org/t/p/original/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mFg8dG2mDA4MIHJ0Leu2FZvMCGJ.jpg",
+          "slug": "november-1963",
+          "tmdbId": "1287520",
+          "type": "movie",
+          "duration": "105 min"
+        },
         {
           "title": "Eternal Return",
           "synopsis": "Sigue a Cass, una joven que ha llegado a un punto personal de invulnerabilidad emocional, hasta que conoce a Virgil, un cartógrafo. Junto con su compañero Malcolm, la pareja intentará viajar en el tiempo para despertar a Cass al amor nuevamente.",
@@ -353,43 +385,6 @@
           "tmdbId": "499819",
           "type": "movie",
           "duration": "82 min"
-        },
-        {
-          "title": "DreamQuil",
-          "synopsis": "In a near future where poor air quality forces people into virtual lives, a dissatisfied mother joins a digital wellness retreat, only to return home and discover that a robotic replacement has taken her place, leading to a sinister mystery.",
-          "rating": 5.96,
-          "year": "2026",
-          "genres": [
-            "Terror",
-            "Misterio",
-            "Ciencia ficción",
-            "Suspenso"
-          ],
-          "cast": "Elizabeth Banks, Juliette Lewis, Kathryn Newton, Sofia Boutella, John C. Reilly",
-          "posterUrl": "https://image.tmdb.org/t/p/original/jiTZ0Ti3p7jfI80h6ppGSdqIuBt.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/aRfZdEvvPYAoJNn25qJTTYmcyi2.jpg",
-          "slug": "dreamquil",
-          "tmdbId": "1125627",
-          "type": "movie",
-          "duration": "89 min"
-        },
-        {
-          "title": "Wildwood: El Bosque Salvaje",
-          "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-          "rating": 8.5,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Aventura",
-            "Fantasía"
-          ],
-          "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-          "slug": "wildwood-el-bosque-salvaje",
-          "tmdbId": "791523",
-          "type": "movie",
-          "duration": "132 min"
         }
       ]
     },
@@ -582,6 +577,86 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Eternally Yours",
+          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
+          "rating": 8,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+          "slug": "eternally-yours",
+          "tmdbId": "313630",
+          "type": "series"
+        },
+        {
+          "title": "Sticks: Cracks del golf",
+          "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+          "rating": 7.35,
+          "year": "2025",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+          "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
+          "slug": "sticks-cracks-del-golf",
+          "tmdbId": "248830",
+          "type": "series"
+        },
+        {
+          "title": "Mono malo",
+          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+          "rating": 7.18,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+          "slug": "mono-malo",
+          "tmdbId": "130853",
+          "type": "series"
+        },
+        {
+          "title": "Maxton Hall: Un mundo entre nosotros",
+          "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+          "rating": 8.3,
+          "year": "2024",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+          "slug": "maxton-hall-die-welt-zwischen-uns",
+          "tmdbId": "250670",
+          "type": "series"
+        },
+        {
+          "title": "Buscando a Wanda",
+          "synopsis": "Cuando desaparece su hija, los Klatt deciden tomar cartas en el asunto y urden un plan disparatado: espiar al vecindario. A medida que avanzan en esta operación de espionaje de poca monta, van desvelando asombrosos secretos.",
+          "rating": 6.6,
+          "year": "2024",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Oliver Lansley",
+          "posterUrl": "https://image.tmdb.org/t/p/original/p3T1XtOvwBVaeG5tpB4sfhikng9.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oWHbBNiTU2vhRSXh0iZ8E7YBUsj.jpg",
+          "slug": "buscando-a-wanda",
+          "tmdbId": "234310",
+          "type": "series"
+        },
+        {
           "title": "Mujeres Asesinas",
           "synopsis": "Un grupo de mujeres con varios elementos en común. Sus vidas no fueron sencillas, ni serenas, ni felices. Lidiaron con parejas violentas, padres o madres manipuladores, jefes hostiles, situaciones de humillación e historias de venganza.",
           "rating": 7.2,
@@ -667,90 +742,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
           "slug": "dragon-ball-super-beerus",
           "tmdbId": "312359",
-          "type": "series"
-        },
-        {
-          "title": "Ciudad de Dios: La lucha sigue",
-          "synopsis": "Una comunidad atrapada en un conflicto brutal entre traficantes, policía y grupos paramilitares se une para luchar contra sus opresores.",
-          "rating": 7.6,
-          "year": "2024",
-          "genres": [
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Alexandre Rodrigues, Roberta Rodrigues, Andréia Horta, Sabrina Rosa, Dhonata Augusto",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eYrfhsICvQNMMs0TbxpKCFQtZXJ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
-          "slug": "ciudad-de-dios-la-lucha-sigue",
-          "tmdbId": "223397",
-          "type": "series"
-        },
-        {
-          "title": "El instituto",
-          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
-          "rating": 7.5,
-          "year": "2025",
-          "genres": [
-            "Misterio",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-          "slug": "el-instituto",
-          "tmdbId": "253372",
-          "type": "series"
-        },
-        {
-          "title": "The Chosen (Los elegidos)",
-          "synopsis": "Por primera vez, la historia más grande jamás contada se presenta en una serie de varias temporadas. Enfocada en los personajes y el contexto histórico de los Evangelios, la primera temporada del mayor proyecto audiovisual producido mediante crowdfunding nos muestra a personas como Pedro, Nicodemo, María Magdalena, Mateo y, por supuesto, Jesús, de una manera nunca vista antes en pantalla. La serie muestra la parte más auténtica e íntima de la vida y el ministerio de una de las figuras más importantes e influyentes de la Historia de la humanidad.",
-          "rating": 8.88,
-          "year": "2019",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Familia",
-            "Drama"
-          ],
-          "cast": "Elizabeth Tabish",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9HDsb3zEw7notQLXpJpN3kDMMl0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-          "slug": "the-chosen-los-elegidos",
-          "tmdbId": "85077",
-          "type": "series"
-        },
-        {
-          "title": "9-1-1",
-          "synopsis": "Se centra en las vidas y las carreras de los que reciben las llamadas de emergencia: policías, paramédicos, bomberos, gente que arriesga su vida para salvar a otros.",
-          "rating": 8.2,
-          "year": "2018",
-          "genres": [
-            "Drama",
-            "Crimen",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Angela Bassett, Jennifer Love Hewitt, Oliver Stark, Aisha Hinds, Kenneth Choi",
-          "posterUrl": "https://image.tmdb.org/t/p/original/n3IbaTXhPsnP68I5wsoKe7vchgS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-          "slug": "9-1-1",
-          "tmdbId": "75219",
-          "type": "series"
-        },
-        {
-          "title": "Amada mía: La esencia del deseo",
-          "synopsis": "Cuando Karan descubre que su mujer, Roshni, tiene una aventura, se dedica en cuerpo y alma a ayudarla a salir adelante... aunque eso le esté destrozando.",
-          "rating": 3.5,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "अदिति राव हैदरी, अर्जुन रामपाल, Avinash Tiwary, Ahsaas Channa, Ansh Pandey",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-          "slug": "amada-mia-la-esencia-del-deseo",
-          "tmdbId": "281722",
           "type": "series"
         }
       ]
