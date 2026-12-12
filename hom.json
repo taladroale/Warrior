@@ -1,6 +1,41 @@
 {
   "movieHero": [
     {
+      "title": "Un mal día",
+      "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
+      "rating": 6.48,
+      "year": "2026",
+      "genres": [
+        "Comedia"
+      ],
+      "cast": "Cameron Diaz, Ed O'Neill, Rhenzy Feliz, Danielle Brooks, John Higgins",
+      "posterUrl": "https://image.tmdb.org/t/p/original/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "slug": "un-mal-dia",
+      "tmdbId": "1515392",
+      "type": "movie",
+      "duration": "103 min"
+    },
+    {
+      "title": "En nombre de otro",
+      "synopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+      "rating": 10,
+      "year": "2026",
+      "genres": [
+        "Suspenso",
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez",
+      "posterUrl": "https://image.tmdb.org/t/p/original/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "slug": "en-nombre-de-otro",
+      "tmdbId": "1623160",
+      "type": "movie",
+      "duration": "126 min"
+    },
+    {
       "title": "Permafrost",
       "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
       "rating": 5.5,
@@ -17,6 +52,24 @@
       "tmdbId": "1625106",
       "type": "movie",
       "duration": "105 min"
+    },
+    {
+      "title": "Wildwood: El Bosque Salvaje",
+      "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+      "rating": 8.5,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía"
+      ],
+      "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "slug": "wildwood-el-bosque-salvaje",
+      "tmdbId": "791523",
+      "type": "movie",
+      "duration": "132 min"
     },
     {
       "title": "Clayface",
@@ -53,108 +106,9 @@
       "tmdbId": "1437511",
       "type": "movie",
       "duration": "122 min"
-    },
-    {
-      "title": "Wildwood: El Bosque Salvaje",
-      "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Aventura",
-        "Fantasía"
-      ],
-      "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
-      "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "slug": "wildwood-el-bosque-salvaje",
-      "tmdbId": "791523",
-      "type": "movie",
-      "duration": "132 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
-    },
-    {
-      "title": "Klara y el Sol",
-      "synopsis": "Una niña robot, creada con el propósito de prevenir la soledad, se propone salvar a una familia de humanos con el corazón roto.",
-      "rating": 6.2,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Drama"
-      ],
-      "cast": "Jenna Ortega, Amy Adams, Mia Tharia, Aran Murphy, Steve Buscemi",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5bHjVU75RMNAbfYRZidFwuDjniD.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/2Zk5jRXUlrfkU3RsutMPMHey1Y.jpg",
-      "slug": "klara-y-el-sol",
-      "tmdbId": "858035",
-      "type": "movie",
-      "duration": "116 min"
     }
   ],
   "seriesHero": [
-    {
-      "title": "Ciberestafadores",
-      "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
-      "rating": 2,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
-      "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "slug": "ciberestafadores",
-      "tmdbId": "336108",
-      "type": "series"
-    },
-    {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.3,
-      "year": "2024",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
-      "type": "series"
-    },
-    {
-      "title": "Motín",
-      "synopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
-      "rating": 6,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek",
-      "posterUrl": "https://image.tmdb.org/t/p/original/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "slug": "motin",
-      "tmdbId": "338215",
-      "type": "series"
-    },
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
@@ -173,20 +127,34 @@
       "type": "series"
     },
     {
-      "title": "Tulsa King",
-      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
-      "year": "2022",
+      "title": "Ciberestafadores",
+      "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
+      "rating": 2,
+      "year": "2026",
       "genres": [
-        "Crimen",
         "Drama",
-        "Comedia"
+        "Crimen"
       ],
-      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "slug": "tulsa-king",
-      "tmdbId": "153312",
+      "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
+      "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "slug": "ciberestafadores",
+      "tmdbId": "336108",
+      "type": "series"
+    },
+    {
+      "title": "Motín",
+      "synopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
+      "rating": 6,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek",
+      "posterUrl": "https://image.tmdb.org/t/p/original/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
+      "slug": "motin",
+      "tmdbId": "338215",
       "type": "series"
     },
     {
@@ -208,6 +176,38 @@
       "slug": "percy-jackson-y-los-dioses-del-olimpo",
       "tmdbId": "103540",
       "type": "series"
+    },
+    {
+      "title": "Maxton Hall: Un mundo entre nosotros",
+      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "rating": 8.3,
+      "year": "2024",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "slug": "maxton-hall-die-welt-zwischen-uns",
+      "tmdbId": "250670",
+      "type": "series"
+    },
+    {
+      "title": "Tulsa King",
+      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "rating": 8.32,
+      "year": "2022",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "slug": "tulsa-king",
+      "tmdbId": "153312",
+      "type": "series"
     }
   ],
   "movieSections": [
@@ -216,6 +216,128 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Viene y va",
+          "synopsis": "En Los Ángeles, AJ, un adolescente tímido, conoce a Kristen. Ella vive para el surf; a él le encanta el skateboarding y dibujar. Se enamoran locamente y un futuro feliz parece estar a su alcance. Pero todo cambia cuando Kristen se enfrenta a una repentina enfermedad. Juntos, afrontan la adversidad, impulsados por la fuerza de su amor, sus amigos y su nueva pasión compartida por el surf y el océano.",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Romance",
+            "Drama"
+          ],
+          "cast": "Rio Vega, Lyna Khoudri, Paul Kircher, Birane Ba, Gauthier Battoue",
+          "posterUrl": "https://image.tmdb.org/t/p/original/3Tv7InnAULXTS76B7apoZ5oYJXD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+          "slug": "viene-y-va",
+          "tmdbId": "947502",
+          "type": "movie",
+          "duration": "91 min"
+        },
+        {
+          "title": "Virtuosas",
+          "synopsis": "Lo que comienza como un retiro VIP para que las mujeres alcancen la mejor versión de sí mismas, pronto se transforma en un viaje absurdo y peligroso.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Terror",
+            "Comedia",
+            "Misterio"
+          ],
+          "cast": "Bruna Linzmeyer, Maria Galant, Juliana Lourenção, Sarah Motta, Brisa Marques",
+          "posterUrl": "https://image.tmdb.org/t/p/original/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
+          "slug": "virtuosas",
+          "tmdbId": "1419806",
+          "type": "movie",
+          "duration": "86 min"
+        },
+        {
+          "title": "En nombre de otro",
+          "synopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+          "slug": "en-nombre-de-otro",
+          "tmdbId": "1623160",
+          "type": "movie",
+          "duration": "126 min"
+        },
+        {
+          "title": "Escondida en mi cabeza",
+          "synopsis": "Erni pierde el mismo día su trabajo en un parque de atracciones y el amor de Coni. Esa noche, en un bar, un desconocido excéntrico lo convence de invertir toda su indemnización en bitcoins, poco antes de que un accidente lo deje en coma. Catorce años después despierta con su madre cubierta de deudas y una billetera virtual que vale millones, pero no recuerda la contraseña. Para recuperar esa fortuna y sostener a su familia, debe volver sobre su propio pasado.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Nicolás Furtado, Agustina Suásquita, Alejandra Flechner, Louta, Iair Said",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bkiAtGRwXhqa0EKmBYrkbx94Rzw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/yyeLKMyd2tqr36R0dMzFe9BQo2r.jpg",
+          "slug": "escondida-en-mi-cabeza",
+          "tmdbId": "1760646",
+          "type": "movie",
+          "duration": "99 min"
+        },
+        {
+          "title": "Un mal día",
+          "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
+          "rating": 6.48,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Cameron Diaz, Ed O'Neill, Rhenzy Feliz, Danielle Brooks, John Higgins",
+          "posterUrl": "https://image.tmdb.org/t/p/original/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+          "slug": "un-mal-dia",
+          "tmdbId": "1515392",
+          "type": "movie",
+          "duration": "103 min"
+        },
+        {
+          "title": "En trance",
+          "synopsis": "Simon (James McAvoy), un empleado de una casa de subastas, se asocia con una banda criminal para robar una valiosa obra de arte. Pero, tras recibir un golpe en la cabeza durante el atraco, descubre, al despertarse, que no recuerda dónde ha escondido el cuadro. Cuando ni las amenazas ni la tortura física logran arrancarle respuesta alguna, el líder de la banda (Vincent Cassel) contrata a una hipnoterapeuta (Rosario Dawson) para que le ayude a recordar.",
+          "rating": 6.62,
+          "year": "2013",
+          "genres": [
+            "Suspenso",
+            "Crimen",
+            "Misterio"
+          ],
+          "cast": "James McAvoy, Vincent Cassel, Rosario Dawson, Danny Sapani, Matt Cross",
+          "posterUrl": "https://image.tmdb.org/t/p/original/doqPDahogP1zyjOwdmOygCWTCaO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/qqqnNDiQx62xZsVRZnxhP8GguJf.jpg",
+          "slug": "trance",
+          "tmdbId": "68727",
+          "type": "movie",
+          "duration": "102 min"
+        },
+        {
+          "title": "Ink. El escándalo es noticia",
+          "synopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+          "rating": 6.5,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Historia"
+          ],
+          "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy",
+          "posterUrl": "https://image.tmdb.org/t/p/original/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+          "slug": "ink-el-escandalo-es-noticia",
+          "tmdbId": "1532610",
+          "type": "movie",
+          "duration": "116 min"
+        },
         {
           "title": "Permafrost",
           "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
@@ -267,130 +389,6 @@
           "tmdbId": "1458215",
           "type": "movie",
           "duration": "97 min"
-        },
-        {
-          "title": "Días de agosto",
-          "synopsis": "Juan y Gabriela, una pareja de universitarios, planean disfrutar de un verano idílico en el chalé familiar en la costa. Sin embargo, sus planes se tuercen cuando Fernando, el padre de Juan, aparece sin previo aviso acompañado de Mónica, su joven pareja.",
-          "rating": 4,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Romance",
-            "Suspenso"
-          ],
-          "cast": "Pau Simon, Berta Galo, Isaac Dos Santos, Roberto Álamo, Pilar Castro",
-          "posterUrl": "https://image.tmdb.org/t/p/original/uFgbJ2MdkYM7efgt8y2rvgoTJHh.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mvZW4OINNZ3EdIVI99Hy9p9gs4j.jpg",
-          "slug": "dias-de-agosto",
-          "tmdbId": "1514835",
-          "type": "movie"
-        },
-        {
-          "title": "The Golden Voice",
-          "synopsis": "A young street singer and a homeless veteran, both on a self-destructive path, battle dark times through friendship and music.",
-          "rating": 6,
-          "year": "2025",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Nick Nolte, Dharon Jones, Sydney Mae Díaz, Carmen Ruby Floyd, Lenny Steinline",
-          "posterUrl": "https://image.tmdb.org/t/p/original/exQZhSIBY79HEetphEZOC9VGuhm.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lt94hq1dS80Ema8Zoi0Pd8bYdaN.jpg",
-          "slug": "the-golden-voice",
-          "tmdbId": "1031731",
-          "type": "movie",
-          "duration": "86 min"
-        },
-        {
-          "title": "Girl on Edge",
-          "synopsis": "La patinadora artística Jiang lucha por salvar su carrera bajo la mirada despiadada de su madre y entrenador, Wang. En la pista, encuentra un espíritu afín en Zhong. Pero cuando Wang comienza a entrenar a Zhong, la tensión se acumula y la ambición de Jiang se convierte en una obsesión destructiva.",
-          "rating": 6.3,
-          "year": "2025",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "张子枫, 马伊琍, 丁湘源, 李孝谦, 于之乐",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vLTAgQJGfrYfoXgF9dgjoNOXCdq.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6AhO4G645SltMCaP2OnSVor7HDf.jpg",
-          "slug": "girl-on-edge",
-          "tmdbId": "1464818",
-          "type": "movie",
-          "duration": "105 min"
-        },
-        {
-          "title": "DRAGN",
-          "synopsis": "During a team-building retreat in a remote forest, a group of colleagues unwittingly becomes the prey of a rogue AI-driven drone.",
-          "rating": 4,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Acción",
-            "Terror",
-            "Suspenso"
-          ],
-          "cast": "James Paxton, Lilly Krug, Carlos Bardem, Alice Pagani, Jadran Malkovich",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sCfVHr5BUwwWETbaDJlEbYyUBrx.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8FJAKAcMHcjivv0uYAAGsA6DNJf.jpg",
-          "slug": "dragn",
-          "tmdbId": "1366242",
-          "type": "movie",
-          "duration": "91 min"
-        },
-        {
-          "title": "Woman on Top",
-          "synopsis": "Isabella es una gran cocinera brasileña que ha permitido que el restaurante de su marido en Bahia sea un éxito. Para controlar su enfermedad, debe colocarse encima de su marido, Toninho, cuando practican el sexo, lo que conduce a su machista esposo a cometer toda clase de infidelidades. Despechada lo abandona y se dirige a San Francisco junto a su amiga Mónica. Para curar su corazón partido se ofrece a la diosa del mar, Yemanja. Ésta le responderá... (FILMAFFINITY)",
-          "rating": 6.07,
-          "year": "2000",
-          "genres": [
-            "Comedia",
-            "Drama",
-            "Romance",
-            "Fantasía"
-          ],
-          "cast": "Penélope Cruz, Murilo Benício, Mark Feuerstein, John de Lancie, Anne Ramsay",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bEYQgIQjbOSe7twwxJBpTYctFlw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/fKcnrb49Pp6BJarmF0965ysBIsw.jpg",
-          "slug": "woman-on-top",
-          "tmdbId": "14629",
-          "type": "movie",
-          "duration": "92 min"
-        },
-        {
-          "title": "Death on the Border",
-          "synopsis": "Dos mujeres decididas compiten para escapar de sus relaciones abusivas con un sucio detective en el fondo, decidido a llevar a las niñas traficadas sexualmente a través de la frontera mexicana.",
-          "rating": 5.8,
-          "year": "2023",
-          "genres": [
-            "Crimen",
-            "Suspenso"
-          ],
-          "cast": "Shannon Elizabeth, Danny Trejo, Eric Roberts, Frank Whaley, Kiko Ellsworth",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vtWSe62cGrrijrf4k4GX0tTse0i.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8bfts544SQzWK1UuJBV5wrwEGEh.jpg",
-          "slug": "death-on-the-border",
-          "tmdbId": "1186052",
-          "type": "movie",
-          "duration": "95 min"
-        },
-        {
-          "title": "Ring: The Spiral",
-          "synopsis": "Adaptación de la novela de Kôji Suzuki.  El profesor Ryuji Takayama (el ex marido de Asakawa) ha muerto. Éste poseía extraños poderes de telepatía y premonición. En la investigación descubrirán que el profesor murió por un ataque al corazón producido por un tumor en la garganta. ¿Qué será lo que propaga el virus que provoca los mortales tumores?",
-          "rating": 5.39,
-          "year": "1998",
-          "genres": [
-            "Fantasía",
-            "Terror",
-            "Misterio",
-            "Suspenso"
-          ],
-          "cast": "佐藤浩市, 中谷美紀, 佐伯日菜子, 鶴見辰吾, 小木茂光",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bRJwuJCkZZMsqzCyiM6frbDXljk.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lKcnwEruAPjwVUxUqx1r3nCHh1p.jpg",
-          "slug": "ring-the-spiral",
-          "tmdbId": "9706",
-          "type": "movie",
-          "duration": "97 min"
         }
       ]
     },
@@ -399,6 +397,41 @@
       "type": "movie",
       "seeMoreSlug": "estrenos",
       "items": [
+        {
+          "title": "Un mal día",
+          "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
+          "rating": 6.48,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Cameron Diaz, Ed O'Neill, Rhenzy Feliz, Danielle Brooks, John Higgins",
+          "posterUrl": "https://image.tmdb.org/t/p/original/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+          "slug": "un-mal-dia",
+          "tmdbId": "1515392",
+          "type": "movie",
+          "duration": "103 min"
+        },
+        {
+          "title": "En nombre de otro",
+          "synopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+          "slug": "en-nombre-de-otro",
+          "tmdbId": "1623160",
+          "type": "movie",
+          "duration": "126 min"
+        },
         {
           "title": "Permafrost",
           "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
@@ -416,6 +449,23 @@
           "tmdbId": "1625106",
           "type": "movie",
           "duration": "105 min"
+        },
+        {
+          "title": "Ink. El escándalo es noticia",
+          "synopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
+          "rating": 6.5,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Historia"
+          ],
+          "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy",
+          "posterUrl": "https://image.tmdb.org/t/p/original/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
+          "slug": "ink-el-escandalo-es-noticia",
+          "tmdbId": "1532610",
+          "type": "movie",
+          "duration": "116 min"
         },
         {
           "title": "The Gallerist",
@@ -520,59 +570,6 @@
           "tmdbId": "1096831",
           "type": "movie",
           "duration": "92 min"
-        },
-        {
-          "title": "Atrapada en las vacaciones",
-          "synopsis": "Tras un monumental fracaso amoroso, una veinteañera sin rumbo fijo se ve atrapada en un bucle temporal que la obliga a vivir la misma Navidad en la cabaña de su familia una y otra vez hasta que descubra lo que realmente la hace feliz.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Comedia"
-          ],
-          "cast": "Maddie Ziegler, Rob Lowe, Graham Phillips, Elias Kacavas, Patton Oswalt",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/1fUaEYlsk9ep0ukHrDpiRLePfip.jpg",
-          "slug": "atrapada-en-las-vacaciones",
-          "tmdbId": "1588626",
-          "type": "movie",
-          "duration": "107 min"
-        },
-        {
-          "title": "En busca del saco mágico",
-          "synopsis": "Cuando una elfa rebelde y con sed de venganza roba el icónico saco rojo de Papá Noel, la Navidad se ve amenazada. Con la noche más importante del año a la vuelta de la esquina, Papá Noel recluta a un ladrón de su \"lista de los malos\", quien rápidamente reúne a un equipo de inadaptados con habilidades delictivas que, con un poco de ayuda de elfos y renos, darán el golpe más insólito de sus vidas.",
-          "rating": 5.9,
-          "year": "2026",
-          "genres": [
-            "Fantasía",
-            "Comedia",
-            "Familia",
-            "Acción"
-          ],
-          "cast": "Arnold Schwarzenegger, Alan Ritchson, Awkwafina, Michael Cyril Creighton, Liza Koshy",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1mgZyHcwrUwS8MjhL4YllbAysTe.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
-          "slug": "en-busca-del-saco-magico",
-          "tmdbId": "1137888",
-          "type": "movie",
-          "duration": "114 min"
-        },
-        {
-          "title": "Behemoth!",
-          "synopsis": "El talentoso violonchelista Alex Serian regresa a su hogar en Los Ángeles después de 20 años de giras. La música, que ha sido el río constante y absorbente de su vida, comienza a llevarlo a una aventura que lo cambiará para siempre.",
-          "rating": 7.15,
-          "year": "2026",
-          "genres": [
-            "Música",
-            "Drama"
-          ],
-          "cast": "Pedro Pascal, Olivia Wilde, Eva Victor, Will Arnett, Hank Azaria",
-          "posterUrl": "https://image.tmdb.org/t/p/original/51kfJbUK3Hf7Wk7KFRceiHNgU09.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/b3YTMlknqSqJVV7I45kIQNVzErs.jpg",
-          "slug": "behemoth-1452168",
-          "tmdbId": "1452168",
-          "type": "movie",
-          "duration": "127 min"
         }
       ]
     }
@@ -583,6 +580,138 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "12 12 12",
+          "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+          "rating": 6.1,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
+          "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+          "slug": "12-12-12",
+          "tmdbId": "254630",
+          "type": "series"
+        },
+        {
+          "title": "Tulsa King",
+          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+          "rating": 8.3,
+          "year": "2022",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+          "slug": "tulsa-king",
+          "tmdbId": "153312",
+          "type": "series"
+        },
+        {
+          "title": "Dexter: Resurrección",
+          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+          "rating": 8.54,
+          "year": "2025",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+          "slug": "dexter-resurreccion",
+          "tmdbId": "259909",
+          "type": "series"
+        },
+        {
+          "title": "Percy Jackson y los dioses del Olimpo",
+          "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
+          "rating": 7.27,
+          "year": "2023",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía",
+            "Drama",
+            "Familia"
+          ],
+          "cast": "Walker Scobell, Leah Sava Jeffries, Aryan Simhadri, Charlie Bushnell, Tamara Smart",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+          "slug": "percy-jackson-y-los-dioses-del-olimpo",
+          "tmdbId": "103540",
+          "type": "series"
+        },
+        {
+          "title": "Yellowjackets",
+          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
+          "rating": 7.43,
+          "year": "2021",
+          "genres": [
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+          "slug": "yellowjackets",
+          "tmdbId": "117488",
+          "type": "series"
+        },
+        {
+          "title": "De nueve a seis",
+          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
+          "rating": 4.9,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+          "slug": "de-nueve-a-seis",
+          "tmdbId": "310209",
+          "type": "series"
+        },
+        {
+          "title": "Minami, abogada extraordinaria",
+          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
+          "rating": 7.31,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
+          "slug": "minami-abogada-extraordinaria",
+          "tmdbId": "332713",
+          "type": "series"
+        },
+        {
+          "title": "Las Kardashian",
+          "synopsis": "La familia a la que tanto conoces y adoras vuelve con una nueva serie dando acceso pleno a toda su vida. Kris, Kourtney, Kim, Khloé, Kendall y Kylie se exponen ante las cámaras para revelar los secretos que hay tras los titulares. Desde la enorme presión de dirigir negocios multimillonarios hasta los divertidos momentos llenos de juegos y abandono escolar. Esta serie no dejará a ningún espectador indiferente con esta fascinante y honesta historia de amor y vida ante los focos.",
+          "rating": 8.46,
+          "year": "2022",
+          "genres": [],
+          "cast": "Kris Jenner, Kourtney Kardashian Barker, Kim Kardashian, Khloé Kardashian, Kendall Jenner",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
+          "slug": "las-kardashian",
+          "tmdbId": "154521",
+          "type": "series"
+        },
         {
           "title": "Volver a florecer",
           "synopsis": "Después de varios infortunios, Fleur, que ha sufrido una gran pérdida, regresa con su hija a su pueblo natal en busca de objetivos nuevos.",
@@ -611,132 +740,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
           "slug": "the-elite-army-rangers",
           "tmdbId": "341792",
-          "type": "series"
-        },
-        {
-          "title": "Motín",
-          "synopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek",
-          "posterUrl": "https://image.tmdb.org/t/p/original/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-          "slug": "motin",
-          "tmdbId": "338215",
-          "type": "series"
-        },
-        {
-          "title": "NCIS: Nueva York",
-          "synopsis": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
-          "rating": 6.17,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "LL Cool J, Scott Caan, Jennifer Beals, Jacqueline Byers, Devin Druid",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
-          "slug": "ncis-nueva-york",
-          "tmdbId": "319800",
-          "type": "series"
-        },
-        {
-          "title": "Ciberestafadores",
-          "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
-          "rating": 2,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-          "slug": "ciberestafadores",
-          "tmdbId": "336108",
-          "type": "series"
-        },
-        {
-          "title": "La ley de Alicia",
-          "synopsis": "Alicia retoma la abogacía tras ver que su vida se desmorona, y entonces comprende que, mientras rehace su carrera, se redefine a sí misma.",
-          "rating": 6.9,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Fernanda Castillo, Michel Brown, Claudio Roca, Juan Manuel Bernal, Caro Darman",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7o9nY3GO97jyeVWdtWr12nR0Qpt.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/yb58l4VGT687EbQAYjc6ecPRjmg.jpg",
-          "slug": "la-ley-de-alicia",
-          "tmdbId": "338562",
-          "type": "series"
-        },
-        {
-          "title": "Eternally Yours",
-          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
-          "rating": 8,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
-          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-          "slug": "eternally-yours",
-          "tmdbId": "313630",
-          "type": "series"
-        },
-        {
-          "title": "Sticks: Cracks del golf",
-          "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-          "rating": 7.35,
-          "year": "2025",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
-          "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
-          "slug": "sticks-cracks-del-golf",
-          "tmdbId": "248830",
-          "type": "series"
-        },
-        {
-          "title": "Mono malo",
-          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-          "rating": 7.2,
-          "year": "2024",
-          "genres": [
-            "Comedia",
-            "Crimen"
-          ],
-          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-          "slug": "mono-malo",
-          "tmdbId": "130853",
-          "type": "series"
-        },
-        {
-          "title": "Maxton Hall: Un mundo entre nosotros",
-          "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-          "rating": 8.3,
-          "year": "2024",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-          "slug": "maxton-hall-die-welt-zwischen-uns",
-          "tmdbId": "250670",
           "type": "series"
         }
       ]
