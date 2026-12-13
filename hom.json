@@ -72,24 +72,6 @@
       "duration": "132 min"
     },
     {
-      "title": "Clayface",
-      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "rating": 7.6,
-      "year": "2026",
-      "genres": [
-        "Terror",
-        "Suspenso",
-        "Ciencia ficción"
-      ],
-      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "slug": "clayface",
-      "tmdbId": "1400940",
-      "type": "movie",
-      "duration": "109 min"
-    },
-    {
       "title": "Como robar un banco",
       "synopsis": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
       "rating": 6.55,
@@ -106,6 +88,24 @@
       "tmdbId": "1437511",
       "type": "movie",
       "duration": "122 min"
+    },
+    {
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.6,
+      "year": "2026",
+      "genres": [
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
+      ],
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
+      "type": "movie",
+      "duration": "109 min"
     }
   ],
   "seriesHero": [
@@ -127,40 +127,9 @@
       "type": "series"
     },
     {
-      "title": "Ciberestafadores",
-      "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
-      "rating": 2,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Crimen"
-      ],
-      "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
-      "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "slug": "ciberestafadores",
-      "tmdbId": "336108",
-      "type": "series"
-    },
-    {
-      "title": "Motín",
-      "synopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
-      "rating": 6,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek",
-      "posterUrl": "https://image.tmdb.org/t/p/original/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-      "slug": "motin",
-      "tmdbId": "338215",
-      "type": "series"
-    },
-    {
       "title": "Percy Jackson y los dioses del Olimpo",
       "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-      "rating": 7.3,
+      "rating": 7.27,
       "year": "2023",
       "genres": [
         "Acción",
@@ -178,24 +147,9 @@
       "type": "series"
     },
     {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.3,
-      "year": "2024",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
-      "type": "series"
-    },
-    {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
+      "rating": 8.3,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -207,6 +161,58 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "slug": "tulsa-king",
       "tmdbId": "153312",
+      "type": "series"
+    },
+    {
+      "title": "Garfield",
+      "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "rating": 10,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "slug": "garfield",
+      "tmdbId": "255834",
+      "type": "series"
+    },
+    {
+      "title": "Los diarios de la boticaria",
+      "synopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
+      "rating": 8.84,
+      "year": "2023",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Aoi Yuki, Takeo Otsuka, Katsuyuki Konishi",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sUep3kEPjvXp3VKAfNikpzBZmzw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
+      "slug": "los-diarios-de-la-boticaria",
+      "tmdbId": "220542",
+      "type": "series"
+    },
+    {
+      "title": "12 12 12",
+      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+      "rating": 6.1,
+      "year": "2026",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Crimen",
+        "Drama"
+      ],
+      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
+      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "slug": "12-12-12",
+      "tmdbId": "254630",
       "type": "series"
     }
   ],
@@ -581,6 +587,87 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "A paso lento e intenso",
+          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+          "rating": 7.2,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+          "slug": "a-paso-lento-e-intenso",
+          "tmdbId": "256726",
+          "type": "series"
+        },
+        {
+          "title": "Kill Jackie",
+          "synopsis": "Jackie Price ha vivido una vida de lujos y riqueza durante los últimos 20 años tras escapar de un peligroso pasado como traficante internacional de cocaína. Pero justo cuando la vida empieza a resultarle un poco aburrida, descubre que Los Siete Demonios, un grupo de los sicarios más temibles del mundo, han sido contratados para matarla.",
+          "rating": 6.9,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Catherine Zeta-Jones, Daniel Ings, Sidse Babett Knudsen, Julian Rhind-Tutt, Raff Law",
+          "posterUrl": "https://image.tmdb.org/t/p/original/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
+          "slug": "kill-jackie",
+          "tmdbId": "284558",
+          "type": "series"
+        },
+        {
+          "title": "Who the Hell Is Hamish?",
+          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+          "rating": 8.2,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "Dominic Cooper, Claire van der Boom, Simone Kessell, Kate Jenkinson, William McKenna",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+          "slug": "who-the-hell-is-hamish",
+          "tmdbId": "331480",
+          "type": "series"
+        },
+        {
+          "title": "Garfield",
+          "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia",
+            "Familia"
+          ],
+          "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+          "slug": "garfield",
+          "tmdbId": "255834",
+          "type": "series"
+        },
+        {
+          "title": "Nocturno",
+          "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+          "rating": 7.62,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
+          "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+          "slug": "nocturno",
+          "tmdbId": "292741",
+          "type": "series"
+        },
+        {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
           "rating": 6.1,
@@ -601,7 +688,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.3,
+          "rating": 8.32,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -618,7 +705,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.54,
+          "rating": 8.5,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -666,80 +753,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
           "slug": "yellowjackets",
           "tmdbId": "117488",
-          "type": "series"
-        },
-        {
-          "title": "De nueve a seis",
-          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
-          "rating": 4.9,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-          "slug": "de-nueve-a-seis",
-          "tmdbId": "310209",
-          "type": "series"
-        },
-        {
-          "title": "Minami, abogada extraordinaria",
-          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
-          "rating": 7.31,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
-          "slug": "minami-abogada-extraordinaria",
-          "tmdbId": "332713",
-          "type": "series"
-        },
-        {
-          "title": "Las Kardashian",
-          "synopsis": "La familia a la que tanto conoces y adoras vuelve con una nueva serie dando acceso pleno a toda su vida. Kris, Kourtney, Kim, Khloé, Kendall y Kylie se exponen ante las cámaras para revelar los secretos que hay tras los titulares. Desde la enorme presión de dirigir negocios multimillonarios hasta los divertidos momentos llenos de juegos y abandono escolar. Esta serie no dejará a ningún espectador indiferente con esta fascinante y honesta historia de amor y vida ante los focos.",
-          "rating": 8.46,
-          "year": "2022",
-          "genres": [],
-          "cast": "Kris Jenner, Kourtney Kardashian Barker, Kim Kardashian, Khloé Kardashian, Kendall Jenner",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bBASCWaCKj5jdzNoXIFCSb4zEDj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/oUHVXnV7x5Lr3jxEQTedkFvXv2b.jpg",
-          "slug": "las-kardashian",
-          "tmdbId": "154521",
-          "type": "series"
-        },
-        {
-          "title": "Volver a florecer",
-          "synopsis": "Después de varios infortunios, Fleur, que ha sufrido una gran pérdida, regresa con su hija a su pueblo natal en busca de objetivos nuevos.",
-          "rating": 6,
-          "year": "2025",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Amalia Uys, Jane de Wet, Armand Aucamp, Dawid Minnaar, Christia Visser",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bBkIv2ldC7f3ZVKNUENOGs06pt5.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/p7hlNqTj9clI0F9qzqnEFsvaSL.jpg",
-          "slug": "volver-a-florecer",
-          "tmdbId": "283579",
-          "type": "series"
-        },
-        {
-          "title": "The Elite: Army Rangers",
-          "synopsis": "An unprecedented look inside U.S. Army Ranger School, one of the world's most demanding leadership courses. Over 62 grueling days, a class of soldiers pushes through extreme physical and mental challenges to prove they have what it takes to earn one of the military's highest honors: the coveted Ranger Tab",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Documental"
-          ],
-          "cast": "Sterling K. Brown",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
-          "slug": "the-elite-army-rangers",
-          "tmdbId": "341792",
           "type": "series"
         }
       ]
