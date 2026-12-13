@@ -36,22 +36,22 @@
       "duration": "126 min"
     },
     {
-      "title": "Permafrost",
-      "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
-      "rating": 5.5,
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.6,
       "year": "2026",
       "genres": [
-        "Drama",
-        "Comedia",
-        "Acción"
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
       ],
-      "cast": "Björn Gustafsson, Aliette Opheim, Bahador Foladi, Marie Richardson, Vera Vitali",
-      "posterUrl": "https://image.tmdb.org/t/p/original/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
-      "slug": "permafrost",
-      "tmdbId": "1625106",
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
       "type": "movie",
-      "duration": "105 min"
+      "duration": "109 min"
     },
     {
       "title": "Wildwood: El Bosque Salvaje",
@@ -90,29 +90,44 @@
       "duration": "122 min"
     },
     {
-      "title": "Clayface",
-      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "rating": 7.6,
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
-        "Terror",
-        "Suspenso",
-        "Ciencia ficción"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "slug": "clayface",
-      "tmdbId": "1400940",
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
       "type": "movie",
-      "duration": "109 min"
+      "duration": "145 min"
     }
   ],
   "seriesHero": [
     {
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.2,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
+      "type": "series"
+    },
+    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.54,
+      "rating": 8.5,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -149,7 +164,7 @@
     {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
+      "rating": 8.32,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -164,20 +179,21 @@
       "type": "series"
     },
     {
-      "title": "Garfield",
-      "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-      "rating": 10,
-      "year": "2026",
+      "title": "El Señor de los Anillos: Los Anillos de Poder",
+      "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
+      "rating": 7.22,
+      "year": "2022",
       "genres": [
-        "Animación",
-        "Comedia",
-        "Familia"
+        "Acción",
+        "Aventura",
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-      "slug": "garfield",
-      "tmdbId": "255834",
+      "cast": "Charlie Vickers, Morfydd Clark, Robert Aramayo, Owain Arthur, Sophia Nomvete",
+      "posterUrl": "https://image.tmdb.org/t/p/original/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "slug": "el-senor-de-los-anillos-los-anillos-de-poder",
+      "tmdbId": "84773",
       "type": "series"
     },
     {
@@ -195,24 +211,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
       "slug": "los-diarios-de-la-boticaria",
       "tmdbId": "220542",
-      "type": "series"
-    },
-    {
-      "title": "12 12 12",
-      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-      "rating": 6.1,
-      "year": "2026",
-      "genres": [
-        "Acción",
-        "Aventura",
-        "Crimen",
-        "Drama"
-      ],
-      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "slug": "12-12-12",
-      "tmdbId": "254630",
       "type": "series"
     }
   ],
@@ -749,7 +747,7 @@
             "Misterio"
           ],
           "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
           "slug": "yellowjackets",
           "tmdbId": "117488",
@@ -762,6 +760,54 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "Garfield",
+          "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia",
+            "Familia"
+          ],
+          "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+          "slug": "garfield",
+          "tmdbId": "255834",
+          "type": "series"
+        },
+        {
+          "title": "A paso lento e intenso",
+          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+          "rating": 7.2,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+          "slug": "a-paso-lento-e-intenso",
+          "tmdbId": "256726",
+          "type": "series"
+        },
+        {
+          "title": "Who the Hell Is Hamish?",
+          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+          "rating": 8.2,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "Dominic Cooper, Claire van der Boom, Simone Kessell, Kate Jenkinson, William McKenna",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
+          "slug": "who-the-hell-is-hamish",
+          "tmdbId": "331480",
+          "type": "series"
+        },
         {
           "title": "Ciberestafadores",
           "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
@@ -866,54 +912,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
           "slug": "orgullo-y-prejuicio",
           "tmdbId": "288672",
-          "type": "series"
-        },
-        {
-          "title": "Las llamas del poder",
-          "synopsis": "Una princesa destronada quiere recuperar el trono que le han usurpado a su linaje. En un reino infestado de traición, viste su honra de venganza, lista para derramar la sangre de los que han faltado a su lealtad.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "พิมพ์ชนก ลือวิเศษไพบูลย์, นริลญา กุลมงคลเพชร, เขมนิจ จามิกรณ์, ปริญ สุภารัตน์, Pakorn Chatborirak",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
-          "slug": "las-llamas-del-poder",
-          "tmdbId": "334379",
-          "type": "series"
-        },
-        {
-          "title": "El buen jefe",
-          "synopsis": "En el centro de la industria automotriz italiana, el obstinado director de una fábrica de volantes intenta mantener el negocio familiar y su vida personal en marcha.",
-          "rating": 5,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani, Carmine Buschini",
-          "posterUrl": "https://image.tmdb.org/t/p/original/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cTaliKVjtLKCcGVRkKuSTKKLsYf.jpg",
-          "slug": "el-buen-jefe",
-          "tmdbId": "341091",
-          "type": "series"
-        },
-        {
-          "title": "Mejores Enemigas",
-          "synopsis": "Río y Olivia son tía y sobrina, pero se llevan como perros y gatos. Las dos adolescentes deben aprender a compartir su casa, el colegio y algo más: juntas descubren el mundo del baile urbano y pasan a formar parte de un equipo que aspira a competir en Free Five, un evento único de street dance. A la vez, se unen para investigar un secreto que oculta el Colegio Miralagos vinculado con su familia.",
-          "rating": 10,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Drama",
-            "Familia"
-          ],
-          "cast": "Cami Rojas, Milagros Esquivel, Manu Dons, Pedro Maurizi, Francisco Vázquez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7xiCt0NpBORiR4v6EGPXmJnjX53.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7dwkShihZBXR28JyqIRPNaALqJu.jpg",
-          "slug": "mejores-enemigas",
-          "tmdbId": "275486",
           "type": "series"
         }
       ]
