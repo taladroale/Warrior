@@ -72,24 +72,6 @@
       "duration": "132 min"
     },
     {
-      "title": "Como robar un banco",
-      "synopsis": "Un hombre desesperado planea un elaborado atraco contra el corrupto sistema financiero que arruinó su vida, con un grupo que documenta sus actos en redes sociales.",
-      "rating": 6.55,
-      "year": "2026",
-      "genres": [
-        "Acción",
-        "Crimen",
-        "Suspenso"
-      ],
-      "cast": "Nicholas Hoult, Zoë Kravitz, Pete Davidson, John C. Reilly, Anna Sawai",
-      "posterUrl": "https://image.tmdb.org/t/p/original/xS35fgWgRdF2em5MGxg5WG9dPKd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-      "slug": "como-robar-un-banco",
-      "tmdbId": "1437511",
-      "type": "movie",
-      "duration": "122 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -106,6 +88,24 @@
       "tmdbId": "969681",
       "type": "movie",
       "duration": "145 min"
+    },
+    {
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
+      "year": "2026",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
+      "type": "movie",
+      "duration": "173 min"
     }
   ],
   "seriesHero": [
@@ -142,6 +142,23 @@
       "type": "series"
     },
     {
+      "title": "Garfield",
+      "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "rating": 10,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "slug": "garfield",
+      "tmdbId": "255834",
+      "type": "series"
+    },
+    {
       "title": "Percy Jackson y los dioses del Olimpo",
       "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
       "rating": 7.27,
@@ -162,55 +179,38 @@
       "type": "series"
     },
     {
-      "title": "Tulsa King",
-      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
       "year": "2022",
       "genres": [
-        "Crimen",
+        "Misterio",
         "Drama",
-        "Comedia"
-      ],
-      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "slug": "tulsa-king",
-      "tmdbId": "153312",
-      "type": "series"
-    },
-    {
-      "title": "El Señor de los Anillos: Los Anillos de Poder",
-      "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-      "rating": 7.22,
-      "year": "2022",
-      "genres": [
-        "Acción",
-        "Aventura",
         "Ciencia ficción",
         "Fantasía"
       ],
-      "cast": "Charlie Vickers, Morfydd Clark, Robert Aramayo, Owain Arthur, Sophia Nomvete",
-      "posterUrl": "https://image.tmdb.org/t/p/original/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "slug": "el-senor-de-los-anillos-los-anillos-de-poder",
-      "tmdbId": "84773",
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
       "type": "series"
     },
     {
-      "title": "Los diarios de la boticaria",
-      "synopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
-      "rating": 8.84,
-      "year": "2023",
+      "title": "El instituto",
+      "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
+      "rating": 7.5,
+      "year": "2025",
       "genres": [
-        "Animación",
-        "Drama",
-        "Misterio"
+        "Misterio",
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "Aoi Yuki, Takeo Otsuka, Katsuyuki Konishi",
-      "posterUrl": "https://image.tmdb.org/t/p/original/sUep3kEPjvXp3VKAfNikpzBZmzw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
-      "slug": "los-diarios-de-la-boticaria",
-      "tmdbId": "220542",
+      "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
+      "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+      "slug": "el-instituto",
+      "tmdbId": "253372",
       "type": "series"
     }
   ],
@@ -220,6 +220,76 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "El mundo está loco, loco, loco, loco",
+          "synopsis": "Un grupo de automovilistas viaja por un agreste paisaje del sur de California. De pronto, un coche les adelanta a gran velocidad pero, al tomar una curva, se precipita por un barranco. Los automovilistas se detienen e intentan ayudar a los ocupantes del vehículo siniestrado, pero llegan tarde, y el conductor moribundo confiesa que tiene escondido un botín de trescientos mil dólares en el parque de Santa Rosita.",
+          "rating": 6.97,
+          "year": "1963",
+          "genres": [
+            "Aventura",
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Spencer Tracy, Milton Berle, Sid Caesar, Buddy Hackett, Ethel Merman",
+          "posterUrl": "https://image.tmdb.org/t/p/original/vMZuce5JbBpRkeQtofMeQDW37yN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/wSiBXaJ2PtlxUGH2waIxQZjFPhg.jpg",
+          "slug": "el-mundo-esta-loco-loco-loco-loco",
+          "tmdbId": "11576",
+          "type": "movie",
+          "duration": "192 min"
+        },
+        {
+          "title": "Que viene Valdez",
+          "synopsis": "El viejo sheriff mexicano-americano Bob Valdez siempre ha sido un refugio de cordura en una tierra de locos cuando se trataba de defender la ley y el orden. Pero el contrabandista de armas Frank Tanner es codicioso e impulsivo. Cuando Tanner provoca un tiroteo que causa la muerte de un hombre inocente y Valdez le pide que compense económicamente a la viuda, Tanner se niega a hacerlo y humilla severamente a Valdez, que hará justicia y vengará su honor, sin importar lo que cueste.",
+          "rating": 6.38,
+          "year": "1971",
+          "genres": [
+            "Western"
+          ],
+          "cast": "Burt Lancaster, Susan Clark, Frank Silvera, Jon Cypher, Richard Jordan",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6clIlnGzfl0DawPRBkKXItI1roG.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1ElnSpktceRXLe5kr8D4mL57gX4.jpg",
+          "slug": "que-viene-valdez",
+          "tmdbId": "21242",
+          "type": "movie",
+          "duration": "91 min"
+        },
+        {
+          "title": "De jungla a jungla",
+          "synopsis": "Michael Cromwell, de Nueva York, de repente se entera que tiene un hijo de 13 años que ha sido criado en la selva. Él trae al niño a Nueva York, y allí es donde comienza la diversión.",
+          "rating": 5.41,
+          "year": "1997",
+          "genres": [
+            "Comedia",
+            "Familia"
+          ],
+          "cast": "Tim Allen, Martin Short, JoBeth Williams, Lolita Davidovich, Sam Huntington",
+          "posterUrl": "https://image.tmdb.org/t/p/original/48sEIrZMHiEhi68d1Uqkmq55wvu.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1yZPEWvKLVMImVECTgZLKvdYyMa.jpg",
+          "slug": "de-jungla-a-jungla",
+          "tmdbId": "9446",
+          "type": "movie",
+          "duration": "105 min"
+        },
+        {
+          "title": "La prueba del crimen",
+          "synopsis": "Nueva Jersey. Durante diez años, Joey Gazelle ha llevado una doble vida: por una parte, como hombre casado y padre de familia, y, por otra, como sicario de la banda italiana de los Perello. Sin embargo, cuando Joey, desobedeciendo las instrucciones de la banda, se niega a deshacerse del arma utilizada en el asesinato de un policía corrupto durante una operación fallida de venta de drogas, coloca involuntariamente a su familia en una situación peligrosa.",
+          "rating": 7,
+          "year": "2006",
+          "genres": [
+            "Acción",
+            "Crimen",
+            "Drama",
+            "Suspenso"
+          ],
+          "cast": "Paul Walker, Cameron Bright, Vera Farmiga, Chazz Palminteri, Karel Roden",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xYA5Hsewre3mbHQne6YKLz3Zec2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/p5z5X3GRnaFEqgtEa7fiGhgtUkA.jpg",
+          "slug": "la-prueba-del-crimen",
+          "tmdbId": "7304",
+          "type": "movie",
+          "duration": "122 min"
+        },
         {
           "title": "Viene y va",
           "synopsis": "En Los Ángeles, AJ, un adolescente tímido, conoce a Kristen. Ella vive para el surf; a él le encanta el skateboarding y dibujar. Se enamoran locamente y un futuro feliz parece estar a su alcance. Pero todo cambia cuando Kristen se enfrenta a una repentina enfermedad. Juntos, afrontan la adversidad, impulsados por la fuerza de su amor, sus amigos y su nueva pasión compartida por el surf y el océano.",
@@ -324,75 +394,6 @@
           "tmdbId": "68727",
           "type": "movie",
           "duration": "102 min"
-        },
-        {
-          "title": "Ink. El escándalo es noticia",
-          "synopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-          "rating": 6.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia"
-          ],
-          "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy",
-          "posterUrl": "https://image.tmdb.org/t/p/original/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-          "slug": "ink-el-escandalo-es-noticia",
-          "tmdbId": "1532610",
-          "type": "movie",
-          "duration": "116 min"
-        },
-        {
-          "title": "Permafrost",
-          "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
-          "rating": 5.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia",
-            "Acción"
-          ],
-          "cast": "Björn Gustafsson, Aliette Opheim, Bahador Foladi, Marie Richardson, Vera Vitali",
-          "posterUrl": "https://image.tmdb.org/t/p/original/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
-          "slug": "permafrost",
-          "tmdbId": "1625106",
-          "type": "movie",
-          "duration": "105 min"
-        },
-        {
-          "title": "Siempre es Navidad",
-          "synopsis": "Sophie, una productora de televisión, comienza a trabajar en un reality show sobre Will, un hombre que celebra la Navidad cada día del año. Will no sólo es muy atractivo, sino que además cuenta con una madurez y un encanto arrollador, que no pasan desapercibidos para ella, tanto es así que se enamora perdidamente de él.",
-          "rating": 6.19,
-          "year": "2018",
-          "genres": [
-            "Romance"
-          ],
-          "cast": "Chelsea Hobbs, Christopher Russell, Matthew Kevin Anderson, Jill Morrison, Ken Camroux-Taylor",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nwzlrlhq44OhTvsbvDk70hPvh5i.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/prQlhl1jZnXKGG1GCcbthk5jqxO.jpg",
-          "slug": "siempre-es-navidad",
-          "tmdbId": "569982",
-          "type": "movie",
-          "duration": "90 min"
-        },
-        {
-          "title": "The Gentleman Thief",
-          "synopsis": "Un ladrón maestro retirado debe proteger a su impulsivo hermano del desastre cuando el robo de un yate valorado en 100 millones de dólares se convierte en una peligrosa red de engaños. Viejos enemigos reaparecen a medida que aumenta el riesgo, obligándolo a usar todas sus artimañas para sobrevivir.",
-          "rating": 5.7,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Crimen",
-            "Suspenso"
-          ],
-          "cast": "John Travolta, Lukas Haas, Rebecca De Mornay, Danny Pardo, Beau Bommarito",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zXgZAvcnivBwrAY8BpQpAthMc8H.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/iar5GAkSX1LswFFxMTbHHR3zxMf.jpg",
-          "slug": "the-gentleman-thief",
-          "tmdbId": "1458215",
-          "type": "movie",
-          "duration": "97 min"
         }
       ]
     },
@@ -686,7 +687,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
+          "rating": 8.3,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -694,7 +695,7 @@
             "Comedia"
           ],
           "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6ryay9RQfT5jrY9i1dveUUGryAO.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
           "slug": "tulsa-king",
           "tmdbId": "153312",
