@@ -36,42 +36,6 @@
       "duration": "126 min"
     },
     {
-      "title": "Clayface",
-      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
-      "rating": 7.6,
-      "year": "2026",
-      "genres": [
-        "Terror",
-        "Suspenso",
-        "Ciencia ficción"
-      ],
-      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-      "slug": "clayface",
-      "tmdbId": "1400940",
-      "type": "movie",
-      "duration": "109 min"
-    },
-    {
-      "title": "Wildwood: El Bosque Salvaje",
-      "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Aventura",
-        "Fantasía"
-      ],
-      "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
-      "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
-      "slug": "wildwood-el-bosque-salvaje",
-      "tmdbId": "791523",
-      "type": "movie",
-      "duration": "132 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -106,6 +70,42 @@
       "tmdbId": "1368337",
       "type": "movie",
       "duration": "173 min"
+    },
+    {
+      "title": "Clayface",
+      "synopsis": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+      "rating": 7.6,
+      "year": "2026",
+      "genres": [
+        "Terror",
+        "Suspenso",
+        "Ciencia ficción"
+      ],
+      "cast": "Tom Rhys Harries, Naomi Ackie, Eddie Marsan, Max Minghella, David Dencik",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+      "slug": "clayface",
+      "tmdbId": "1400940",
+      "type": "movie",
+      "duration": "109 min"
+    },
+    {
+      "title": "Wildwood: El Bosque Salvaje",
+      "synopsis": "Prue y su compañero de clase Curtis se ven arrastrados a un bosque mágico poblado por criaturas encantadas, aliados leales y adversarios formidables, mientras emprenden una misión desesperada para rescatar al hermano bebé de Prue —secuestrado por una bandada de cuervos liderada por una misteriosa mujer llamada Alexandra—.",
+      "rating": 8.5,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía"
+      ],
+      "cast": "Peyton Elizabeth Lee, Jacob Tremblay, Carey Mulligan, Mahershala Ali, Richard E. Grant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sJ1uZ4DKsjs2iqLtCX46TifxqoE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "slug": "wildwood-el-bosque-salvaje",
+      "tmdbId": "791523",
+      "type": "movie",
+      "duration": "132 min"
     }
   ],
   "seriesHero": [
@@ -127,7 +127,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
+      "rating": 8.55,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -139,23 +139,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Garfield",
-      "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-      "rating": 10,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Comedia",
-        "Familia"
-      ],
-      "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-      "slug": "garfield",
-      "tmdbId": "255834",
       "type": "series"
     },
     {
@@ -179,38 +162,53 @@
       "type": "series"
     },
     {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.49,
-      "year": "2022",
+      "title": "Los Simpson",
+      "synopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel.",
+      "rating": 8.03,
+      "year": "1989",
       "genres": [
-        "Misterio",
+        "Animación",
+        "Comedia"
+      ],
+      "cast": "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith, Hank Azaria",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "slug": "los-simpson",
+      "tmdbId": "456",
+      "type": "series"
+    },
+    {
+      "title": "El cuerpo",
+      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+      "rating": 7.9,
+      "year": "2026",
+      "genres": [
         "Drama",
         "Ciencia ficción",
         "Fantasía"
       ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
+      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "slug": "el-cuerpo",
+      "tmdbId": "291507",
       "type": "series"
     },
     {
-      "title": "El instituto",
-      "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
-      "rating": 7.5,
-      "year": "2025",
+      "title": "Garfield",
+      "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "rating": 10,
+      "year": "2026",
       "genres": [
-        "Misterio",
-        "Ciencia ficción",
-        "Fantasía"
+        "Animación",
+        "Comedia",
+        "Familia"
       ],
-      "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
-      "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-      "slug": "el-instituto",
-      "tmdbId": "253372",
+      "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "slug": "garfield",
+      "tmdbId": "255834",
       "type": "series"
     }
   ],
@@ -220,6 +218,90 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Año Cero: El Nacimiento De Cristo",
+          "synopsis": "Una estrella surge sobre Belén mientras nace Cristo. Pero, cuando Herodes ordena la matanza de los inocentes, María y José deben proteger al niño prometido para salvar al mundo.",
+          "rating": 7.6,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Suspenso"
+          ],
+          "cast": "Deva Cassel, Jamie Ward, Jim Caviezel, Sam Worthington, Ben Mendelsohn",
+          "posterUrl": "https://image.tmdb.org/t/p/original/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+          "slug": "ano-cero-el-nacimiento-de-cristo",
+          "tmdbId": "1408207",
+          "type": "movie",
+          "duration": "115 min"
+        },
+        {
+          "title": "Primavera",
+          "synopsis": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
+          "rating": 7.03,
+          "year": "2025",
+          "genres": [
+            "Historia",
+            "Drama",
+            "Música"
+          ],
+          "cast": "Tecla Insolia, Michele Riondino, Andrea Pennacchi, Fabrizia Sacchi, Hildegard De Stefano",
+          "posterUrl": "https://image.tmdb.org/t/p/original/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
+          "slug": "primavera-1365683",
+          "tmdbId": "1365683",
+          "type": "movie",
+          "duration": "111 min"
+        },
+        {
+          "title": "Lockbox",
+          "synopsis": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
+          "rating": 6.31,
+          "year": "2026",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "Carla Gugino, Lou Taylor Pucci, Katharine Isabelle, Roman Kinsella, Donald Sales",
+          "posterUrl": "https://image.tmdb.org/t/p/original/mS8FN8YtpnzcOeKANWYVOMRRXow.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5NO5ZasDjCaRgU1Efmtiv1nwLjq.jpg",
+          "slug": "lockbox",
+          "tmdbId": "1500890",
+          "type": "movie",
+          "duration": "105 min"
+        },
+        {
+          "title": "the eternal sunshine tour",
+          "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
+          "rating": 9.3,
+          "year": "2026",
+          "genres": [
+            "Música"
+          ],
+          "cast": "Ariana Grande, Taya Shawki, Darrion Gallegos, Amanda LaCount, Kassidy Bright",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+          "slug": "the-eternal-sunshine-tour",
+          "tmdbId": "1841136",
+          "type": "movie",
+          "duration": "102 min"
+        },
+        {
+          "title": "El último mono",
+          "synopsis": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Juan Dávila, Susana Abaitua, Conchi Albiñana Espejo, Óscar Lasarte, Jany Collado",
+          "posterUrl": "https://image.tmdb.org/t/p/original/603Zy2koCMNoRhmVac95awhMF3J.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/11Byvo89SfRQyu1RsBo44TJmzzO.jpg",
+          "slug": "el-ultimo-mono",
+          "tmdbId": "1614289",
+          "type": "movie",
+          "duration": "85 min"
+        },
         {
           "title": "El mundo está loco, loco, loco, loco",
           "synopsis": "Un grupo de automovilistas viaja por un agreste paisaje del sur de California. De pronto, un coche les adelanta a gran velocidad pero, al tomar una curva, se precipita por un barranco. Los automovilistas se detienen e intentan ayudar a los ocupantes del vehículo siniestrado, pero llegan tarde, y el conductor moribundo confiesa que tiene escondido un botín de trescientos mil dólares en el parque de Santa Rosita.",
@@ -307,93 +389,6 @@
           "tmdbId": "947502",
           "type": "movie",
           "duration": "91 min"
-        },
-        {
-          "title": "Virtuosas",
-          "synopsis": "Lo que comienza como un retiro VIP para que las mujeres alcancen la mejor versión de sí mismas, pronto se transforma en un viaje absurdo y peligroso.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Terror",
-            "Comedia",
-            "Misterio"
-          ],
-          "cast": "Bruna Linzmeyer, Maria Galant, Juliana Lourenção, Sarah Motta, Brisa Marques",
-          "posterUrl": "https://image.tmdb.org/t/p/original/v9wSMFf9Ysj40aHHUJ1VeLStZWn.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/x4SK7QQPUjDCi9Q95PCR5Ckpip1.jpg",
-          "slug": "virtuosas",
-          "tmdbId": "1419806",
-          "type": "movie",
-          "duration": "86 min"
-        },
-        {
-          "title": "En nombre de otro",
-          "synopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
-          "rating": 10,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-          "slug": "en-nombre-de-otro",
-          "tmdbId": "1623160",
-          "type": "movie",
-          "duration": "126 min"
-        },
-        {
-          "title": "Escondida en mi cabeza",
-          "synopsis": "Erni pierde el mismo día su trabajo en un parque de atracciones y el amor de Coni. Esa noche, en un bar, un desconocido excéntrico lo convence de invertir toda su indemnización en bitcoins, poco antes de que un accidente lo deje en coma. Catorce años después despierta con su madre cubierta de deudas y una billetera virtual que vale millones, pero no recuerda la contraseña. Para recuperar esa fortuna y sostener a su familia, debe volver sobre su propio pasado.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Nicolás Furtado, Agustina Suásquita, Alejandra Flechner, Louta, Iair Said",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bkiAtGRwXhqa0EKmBYrkbx94Rzw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/yyeLKMyd2tqr36R0dMzFe9BQo2r.jpg",
-          "slug": "escondida-en-mi-cabeza",
-          "tmdbId": "1760646",
-          "type": "movie",
-          "duration": "99 min"
-        },
-        {
-          "title": "Un mal día",
-          "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
-          "rating": 6.48,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Cameron Diaz, Ed O'Neill, Rhenzy Feliz, Danielle Brooks, John Higgins",
-          "posterUrl": "https://image.tmdb.org/t/p/original/al623Fg6A586GAOkOJPxRerMFW9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-          "slug": "un-mal-dia",
-          "tmdbId": "1515392",
-          "type": "movie",
-          "duration": "103 min"
-        },
-        {
-          "title": "En trance",
-          "synopsis": "Simon (James McAvoy), un empleado de una casa de subastas, se asocia con una banda criminal para robar una valiosa obra de arte. Pero, tras recibir un golpe en la cabeza durante el atraco, descubre, al despertarse, que no recuerda dónde ha escondido el cuadro. Cuando ni las amenazas ni la tortura física logran arrancarle respuesta alguna, el líder de la banda (Vincent Cassel) contrata a una hipnoterapeuta (Rosario Dawson) para que le ayude a recordar.",
-          "rating": 6.62,
-          "year": "2013",
-          "genres": [
-            "Suspenso",
-            "Crimen",
-            "Misterio"
-          ],
-          "cast": "James McAvoy, Vincent Cassel, Rosario Dawson, Danny Sapani, Matt Cross",
-          "posterUrl": "https://image.tmdb.org/t/p/original/doqPDahogP1zyjOwdmOygCWTCaO.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/qqqnNDiQx62xZsVRZnxhP8GguJf.jpg",
-          "slug": "trance",
-          "tmdbId": "68727",
-          "type": "movie",
-          "duration": "102 min"
         }
       ]
     },
@@ -402,6 +397,22 @@
       "type": "movie",
       "seeMoreSlug": "estrenos",
       "items": [
+        {
+          "title": "the eternal sunshine tour",
+          "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
+          "rating": 9.3,
+          "year": "2026",
+          "genres": [
+            "Música"
+          ],
+          "cast": "Ariana Grande, Taya Shawki, Darrion Gallegos, Amanda LaCount, Kassidy Bright",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
+          "slug": "the-eternal-sunshine-tour",
+          "tmdbId": "1841136",
+          "type": "movie",
+          "duration": "102 min"
+        },
         {
           "title": "Un mal día",
           "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
@@ -558,23 +569,6 @@
           "tmdbId": "1801852",
           "type": "movie",
           "duration": "35 min"
-        },
-        {
-          "title": "Maserati: The Brothers",
-          "synopsis": "Chronicles the Maserati family's journey, from its founding in 1914 to becoming a renowned Italian luxury car manufacturer, alongside rivals Ferrari and Lamborghini.",
-          "rating": 3.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia"
-          ],
-          "cast": "Michele Morrone, Salvatore Esposito, Leonardo Ferrari, Matteo Bassi, Damiano Pacchiani",
-          "posterUrl": "https://image.tmdb.org/t/p/original/uMqSH5wp4BaKBPKPv87BTgcg0cQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2DFlJCi9QtRQSVcNdnPvOvLcH0A.jpg",
-          "slug": "maserati-the-brothers",
-          "tmdbId": "1096831",
-          "type": "movie",
-          "duration": "92 min"
         }
       ]
     }
@@ -585,6 +579,70 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "El instituto",
+          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
+          "rating": 7.49,
+          "year": "2025",
+          "genres": [
+            "Misterio",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+          "slug": "el-instituto",
+          "tmdbId": "253372",
+          "type": "series"
+        },
+        {
+          "title": "Ciudad de Dios: La lucha sigue",
+          "synopsis": "Una comunidad atrapada en un conflicto brutal entre traficantes, policía y grupos paramilitares se une para luchar contra sus opresores.",
+          "rating": 7.57,
+          "year": "2024",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "Alexandre Rodrigues, Roberta Rodrigues, Andréia Horta, Sabrina Rosa, Dhon Augusto",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eYrfhsICvQNMMs0TbxpKCFQtZXJ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
+          "slug": "ciudad-de-dios-la-lucha-sigue",
+          "tmdbId": "223397",
+          "type": "series"
+        },
+        {
+          "title": "Anatomía de Grey",
+          "synopsis": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
+          "rating": 8.2,
+          "year": "2005",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone, Camilla Luddington",
+          "posterUrl": "https://image.tmdb.org/t/p/original/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+          "slug": "anatomia-de-grey",
+          "tmdbId": "1416",
+          "type": "series"
+        },
+        {
+          "title": "El asesinato de JonBenét Ramsey",
+          "synopsis": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
+          "rating": 7.38,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund, Alison Pill",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+          "slug": "el-asesinato-de-jonbenet-ramsey",
+          "tmdbId": "270596",
+          "type": "series"
+        },
         {
           "title": "A paso lento e intenso",
           "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
@@ -652,7 +710,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.62,
+          "rating": 7.58,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -669,7 +727,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.1,
+          "rating": 6,
           "year": "2026",
           "genres": [
             "Acción",
@@ -682,76 +740,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
           "slug": "12-12-12",
           "tmdbId": "254630",
-          "type": "series"
-        },
-        {
-          "title": "Tulsa King",
-          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.3,
-          "year": "2022",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-          "slug": "tulsa-king",
-          "tmdbId": "153312",
-          "type": "series"
-        },
-        {
-          "title": "Dexter: Resurrección",
-          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.5,
-          "year": "2025",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-          "slug": "dexter-resurreccion",
-          "tmdbId": "259909",
-          "type": "series"
-        },
-        {
-          "title": "Percy Jackson y los dioses del Olimpo",
-          "synopsis": "Percy Jackson emprende una peligrosa misión. Dejando atrás a los monstruos y burlando a los dioses, recorrerá Estados Unidos para devolver el Rayo Maestro de Zeus y evitar la guerra. Con ayuda de sus compañeros de misión, Annabeth y Grover, el viaje de Percy lo acercará más a las respuestas que busca: cómo encajar en un mundo que le es ajeno y si logrará entender su destino.",
-          "rating": 7.27,
-          "year": "2023",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Ciencia ficción",
-            "Fantasía",
-            "Drama",
-            "Familia"
-          ],
-          "cast": "Walker Scobell, Leah Sava Jeffries, Aryan Simhadri, Charlie Bushnell, Tamara Smart",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zVcpkAw47UmTd2AXIhl3gOpeguT.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-          "slug": "percy-jackson-y-los-dioses-del-olimpo",
-          "tmdbId": "103540",
-          "type": "series"
-        },
-        {
-          "title": "Yellowjackets",
-          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.43,
-          "year": "2021",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-          "slug": "yellowjackets",
-          "tmdbId": "117488",
           "type": "series"
         }
       ]
@@ -807,6 +795,22 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
           "slug": "who-the-hell-is-hamish",
           "tmdbId": "331480",
+          "type": "series"
+        },
+        {
+          "title": "El asesinato de JonBenét Ramsey",
+          "synopsis": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
+          "rating": 7.38,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund, Alison Pill",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
+          "slug": "el-asesinato-de-jonbenet-ramsey",
+          "tmdbId": "270596",
           "type": "series"
         },
         {
@@ -898,21 +902,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
           "slug": "amada-mia-la-esencia-del-deseo",
           "tmdbId": "281722",
-          "type": "series"
-        },
-        {
-          "title": "Orgullo y Prejuicio",
-          "synopsis": "En esta adaptación fiel pero original de la novela clásica, las primeras impresiones precipitadas dan paso a algo más profundo entre Elizabeth Bennet y el Sr. Darcy.",
-          "rating": 5.3,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Emma Corrin, Jack Lowden, Rufus Sewell, Olivia Colman, Freya Mavor",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8rOqMbsa2ks1ycDtDxTPIMyTpsA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-          "slug": "orgullo-y-prejuicio",
-          "tmdbId": "288672",
           "type": "series"
         }
       ]
