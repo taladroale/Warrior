@@ -1,6 +1,24 @@
 {
   "movieHero": [
     {
+      "title": "Vengadores: Doomsday",
+      "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+      "rating": 7,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+      "slug": "vengadores-doomsday",
+      "tmdbId": "1003596",
+      "type": "movie",
+      "duration": "165 min"
+    },
+    {
       "title": "Yo soy Rocky",
       "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
       "rating": 8.3,
@@ -36,9 +54,9 @@
       "duration": "115 min"
     },
     {
-      "title": "El unico carterista vivo de Nueva York",
+      "title": "El único carterista vivo de Nueva York (The Only Living Pickpocket in New York)",
       "synopsis": "Harry Lehman es un carterista entrado en años que ejerce su oficio con resultados cada vez más escasos en una Nueva York que ha cambiado drásticamente. Las carteras repletas de efectivo han dado paso a tarjetas de crédito fáciles de cancelar, y Harry lucha por llegar a fin de mes mientras cuida a su esposa discapacitada, Rosie. Cuando, sin saberlo, roba y vende una valiosa memoria USB, Harry se ve envuelto en una carrera contrarreloj para devolver el botín o enfrentarse a la furia de una vengativa familia criminal.",
-      "rating": 7.62,
+      "rating": 7.5,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -46,7 +64,7 @@
         "Suspenso"
       ],
       "cast": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito, Jamie Lee Curtis",
-      "posterUrl": "https://image.tmdb.org/t/p/original/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8Ah853G7ofCoEnIj9qVwHzhWYzk.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
       "slug": "el-unico-carterista-vivo-de-nueva-york",
       "tmdbId": "1458099",
@@ -87,27 +105,22 @@
       "tmdbId": "1379486",
       "type": "movie",
       "duration": "102 min"
-    },
-    {
-      "title": "Hershey",
-      "synopsis": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
-      "rating": 8.8,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Historia",
-        "Romance"
-      ],
-      "cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
-      "posterUrl": "https://image.tmdb.org/t/p/original/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-      "slug": "hershey",
-      "tmdbId": "1461490",
-      "type": "movie",
-      "duration": "110 min"
     }
   ],
   "seriesHero": [
+    {
+      "title": "Beast Games",
+      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+      "rating": 7.51,
+      "year": "2024",
+      "genres": [],
+      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
+      "posterUrl": "https://image.tmdb.org/t/p/original/gkqCQfUuJ0xzB5xyv8G4o2bdFx4.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/p1rQJ5bljPSk3LoCo5UKRkpsiSd.jpg",
+      "slug": "beast-games",
+      "tmdbId": "249522",
+      "type": "series"
+    },
     {
       "title": "La jaula",
       "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
@@ -143,19 +156,6 @@
       "type": "series"
     },
     {
-      "title": "Beast Games",
-      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
-      "rating": 7.51,
-      "year": "2024",
-      "genres": [],
-      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
-      "posterUrl": "https://image.tmdb.org/t/p/original/gkqCQfUuJ0xzB5xyv8G4o2bdFx4.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/p1rQJ5bljPSk3LoCo5UKRkpsiSd.jpg",
-      "slug": "beast-games",
-      "tmdbId": "249522",
-      "type": "series"
-    },
-    {
       "title": "A paso lento e intenso",
       "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
       "rating": 7.2,
@@ -186,21 +186,19 @@
       "type": "series"
     },
     {
-      "title": "El Señor de los Anillos: Los Anillos de Poder",
-      "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-      "rating": 7.2,
-      "year": "2022",
+      "title": "Ciberestafadores",
+      "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
+      "rating": 2,
+      "year": "2026",
       "genres": [
-        "Acción",
-        "Aventura",
-        "Ciencia ficción",
-        "Fantasía"
+        "Drama",
+        "Crimen"
       ],
-      "cast": "Charlie Vickers, Morfydd Clark, Robert Aramayo, Owain Arthur, Sophia Nomvete",
-      "posterUrl": "https://image.tmdb.org/t/p/original/xdsgZ60TBFiuAIvGPtxRsjDt4NV.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "slug": "el-senor-de-los-anillos-los-anillos-de-poder",
-      "tmdbId": "84773",
+      "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
+      "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
+      "slug": "ciberestafadores",
+      "tmdbId": "336108",
       "type": "series"
     }
   ],
@@ -210,6 +208,110 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Vengadores: Doomsday",
+          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "slug": "vengadores-doomsday",
+          "tmdbId": "1003596",
+          "type": "movie",
+          "duration": "165 min"
+        },
+        {
+          "title": "Hershey",
+          "synopsis": "Basado en la vida de Milton Hershey, fundador de la icónica compañía de chocolate Hershey.",
+          "rating": 8.79,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Historia",
+            "Romance"
+          ],
+          "cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+          "slug": "hershey",
+          "tmdbId": "1461490",
+          "type": "movie",
+          "duration": "110 min"
+        },
+        {
+          "title": "Invitación a un pistolero",
+          "synopsis": "Los ciudadanos de un pequeño pueblo de México contratan los servicios de un pistolero para que se enfrente a los bandidos locales. Pero el mercenario tiene sus propios criterios, y al poco tiempo se da cuenta que el hombre que debe matar es el único con principios honestos.",
+          "rating": 5.94,
+          "year": "1964",
+          "genres": [
+            "Western"
+          ],
+          "cast": "Yul Brynner, Janice Rule, George Segal, Alfred Ryder, Clifford David",
+          "posterUrl": "https://image.tmdb.org/t/p/original/4YgM9Egw0yAqBmqLZkcfeSmvM0X.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gsscmNRUF8AfxNOZWZQ7a8GR0uG.jpg",
+          "slug": "invitacion-a-un-pistolero",
+          "tmdbId": "55150",
+          "type": "movie",
+          "duration": "92 min"
+        },
+        {
+          "title": "Nadie va a escuchar tu grito",
+          "synopsis": "Mientras un país entero está atento al Mundial de Italia ’90, alguien aprovecha los partidos de Argentina para cometer brutales asesinatos. Micaela, una joven que trabaja en una disquería armando compilados en casete, descubre que el asesino está vinculado a su trabajo a través de una mezcla que ella misma creó y vendió. Cada partido trae una nueva víctima, y mientras intenta descubrir su identidad, Micaela ignora un detalle crucial: ¿Cuántos partidos quedan antes de que sea su turno?",
+          "rating": 5.38,
+          "year": "2025",
+          "genres": [
+            "Terror",
+            "Suspenso"
+          ],
+          "cast": "Sol Wainer, Byron Barbieri, Román Almaraz, Leonel Romero, Alma Laura Loiacono Donatini",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5e877bTsl71ENZLtQ7L1lGVV9yN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/lnEnGidQaqiQvJAQoJhwKBF7prk.jpg",
+          "slug": "nadie-va-a-escuchar-tu-grito",
+          "tmdbId": "1473332",
+          "type": "movie",
+          "duration": "80 min"
+        },
+        {
+          "title": "El único carterista vivo de Nueva York (The Only Living Pickpocket in New York)",
+          "synopsis": "Harry Lehman es un carterista entrado en años que ejerce su oficio con resultados cada vez más escasos en una Nueva York que ha cambiado drásticamente. Las carteras repletas de efectivo han dado paso a tarjetas de crédito fáciles de cancelar, y Harry lucha por llegar a fin de mes mientras cuida a su esposa discapacitada, Rosie. Cuando, sin saberlo, roba y vende una valiosa memoria USB, Harry se ve envuelto en una carrera contrarreloj para devolver el botín o enfrentarse a la furia de una vengativa familia criminal.",
+          "rating": 7.5,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Suspenso"
+          ],
+          "cast": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito, Jamie Lee Curtis",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8Ah853G7ofCoEnIj9qVwHzhWYzk.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+          "slug": "el-unico-carterista-vivo-de-nueva-york",
+          "tmdbId": "1458099",
+          "type": "movie",
+          "duration": "88 min"
+        },
+        {
+          "title": "We Work for the Dead",
+          "synopsis": "Magnus has a side hustle. He drives for The Night Mail, which isn't a bad gig, if you don't mind being possessed. What is the Night Mail? A delivery service with a dark secret - working for the dead.",
+          "rating": 5,
+          "year": "2024",
+          "genres": [
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Jennifer Saunders, Stephen Fry, Matt Lucas, Assad Zaman, Lucas Jones",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rH6VneQdritY752DTZpGlpeGxJV.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/yuo3Uy75sV3z8ZTdHXeN85Jl0Dv.jpg",
+          "slug": "we-work-for-the-dead",
+          "tmdbId": "1135465",
+          "type": "movie",
+          "duration": "85 min"
+        },
         {
           "title": "Sweeney Todd: Slice & Dice",
           "synopsis": "London, 1846: successful barber, Sweeney Todd, has for years been haunted by the loss of his parents at the hands of a cruel Judge. One fateful night, his path crosses with local baker, Mrs. Lovett, a woman who too has suffered a devastating miscarriage of justice by the same judge and his corrupt associates. Scheming to put a deadly end to the cycle of abuse and exploitation, Todd and Lovett make a pact, and it is her that leads the charge in seeking a bloody revenge, in the most macabre of ways.",
@@ -277,108 +379,6 @@
           "tmdbId": "433",
           "type": "movie",
           "duration": "139 min"
-        },
-        {
-          "title": "Hive",
-          "synopsis": "Una adolescente estricta y ansiosa pierde al niño que cuida y debe enfrentarse a una fuerza siniestra que se esconde entre los niños del parque. Mientras su mundo se desmorona y pierde el contacto con la realidad, deberá ser más astuta que nadie en un mundo donde nada es lo que parece para sobrevivir.",
-          "rating": 4.6,
-          "year": "2026",
-          "genres": [
-            "Terror",
-            "Suspenso"
-          ],
-          "cast": "Xochitl Gomez, Aaron Dominguez, Jenny le Roux, Tanya van Graan, Thulani Nzonzo",
-          "posterUrl": "https://image.tmdb.org/t/p/original/aFGoHyaTPERCyuAhEvonS8xlk9Y.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kuYX624dH6P0LsWTEWuLo9d3kNV.jpg",
-          "slug": "hive-1479846",
-          "tmdbId": "1479846",
-          "type": "movie",
-          "duration": "91 min"
-        },
-        {
-          "title": "Aftermath",
-          "synopsis": "En busca de un final feliz para un cuento de inimaginable desastre y horror, nueve extraños se encuentran encerrados juntos en una bodega de una granja rural de Texas. Estados Unidos se ha visto envuelto apresuradamente en la Tercera Guerra Mundial. Un joven médico llamado Hunter sobrevive al ataque nuclear y se ve obligado a unirse por casualidad con un grupo de víctimas heridas y atemorizadas, incluyendo a Elizabeth, una confidente de fuerte voluntad de Hunter, Brad - un Jackass redneck antagonista, y Jennifer, una mujer joven apenas coherente que sufre de estrés postraumático grave. Juntos, intentan soportar el devastador holocausto mientras luchan contra la claustrofobia y las personalidades conflictivas. En un refugio improvisado, Hunter y sus compañeros moribundos esperan noticias del gobierno mientras se defienden del hambre, la enfermedad por radiación y una horda de refugiados asustados y moribundos.",
-          "rating": 4.76,
-          "year": "2014",
-          "genres": [
-            "Suspenso",
-            "Drama"
-          ],
-          "cast": "Alexander B. Williams, Jessie Rusu, Monica Keena, Edward Furlong, Andre Royo",
-          "posterUrl": "https://image.tmdb.org/t/p/original/4SiclHlsmVs5wTOrLYcKtyM0jUq.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/jxdSqxsUVf9V3ekoEGMtPAy07Q8.jpg",
-          "slug": "aftermath-188839",
-          "tmdbId": "188839",
-          "type": "movie",
-          "duration": "92 min"
-        },
-        {
-          "title": "Scared Shitless",
-          "synopsis": "A plumber and his germophobic son are forced to get their hands dirty to save the residents of an apartment building, when a genetically engineered, blood-thirsty creature escapes into the plumbing system.",
-          "rating": 5.5,
-          "year": "2024",
-          "genres": [
-            "Comedia",
-            "Terror"
-          ],
-          "cast": "Steven Ogg, Daniel Doheny, Chelsea Clark, Mark McKinney, Brynn Godenir",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bTYCQcbitzUfBYVzq1eKGDNOgNS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/1NFDyMwIZvWI6oeFnYhcVxpjWGq.jpg",
-          "slug": "scared-shitless",
-          "tmdbId": "1300963",
-          "type": "movie",
-          "duration": "74 min"
-        },
-        {
-          "title": "Año Cero: El Nacimiento De Cristo",
-          "synopsis": "Una estrella surge sobre Belén mientras nace Cristo. Pero, cuando Herodes ordena la matanza de los inocentes, María y José deben proteger al niño prometido para salvar al mundo.",
-          "rating": 7.6,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Suspenso"
-          ],
-          "cast": "Deva Cassel, Jamie Ward, Jim Caviezel, Sam Worthington, Ben Mendelsohn",
-          "posterUrl": "https://image.tmdb.org/t/p/original/pMwZH2IF5fJvuVGPeQVL9wvinsZ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-          "slug": "ano-cero-el-nacimiento-de-cristo",
-          "tmdbId": "1408207",
-          "type": "movie",
-          "duration": "115 min"
-        },
-        {
-          "title": "Primavera",
-          "synopsis": "Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
-          "rating": 7.03,
-          "year": "2025",
-          "genres": [
-            "Historia",
-            "Drama",
-            "Música"
-          ],
-          "cast": "Tecla Insolia, Michele Riondino, Andrea Pennacchi, Fabrizia Sacchi, Hildegard De Stefano",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yjIJHYc3jkpP9lIJvRsxWxTbzlo.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/hVQbT0JTPSFvmmSE6vASWSOCTAY.jpg",
-          "slug": "primavera-1365683",
-          "tmdbId": "1365683",
-          "type": "movie",
-          "duration": "111 min"
-        },
-        {
-          "title": "Lockbox",
-          "synopsis": "Una mujer lo arriesga todo para proteger a su misterioso primo de una fuerza sobrenatural mortal que lo persigue.",
-          "rating": 6.31,
-          "year": "2026",
-          "genres": [
-            "Terror"
-          ],
-          "cast": "Carla Gugino, Lou Taylor Pucci, Katharine Isabelle, Roman Kinsella, Donald Sales",
-          "posterUrl": "https://image.tmdb.org/t/p/original/mS8FN8YtpnzcOeKANWYVOMRRXow.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/5NO5ZasDjCaRgU1Efmtiv1nwLjq.jpg",
-          "slug": "lockbox",
-          "tmdbId": "1500890",
-          "type": "movie",
-          "duration": "105 min"
         }
       ]
     },
@@ -387,6 +387,55 @@
       "type": "movie",
       "seeMoreSlug": "estrenos",
       "items": [
+        {
+          "title": "Vengadores: Doomsday",
+          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "slug": "vengadores-doomsday",
+          "tmdbId": "1003596",
+          "type": "movie",
+          "duration": "165 min"
+        },
+        {
+          "title": "Os Crentes",
+          "synopsis": "",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Felipe Simas, Marco Luque, Malu Valle, Dan Mendes, Pretha Sousa",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+          "slug": "os-crentes",
+          "tmdbId": "1760714",
+          "type": "movie"
+        },
+        {
+          "title": "Dulce Destino",
+          "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
+          "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+          "slug": "dulce-destino",
+          "tmdbId": "1559982",
+          "type": "movie",
+          "duration": "97 min"
+        },
         {
           "title": "the eternal sunshine tour",
           "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
@@ -439,6 +488,22 @@
           "duration": "126 min"
         },
         {
+          "title": "Another Disaster Holiday",
+          "synopsis": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Kenneth Nkosi, Lunathi Mampofu, Khumbulani Kay Sibiya, Tina Jaxa, Kopano Mahlasi",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+          "slug": "another-disaster-holiday",
+          "tmdbId": "1780021",
+          "type": "movie",
+          "duration": "92 min"
+        },
+        {
           "title": "Permafrost",
           "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
           "rating": 5.5,
@@ -489,76 +554,6 @@
           "tmdbId": "1379537",
           "type": "movie",
           "duration": "94 min"
-        },
-        {
-          "title": "El Diario De Greg en Navidad: Volando voy",
-          "synopsis": "Con el estrés de las navidades a la vuelta de la esquina, la familia Heffley —para desgracia de Greg— toma una decisión a última hora: escaparse a una isla, a un resort todo incluido, para pegarse unas merecidas vacaciones y relajarse. Conforme les van ocurriendo una serie de divertidas peripecias, los Heffley descubren que el paraíso no es tan bonito como lo pintan. ¿Podrán salvar el viaje o su escapada a la isla acabará en desastre?",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Comedia",
-            "Familia"
-          ],
-          "cast": "Jacob Isaac Peterson, Chris Diamantopoulos, Erica Cerra, Hunter Dillon, Jude Zarzaur",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ax8BahPf1pPq8NfAqFz6sYnAcsb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
-          "slug": "el-diario-de-greg-en-navidad-volando-voy",
-          "tmdbId": "1519780",
-          "type": "movie",
-          "duration": "90 min"
-        },
-        {
-          "title": "Eternal Return",
-          "synopsis": "Sigue a Cass, una joven que ha llegado a un punto personal de invulnerabilidad emocional, hasta que conoce a Virgil, un cartógrafo. Junto con su compañero Malcolm, la pareja intentará viajar en el tiempo para despertar a Cass al amor nuevamente.",
-          "rating": 7.5,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Fantasía"
-          ],
-          "cast": "Naomi Scott, Kit Harington, Sonoya Mizuno, Jay Lycurgo, Simon Callow",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vbyd7Q5b2WHVlefq8pAmA21xoPa.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/1v5YyPDfLpAhcyaU7pWsOcM2MGY.jpg",
-          "slug": "eternal-return",
-          "tmdbId": "1125822",
-          "type": "movie",
-          "duration": "115 min"
-        },
-        {
-          "title": "Las locuras de mi novia feminista",
-          "synopsis": "La exnovia de un hombre que aún sigue enamorado se vuelve feminista y se enfrenta a él en torno al amor y los derechos.",
-          "rating": 6.5,
-          "year": "2026",
-          "genres": [
-            "Romance",
-            "Comedia"
-          ],
-          "cast": "永野芽郁, 木戸大聖, 戸塚純貴, 野波麻帆, 田中壮太郎",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5VLYSm8Hsi3aT37YfCgD68vofeF.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/pdMyjet825NClkQFC5b6GSp3og5.jpg",
-          "slug": "las-locuras-de-mi-novia-feminista",
-          "tmdbId": "1591961",
-          "type": "movie",
-          "duration": "99 min"
-        },
-        {
-          "title": "Los Fraguel: Un regalo navideño",
-          "synopsis": "Es la época navideña en Fraggle Rock y Dudo intenta contagiar su alegría, pero cuando el espíritu festivo decae, Dudo se propone descubrir qué hace que esas fechas sean especiales.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Familia",
-            "Música"
-          ],
-          "cast": "Nicole Scherzinger, Donna Kimball, John Tartaglia, Dave Goelz, Karen Prell",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lCOJ4ZqBAkwlz3uCtIn0mOUgfxS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/72GEYmf40psyPIQIRkjQKkv3900.jpg",
-          "slug": "los-fraguel-un-regalo-navideno",
-          "tmdbId": "1801852",
-          "type": "movie",
-          "duration": "35 min"
         }
       ]
     }
@@ -569,6 +564,53 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "Sticks: Cracks del golf",
+          "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+          "rating": 7.4,
+          "year": "2025",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+          "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+          "slug": "sticks-cracks-del-golf",
+          "tmdbId": "248830",
+          "type": "series"
+        },
+        {
+          "title": "Las chicas de Valley High",
+          "synopsis": "Valley Hills es un agradable barrio residencial de California… aunque a Olivia, que lleva toda la vida viviendo en Nueva York, no se lo parece tanto. Tras la separación de sus padres, a Olivia no le queda otra que empezar de cero en Valley High, donde conoce a Taylor, una apasionada de los caballos, y a Riley, una influencer. El primer año de instituto viene cargado de tropiezos, primeros besos y problemas familiares, pero juntas, estas tres amigas, que a priori no podrían ser más distintas, acaban encontrando juntas su lugar en el mundo.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo, Cal Tolentino",
+          "posterUrl": "https://image.tmdb.org/t/p/original/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+          "slug": "las-chicas-de-valley-high",
+          "tmdbId": "331822",
+          "type": "series"
+        },
+        {
+          "title": "Mono malo",
+          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+          "rating": 7.2,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+          "slug": "mono-malo",
+          "tmdbId": "130853",
+          "type": "series"
+        },
         {
           "title": "Dragon Ball Super: Beerus",
           "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
@@ -682,53 +724,6 @@
           "slug": "el-asesinato-de-jonbenet-ramsey",
           "tmdbId": "270596",
           "type": "series"
-        },
-        {
-          "title": "A paso lento e intenso",
-          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-          "rating": 7.2,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-          "slug": "a-paso-lento-e-intenso",
-          "tmdbId": "256726",
-          "type": "series"
-        },
-        {
-          "title": "Kill Jackie",
-          "synopsis": "Jackie Price ha vivido una vida de lujos y riqueza durante los últimos 20 años tras escapar de un peligroso pasado como traficante internacional de cocaína. Pero justo cuando la vida empieza a resultarle un poco aburrida, descubre que Los Siete Demonios, un grupo de los sicarios más temibles del mundo, han sido contratados para matarla.",
-          "rating": 6.9,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Catherine Zeta-Jones, Daniel Ings, Sidse Babett Knudsen, Julian Rhind-Tutt, Raff Law",
-          "posterUrl": "https://image.tmdb.org/t/p/original/r9ErGCz4UZqamF5u4kiEX4THsDd.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/twc2YYBXTjdv52TShVumB1voT3Q.jpg",
-          "slug": "kill-jackie",
-          "tmdbId": "284558",
-          "type": "series"
-        },
-        {
-          "title": "Who the Hell Is Hamish?",
-          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-          "rating": 8.2,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Dominic Cooper, Claire van der Boom, Simone Kessell, Kate Jenkinson, William McKenna",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-          "slug": "who-the-hell-is-hamish",
-          "tmdbId": "331480",
-          "type": "series"
         }
       ]
     },
@@ -737,6 +732,21 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "Las chicas de Valley High",
+          "synopsis": "Valley Hills es un agradable barrio residencial de California… aunque a Olivia, que lleva toda la vida viviendo en Nueva York, no se lo parece tanto. Tras la separación de sus padres, a Olivia no le queda otra que empezar de cero en Valley High, donde conoce a Taylor, una apasionada de los caballos, y a Riley, una influencer. El primer año de instituto viene cargado de tropiezos, primeros besos y problemas familiares, pero juntas, estas tres amigas, que a priori no podrían ser más distintas, acaban encontrando juntas su lugar en el mundo.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo, Cal Tolentino",
+          "posterUrl": "https://image.tmdb.org/t/p/original/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
+          "slug": "las-chicas-de-valley-high",
+          "tmdbId": "331822",
+          "type": "series"
+        },
         {
           "title": "Garfield",
           "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
@@ -875,21 +885,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
           "slug": "en-diciembre-llegaban-las-brisas",
           "tmdbId": "340516",
-          "type": "series"
-        },
-        {
-          "title": "Amada mía: La esencia del deseo",
-          "synopsis": "Cuando Karan descubre que su mujer, Roshni, tiene una aventura, se dedica en cuerpo y alma a ayudarla a salir adelante... aunque eso le esté destrozando.",
-          "rating": 3.5,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "अदिति राव हैदरी, अर्जुन रामपाल, Avinash Tiwary, Ahsaas Channa, Ansh Pandey",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/wBgaYDh5tlhursrrOt2kKuxu76s.jpg",
-          "slug": "amada-mia-la-esencia-del-deseo",
-          "tmdbId": "281722",
           "type": "series"
         }
       ]
