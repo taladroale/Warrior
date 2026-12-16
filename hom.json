@@ -36,24 +36,6 @@
       "duration": "115 min"
     },
     {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
-    },
-    {
       "title": "El unico carterista vivo de Nueva York",
       "synopsis": "Harry Lehman es un carterista entrado en años que ejerce su oficio con resultados cada vez más escasos en una Nueva York que ha cambiado drásticamente. Las carteras repletas de efectivo han dado paso a tarjetas de crédito fáciles de cancelar, y Harry lucha por llegar a fin de mes mientras cuida a su esposa discapacitada, Rosie. Cuando, sin saberlo, roba y vende una valiosa memoria USB, Harry se ve envuelto en una carrera contrarreloj para devolver el botín o enfrentarse a la furia de una vengativa familia criminal.",
       "rating": 7.62,
@@ -70,6 +52,24 @@
       "tmdbId": "1458099",
       "type": "movie",
       "duration": "88 min"
+    },
+    {
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
+      "type": "movie",
+      "duration": "145 min"
     },
     {
       "title": "Victorian Psycho",
@@ -89,45 +89,46 @@
       "duration": "102 min"
     },
     {
-      "title": "Un mal día",
-      "synopsis": "La película se describe como una versión cómica de \"Falling Down\", el clásico de 1993 protagonizado por Michael Douglas y Barbara Hershey, con una madre cuyo día sale terriblemente mal. Según THR, la película \"se centra en una madre soltera que lucha por cumplir una pequeña promesa a su hija en el peor día de su vida\".",
-      "rating": 6.48,
+      "title": "Hershey",
+      "synopsis": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton’s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America’s children in need.",
+      "rating": 8.8,
       "year": "2026",
       "genres": [
-        "Comedia"
+        "Drama",
+        "Historia",
+        "Romance"
       ],
-      "cast": "Cameron Diaz, Ed O'Neill, Rhenzy Feliz, Danielle Brooks, John Higgins",
-      "posterUrl": "https://image.tmdb.org/t/p/original/al623Fg6A586GAOkOJPxRerMFW9.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
-      "slug": "un-mal-dia",
-      "tmdbId": "1515392",
+      "cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
+      "posterUrl": "https://image.tmdb.org/t/p/original/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "slug": "hershey",
+      "tmdbId": "1461490",
       "type": "movie",
-      "duration": "103 min"
+      "duration": "110 min"
     }
   ],
   "seriesHero": [
     {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.49,
-      "year": "2022",
+      "title": "La jaula",
+      "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
+      "rating": 5.85,
+      "year": "2024",
       "genres": [
-        "Misterio",
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
+        "Acción",
+        "Aventura",
+        "Drama"
       ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
+      "cast": "Franck Gastambide, Melvin Boomer, Georges St-Pierre, Bosh, Adel Bencherif",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8a2ndG4X5f2ewBsoTjPdlJagunW.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
+      "slug": "la-jaula",
+      "tmdbId": "230003",
       "type": "series"
     },
     {
       "title": "Solo asesinatos en el edificio",
       "synopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
-      "rating": 8.39,
+      "rating": 8.4,
       "year": "2021",
       "genres": [
         "Comedia",
@@ -135,27 +136,23 @@
         "Crimen"
       ],
       "cast": "Steve Martin, Martin Short, Selena Gómez",
-      "posterUrl": "https://image.tmdb.org/t/p/original/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
       "slug": "solo-asesinatos-en-el-edificio",
       "tmdbId": "107113",
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.55,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
+      "title": "Beast Games",
+      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+      "rating": 7.51,
+      "year": "2024",
+      "genres": [],
+      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
+      "posterUrl": "https://image.tmdb.org/t/p/original/gkqCQfUuJ0xzB5xyv8G4o2bdFx4.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/p1rQJ5bljPSk3LoCo5UKRkpsiSd.jpg",
+      "slug": "beast-games",
+      "tmdbId": "249522",
       "type": "series"
     },
     {
@@ -174,9 +171,24 @@
       "type": "series"
     },
     {
+      "title": "Maxton Hall: Un mundo entre nosotros",
+      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "rating": 8.27,
+      "year": "2024",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "slug": "maxton-hall-die-welt-zwischen-uns",
+      "tmdbId": "250670",
+      "type": "series"
+    },
+    {
       "title": "El Señor de los Anillos: Los Anillos de Poder",
       "synopsis": "Un reparto coral de personajes —unos conocidos y otros nuevos— debe afrontar la reaparición del mal en la Tierra Media. Desde las profundidades más oscuras de las Montañas Nubladas hasta los majestuosos bosques de Lindon, desde el reino insular de Númenor hasta los extremos más remotos del mapa, estos parajes y personajes forjarán los legados que perdurarán más allá de su desaparición.",
-      "rating": 7.22,
+      "rating": 7.2,
       "year": "2022",
       "genres": [
         "Acción",
@@ -190,22 +202,6 @@
       "slug": "el-senor-de-los-anillos-los-anillos-de-poder",
       "tmdbId": "84773",
       "type": "series"
-    },
-    {
-      "title": "Los Simpson",
-      "synopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel.",
-      "rating": 8.03,
-      "year": "1989",
-      "genres": [
-        "Animación",
-        "Comedia"
-      ],
-      "cast": "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith, Hank Azaria",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "slug": "los-simpson",
-      "tmdbId": "456",
-      "type": "series"
     }
   ],
   "movieSections": [
@@ -214,6 +210,39 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Sweeney Todd: Slice & Dice",
+          "synopsis": "London, 1846: successful barber, Sweeney Todd, has for years been haunted by the loss of his parents at the hands of a cruel Judge. One fateful night, his path crosses with local baker, Mrs. Lovett, a woman who too has suffered a devastating miscarriage of justice by the same judge and his corrupt associates. Scheming to put a deadly end to the cycle of abuse and exploitation, Todd and Lovett make a pact, and it is her that leads the charge in seeking a bloody revenge, in the most macabre of ways.",
+          "rating": 4.4,
+          "year": "2025",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "Terry Bird, Jo Dyson, Alexander Simkin, Steven Brandon, Toby Wynn-Davies",
+          "posterUrl": "https://image.tmdb.org/t/p/original/eLOeRQNSi4Ozqv97gTtJAGM7IiQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/101dyACMCOVKa2CDNjI6DPS4qPc.jpg",
+          "slug": "sweeney-todd-slice-and-dice",
+          "tmdbId": "1372745",
+          "type": "movie",
+          "duration": "81 min"
+        },
+        {
+          "title": "Las locas peripecias de un Sr. mamá",
+          "synopsis": "Cuando Jack se queda sin trabajo, él y su mujer Caroline deciden que hasta que encuentre otro se encargue de las labores domésticas y de los niños. Lo malo es que Jack no tiene la menor idea de cómo hacerlo, y convertirá todo en un desastre.",
+          "rating": 6.59,
+          "year": "1983",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Michael Keaton, Teri Garr, Frederick Koehler, Taliesin Jaffe, Courtney-Jane White",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8ZToGs6smtjPgabZIe4T8m8AcE0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/zzGgdKmUSnJx6cEiW3Nfh5ruOOy.jpg",
+          "slug": "las-locas-peripecias-de-un-sr-mama",
+          "tmdbId": "13105",
+          "type": "movie",
+          "duration": "91 min"
+        },
         {
           "title": "Yo soy Rocky",
           "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
@@ -350,39 +379,6 @@
           "tmdbId": "1500890",
           "type": "movie",
           "duration": "105 min"
-        },
-        {
-          "title": "the eternal sunshine tour",
-          "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
-          "rating": 9.3,
-          "year": "2026",
-          "genres": [
-            "Música"
-          ],
-          "cast": "Ariana Grande, Taya Shawki, Darrion Gallegos, Amanda LaCount, Kassidy Bright",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-          "slug": "the-eternal-sunshine-tour",
-          "tmdbId": "1841136",
-          "type": "movie",
-          "duration": "102 min"
-        },
-        {
-          "title": "El último mono",
-          "synopsis": "Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Romance"
-          ],
-          "cast": "Juan Dávila, Susana Abaitua, Conchi Albiñana Espejo, Óscar Lasarte, Jany Collado",
-          "posterUrl": "https://image.tmdb.org/t/p/original/603Zy2koCMNoRhmVac95awhMF3J.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/11Byvo89SfRQyu1RsBo44TJmzzO.jpg",
-          "slug": "el-ultimo-mono",
-          "tmdbId": "1614289",
-          "type": "movie",
-          "duration": "85 min"
         }
       ]
     },
@@ -744,7 +740,7 @@
         {
           "title": "Garfield",
           "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-          "rating": 10,
+          "rating": 8.8,
           "year": "2026",
           "genres": [
             "Animación",
