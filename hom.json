@@ -90,21 +90,20 @@
       "duration": "145 min"
     },
     {
-      "title": "Victorian Psycho",
-      "synopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
-      "rating": 5,
+      "title": "Dulce Destino",
+      "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+      "rating": 6,
       "year": "2026",
       "genres": [
-        "Terror",
-        "Suspenso"
+        "Drama"
       ],
-      "cast": "Maika Monroe, Thomasin McKenzie, Ruth Wilson, Jason Isaacs, Evie Templeton",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-      "slug": "victorian-psycho",
-      "tmdbId": "1379486",
+      "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
+      "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "slug": "dulce-destino",
+      "tmdbId": "1559982",
       "type": "movie",
-      "duration": "102 min"
+      "duration": "97 min"
     }
   ],
   "seriesHero": [
@@ -156,21 +155,6 @@
       "type": "series"
     },
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.2,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
-      "type": "series"
-    },
-    {
       "title": "Maxton Hall: Un mundo entre nosotros",
       "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
       "rating": 8.27,
@@ -186,19 +170,37 @@
       "type": "series"
     },
     {
-      "title": "Ciberestafadores",
-      "synopsis": "Cuando un joven «Raul» (como se conoce a los estafadores digitales que hacen ostentación de una vida de lujo) se lo juega todo con un nuevo fraude mucho más lucrativo, las reglas cambian. Para sacar adelante la operación, debe reunir a un grupo de ciberestafadores como él sin perder de vista a la policía ni al crimen organizado.",
-      "rating": 2,
-      "year": "2026",
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
       "genres": [
+        "Misterio",
         "Drama",
-        "Crimen"
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "Samuel Naor, Giovanna Cremonezi, Traplaudo, MC Chaverin, MC Drika",
-      "posterUrl": "https://image.tmdb.org/t/p/original/eBYFDIVNWHEchlLZ9R0bz90Culw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
-      "slug": "ciberestafadores",
-      "tmdbId": "336108",
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
+      "type": "series"
+    },
+    {
+      "title": "Sticks: Cracks del golf",
+      "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+      "rating": 7.4,
+      "year": "2025",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "slug": "sticks-cracks-del-golf",
+      "tmdbId": "248830",
       "type": "series"
     }
   ],
@@ -208,6 +210,89 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Fantasmas de Marte",
+          "synopsis": "Marte, año 2176. Debido a la superpoblación de la Tierra, el Planeta Rojo se ha convertido en una zona habitada, pero sigue siendo un lugar peligroso. Para colmo, durante una exploración se descubre que una civilización marciana que ha permanecido dormida mucho tiempo, ahora está despierta. En tal circunstancia, un pequeño grupo de policías es enviado a una lejana población minera con la misión de escoltar a un peligroso criminal.",
+          "rating": 5.14,
+          "year": "2001",
+          "genres": [
+            "Acción",
+            "Terror",
+            "Ciencia ficción"
+          ],
+          "cast": "Natasha Henstridge, Ice Cube, Jason Statham, Clea DuVall, Pam Grier",
+          "posterUrl": "https://image.tmdb.org/t/p/original/cYxBSKEpjfFzvZWkNabgBkMCC5i.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/anSbunnEMI0TSmizqUSRACoe18l.jpg",
+          "slug": "fantasmas-de-marte",
+          "tmdbId": "10016",
+          "type": "movie",
+          "duration": "98 min"
+        },
+        {
+          "title": "Another Disaster Holiday",
+          "synopsis": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Kenneth Nkosi, Lunathi Mampofu, Khumbulani Kay Sibiya, Tina Jaxa, Kopano Mahlasi",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
+          "slug": "another-disaster-holiday",
+          "tmdbId": "1780021",
+          "type": "movie",
+          "duration": "92 min"
+        },
+        {
+          "title": "Dulce Destino",
+          "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
+          "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+          "slug": "dulce-destino",
+          "tmdbId": "1559982",
+          "type": "movie",
+          "duration": "97 min"
+        },
+        {
+          "title": "Os Crentes",
+          "synopsis": "",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Felipe Simas, Marco Luque, Malu Valle, Dan Mendes, Pretha Sousa",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
+          "slug": "os-crentes",
+          "tmdbId": "1760714",
+          "type": "movie"
+        },
+        {
+          "title": "De Gaulle: Francia Libre - Parte 1",
+          "synopsis": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
+          "rating": 7.8,
+          "year": "2026",
+          "genres": [
+            "Historia",
+            "Drama",
+            "Guerra"
+          ],
+          "cast": "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel, Mathieu Kassovitz",
+          "posterUrl": "https://image.tmdb.org/t/p/original/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+          "slug": "la-bataille-de-gaulle-lage-de-fer",
+          "tmdbId": "1165366",
+          "type": "movie",
+          "duration": "158 min"
+        },
         {
           "title": "Vengadores: Doomsday",
           "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -294,91 +379,6 @@
           "tmdbId": "1458099",
           "type": "movie",
           "duration": "88 min"
-        },
-        {
-          "title": "We Work for the Dead",
-          "synopsis": "Magnus has a side hustle. He drives for The Night Mail, which isn't a bad gig, if you don't mind being possessed. What is the Night Mail? A delivery service with a dark secret - working for the dead.",
-          "rating": 5,
-          "year": "2024",
-          "genres": [
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Jennifer Saunders, Stephen Fry, Matt Lucas, Assad Zaman, Lucas Jones",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rH6VneQdritY752DTZpGlpeGxJV.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/yuo3Uy75sV3z8ZTdHXeN85Jl0Dv.jpg",
-          "slug": "we-work-for-the-dead",
-          "tmdbId": "1135465",
-          "type": "movie",
-          "duration": "85 min"
-        },
-        {
-          "title": "Sweeney Todd: Slice & Dice",
-          "synopsis": "London, 1846: successful barber, Sweeney Todd, has for years been haunted by the loss of his parents at the hands of a cruel Judge. One fateful night, his path crosses with local baker, Mrs. Lovett, a woman who too has suffered a devastating miscarriage of justice by the same judge and his corrupt associates. Scheming to put a deadly end to the cycle of abuse and exploitation, Todd and Lovett make a pact, and it is her that leads the charge in seeking a bloody revenge, in the most macabre of ways.",
-          "rating": 4.4,
-          "year": "2025",
-          "genres": [
-            "Terror"
-          ],
-          "cast": "Terry Bird, Jo Dyson, Alexander Simkin, Steven Brandon, Toby Wynn-Davies",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eLOeRQNSi4Ozqv97gTtJAGM7IiQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/101dyACMCOVKa2CDNjI6DPS4qPc.jpg",
-          "slug": "sweeney-todd-slice-and-dice",
-          "tmdbId": "1372745",
-          "type": "movie",
-          "duration": "81 min"
-        },
-        {
-          "title": "Las locas peripecias de un Sr. mamá",
-          "synopsis": "Cuando Jack se queda sin trabajo, él y su mujer Caroline deciden que hasta que encuentre otro se encargue de las labores domésticas y de los niños. Lo malo es que Jack no tiene la menor idea de cómo hacerlo, y convertirá todo en un desastre.",
-          "rating": 6.59,
-          "year": "1983",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Michael Keaton, Teri Garr, Frederick Koehler, Taliesin Jaffe, Courtney-Jane White",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8ZToGs6smtjPgabZIe4T8m8AcE0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/zzGgdKmUSnJx6cEiW3Nfh5ruOOy.jpg",
-          "slug": "las-locas-peripecias-de-un-sr-mama",
-          "tmdbId": "13105",
-          "type": "movie",
-          "duration": "91 min"
-        },
-        {
-          "title": "Yo soy Rocky",
-          "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-          "rating": 8.3,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia"
-          ],
-          "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
-          "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-          "slug": "yo-soy-rocky",
-          "tmdbId": "1286656",
-          "type": "movie",
-          "duration": "128 min"
-        },
-        {
-          "title": "Mary Poppins",
-          "synopsis": "Reinado de Eduardo VII (1901-1910). Una familia inglesa formada por un padre banquero, una madre sufragista y dos niños rebeldes -que pretenden llamar la atención de su padre haciendo la vida imposible a todas las niñeras-, se verá alterada con la llegada de Mary Poppins, una institutriz muy especial, que desciende de las nubes empleando su paraguas como paracaídas. Debut y Oscar para Julie Andrews en este clásico del cine familiar que en su día batió récords de taquilla. Una niñera mágica y canciones pegadizas que harán las delicias de los más pequeños de la casa.",
-          "rating": 7.5,
-          "year": "1964",
-          "genres": [
-            "Comedia",
-            "Familia",
-            "Fantasía"
-          ],
-          "cast": "Julie Andrews, Dick Van Dyke, David Tomlinson, Glynis Johns, Hermione Baddeley",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8hU9v0EYEiAWYOkROcy4iWnSNpl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/nMXLizoHhVTeh3GjFyUOfNx3b7i.jpg",
-          "slug": "mary-poppins",
-          "tmdbId": "433",
-          "type": "movie",
-          "duration": "139 min"
         }
       ]
     },
@@ -565,6 +565,24 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "La isla misteriosa",
+          "synopsis": "El globo de Diego, Pedro, Ana, Pompilio y Claudio cae en una isla que se hunde poco a poco. Separados, enfrentan criaturas misteriosas, piratas y alucinaciones que convierten sus miedos en realidad. Diego cree encontrar a Julio Verne, pero descubre que todo es un engaño de Nadar. Mientras, Pola, Martín y Gemma luchan por rescatar a los niños antes de que la isla se hunda.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Óscar Jaenada, Margarita Rosa de Francisco, Sebastián García Huerta, Yankel Stevan, Mauricio “El Diablito” Barrientos",
+          "posterUrl": "https://image.tmdb.org/t/p/original/gdlkE3jJcxSTW8zHJzGaJKv3e7Y.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Il51wZmRs8XgiPrxoQLdAoySHw.jpg",
+          "slug": "la-isla-misteriosa",
+          "tmdbId": "345386",
+          "type": "series"
+        },
+        {
           "title": "Sticks: Cracks del golf",
           "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
           "rating": 7.4,
@@ -708,22 +726,6 @@
           "slug": "anatomia-de-grey",
           "tmdbId": "1416",
           "type": "series"
-        },
-        {
-          "title": "El asesinato de JonBenét Ramsey",
-          "synopsis": "El asesinato de su hija sume a Patsy y John Ramsey en el duelo y el escrutinio público. Mientras, los errores, las disputas y el acoso mediático lastran la investigación.",
-          "rating": 7.38,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund, Alison Pill",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bKS2r1QxG3X7rOK9btOEKQhKx8w.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-          "slug": "el-asesinato-de-jonbenet-ramsey",
-          "tmdbId": "270596",
-          "type": "series"
         }
       ]
     },
@@ -732,6 +734,24 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "La isla misteriosa",
+          "synopsis": "El globo de Diego, Pedro, Ana, Pompilio y Claudio cae en una isla que se hunde poco a poco. Separados, enfrentan criaturas misteriosas, piratas y alucinaciones que convierten sus miedos en realidad. Diego cree encontrar a Julio Verne, pero descubre que todo es un engaño de Nadar. Mientras, Pola, Martín y Gemma luchan por rescatar a los niños antes de que la isla se hunda.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Óscar Jaenada, Margarita Rosa de Francisco, Sebastián García Huerta, Yankel Stevan, Mauricio “El Diablito” Barrientos",
+          "posterUrl": "https://image.tmdb.org/t/p/original/gdlkE3jJcxSTW8zHJzGaJKv3e7Y.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Il51wZmRs8XgiPrxoQLdAoySHw.jpg",
+          "slug": "la-isla-misteriosa",
+          "tmdbId": "345386",
+          "type": "series"
+        },
         {
           "title": "Las chicas de Valley High",
           "synopsis": "Valley Hills es un agradable barrio residencial de California… aunque a Olivia, que lleva toda la vida viviendo en Nueva York, no se lo parece tanto. Tras la separación de sus padres, a Olivia no le queda otra que empezar de cero en Valley High, donde conoce a Taylor, una apasionada de los caballos, y a Riley, una influencer. El primer año de instituto viene cargado de tropiezos, primeros besos y problemas familiares, pero juntas, estas tres amigas, que a priori no podrían ser más distintas, acaban encontrando juntas su lugar en el mundo.",
@@ -870,21 +890,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
           "slug": "todo-el-amor-que-guardamos",
           "tmdbId": "233732",
-          "type": "series"
-        },
-        {
-          "title": "En diciembre llegaban las brisas",
-          "synopsis": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
-          "rating": 8,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Daniella Reyes, Francisca Estevez, Melanie Dell’Olmo, Valentina Duque, Juan Pablo Urrego",
-          "posterUrl": "https://image.tmdb.org/t/p/original/tczZnjpluajsheBCBdRNkk4akk2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/l7KG8m41ykzUsdQawemmptBRtBw.jpg",
-          "slug": "en-diciembre-llegaban-las-brisas",
-          "tmdbId": "340516",
           "type": "series"
         }
       ]
