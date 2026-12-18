@@ -19,23 +19,6 @@
       "duration": "165 min"
     },
     {
-      "title": "Yo soy Rocky",
-      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-      "rating": 8.3,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
-      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "slug": "yo-soy-rocky",
-      "tmdbId": "1286656",
-      "type": "movie",
-      "duration": "128 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -52,6 +35,23 @@
       "tmdbId": "969681",
       "type": "movie",
       "duration": "145 min"
+    },
+    {
+      "title": "Yo soy Rocky",
+      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "rating": 8.3,
+      "year": "2026",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
+      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "slug": "yo-soy-rocky",
+      "tmdbId": "1286656",
+      "type": "movie",
+      "duration": "128 min"
     },
     {
       "title": "Ramayana: El Nacimiento de una Leyenda",
@@ -108,19 +108,6 @@
   ],
   "seriesHero": [
     {
-      "title": "Beast Games",
-      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
-      "rating": 7.3,
-      "year": "2024",
-      "genres": [],
-      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "slug": "beast-games",
-      "tmdbId": "249522",
-      "type": "series"
-    },
-    {
       "title": "La jaula",
       "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
       "rating": 5.85,
@@ -135,23 +122,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
       "slug": "la-jaula",
       "tmdbId": "230003",
-      "type": "series"
-    },
-    {
-      "title": "El cuerpo",
-      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
-      "rating": 7.9,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
-      "slug": "el-cuerpo",
-      "tmdbId": "291507",
       "type": "series"
     },
     {
@@ -172,6 +142,19 @@
       "type": "series"
     },
     {
+      "title": "Beast Games",
+      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+      "rating": 7.3,
+      "year": "2024",
+      "genres": [],
+      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+      "slug": "beast-games",
+      "tmdbId": "249522",
+      "type": "series"
+    },
+    {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
       "rating": 8.32,
@@ -189,18 +172,36 @@
       "type": "series"
     },
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.2,
-      "year": "2026",
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
+      "type": "series"
+    },
+    {
+      "title": "Maxton Hall: Un mundo entre nosotros",
+      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "rating": 8.27,
+      "year": "2024",
       "genres": [
         "Drama"
       ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
+      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "slug": "maxton-hall-die-welt-zwischen-uns",
+      "tmdbId": "250670",
       "type": "series"
     }
   ],
@@ -647,7 +648,7 @@
         {
           "title": "Sticks: Cracks del golf",
           "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-          "rating": 7.38,
+          "rating": 7.37,
           "year": "2025",
           "genres": [
             "Comedia",
