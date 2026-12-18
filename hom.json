@@ -19,6 +19,57 @@
       "duration": "165 min"
     },
     {
+      "title": "Dune: Parte tres",
+      "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "rating": 7.23,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "slug": "dune-parte-tres",
+      "tmdbId": "1170608",
+      "type": "movie",
+      "duration": "150 min"
+    },
+    {
+      "title": "Ramayana: El Nacimiento de una Leyenda",
+      "synopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+      "rating": 7.56,
+      "year": "2026",
+      "genres": [
+        "Fantasía",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, अरुण गोविल",
+      "posterUrl": "https://image.tmdb.org/t/p/original/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+      "slug": "ramayana-el-nacimiento-de-una-leyenda",
+      "tmdbId": "656908",
+      "type": "movie",
+      "duration": "168 min"
+    },
+    {
+      "title": "El crucero de los ladrones",
+      "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
+      "rating": 3.2,
+      "year": "2026",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "slug": "el-crucero-de-los-ladrones",
+      "tmdbId": "1417487",
+      "type": "movie"
+    },
+    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -52,106 +103,70 @@
       "tmdbId": "1286656",
       "type": "movie",
       "duration": "128 min"
-    },
-    {
-      "title": "Ramayana: El Nacimiento de una Leyenda",
-      "synopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
-      "rating": 7.56,
-      "year": "2026",
-      "genres": [
-        "Fantasía",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, अरुण गोविल",
-      "posterUrl": "https://image.tmdb.org/t/p/original/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-      "slug": "ramayana-el-nacimiento-de-una-leyenda",
-      "tmdbId": "656908",
-      "type": "movie",
-      "duration": "168 min"
-    },
-    {
-      "title": "Paper Tiger. Negocios de familia",
-      "synopsis": "Dos hermanos se ven envueltos en un plan que resulta ser demasiado bueno para ser verdad. Mientras intentan desenvolverse en el peligroso mundo de la mafia rusa, los lazos familiares comienzan a resquebrajarse, con consecuencias que cambiarán sus vidas.",
-      "rating": 6,
-      "year": "2026",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Suspenso"
-      ],
-      "cast": "Miles Teller, Adam Driver, Scarlett Johansson, Gavin Goudey, Roman Engel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6S41dEoKH2cxw20QgLxhnsQoLQF.jpg",
-      "slug": "paper-tiger-negocios-de-familia",
-      "tmdbId": "1381273",
-      "type": "movie",
-      "duration": "115 min"
-    },
-    {
-      "title": "Dulce Destino",
-      "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-      "rating": 6,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
-      "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "slug": "dulce-destino",
-      "tmdbId": "1559982",
-      "type": "movie",
-      "duration": "97 min"
     }
   ],
   "seriesHero": [
     {
-      "title": "La jaula",
-      "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
-      "rating": 5.85,
-      "year": "2024",
+      "title": "Tierra desacostumbrada",
+      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+      "rating": 5.8,
+      "year": "2026",
       "genres": [
-        "Acción",
-        "Aventura",
         "Drama"
       ],
-      "cast": "Franck Gastambide, Melvin Boomer, Georges St-Pierre, Bosh, Adel Bencherif",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8a2ndG4X5f2ewBsoTjPdlJagunW.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-      "slug": "la-jaula",
-      "tmdbId": "230003",
+      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "slug": "tierra-desacostumbrada",
+      "tmdbId": "289729",
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.55,
-      "year": "2025",
+      "title": "Hasta verlo con los ojos",
+      "synopsis": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
+      "rating": 6,
+      "year": "2026",
       "genres": [
-        "Crimen",
         "Drama",
-        "Misterio"
+        "Misterio",
+        "Crimen"
       ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
+      "cast": "Şevval Sam, Okan Yalabık, Fırat Çelik, Cem Yiğit Üzümoğlu, Mert Fırat",
+      "posterUrl": "https://image.tmdb.org/t/p/original/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "slug": "hasta-verlo-con-los-ojos",
+      "tmdbId": "320759",
       "type": "series"
     },
     {
-      "title": "Beast Games",
-      "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
-      "rating": 7.3,
-      "year": "2024",
-      "genres": [],
-      "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
-      "slug": "beast-games",
-      "tmdbId": "249522",
+      "title": "ted: the animated series",
+      "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "rating": 10,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Comedia"
+      ],
+      "cast": "Seth MacFarlane, Mark Wahlberg, Amanda Seyfried, Jessica Barth, Kyle Mooney",
+      "posterUrl": "https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+      "slug": "ted-the-animated-series",
+      "tmdbId": "291074",
+      "type": "series"
+    },
+    {
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.2,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
       "type": "series"
     },
     {
@@ -172,36 +187,20 @@
       "type": "series"
     },
     {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.49,
-      "year": "2022",
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.55,
+      "year": "2025",
       "genres": [
-        "Misterio",
+        "Crimen",
         "Drama",
-        "Ciencia ficción",
-        "Fantasía"
+        "Misterio"
       ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
-      "type": "series"
-    },
-    {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.27,
-      "year": "2024",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     }
   ],
@@ -211,6 +210,126 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "El crucero de los ladrones",
+          "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
+          "rating": 3.2,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Drama"
+          ],
+          "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+          "slug": "el-crucero-de-los-ladrones",
+          "tmdbId": "1417487",
+          "type": "movie"
+        },
+        {
+          "title": "Royal Runaways",
+          "synopsis": "From the French nation of Caminelle to a winery in Maine, a defiant prince and orphaned girl take parallel paths to find each other but must first unravel a plot filled with twists.",
+          "rating": 7,
+          "year": "2025",
+          "genres": [
+            "Romance",
+            "Drama"
+          ],
+          "cast": "Alex Day, Ashley Brinkman, Mario Silva, Faysal Shafaat, Eliza Roberts",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zpABxZgT5oSeafsAL0rvNbLzjIl.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/24wsx8QFJLvx0TpDWK7bWtYXHaW.jpg",
+          "slug": "royal-runaways",
+          "tmdbId": "1147016",
+          "type": "movie"
+        },
+        {
+          "title": "El gato con sombrero",
+          "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Fantasía",
+            "Aventura",
+            "Familia",
+            "Comedia"
+          ],
+          "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+          "slug": "el-gato-con-sombrero",
+          "tmdbId": "1117898",
+          "type": "movie",
+          "duration": "108 min"
+        },
+        {
+          "title": "Dune: Parte tres",
+          "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+          "rating": 7.23,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Aventura"
+          ],
+          "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+          "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "slug": "dune-parte-tres",
+          "tmdbId": "1170608",
+          "type": "movie",
+          "duration": "150 min"
+        },
+        {
+          "title": "The 12 Dates of Christmas",
+          "synopsis": "Christina ha dedicado toda su energía a su carrera a costa de su vida sentimental. Acude a 12 citas en las 12 semanas previas a la Navidad con la esperanza de encontrar al hombre ideal.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Lucy Hale, Ian Harding, Greer Grammer, Paul Ben-Victor, Kahyun Kim",
+          "posterUrl": "https://image.tmdb.org/t/p/original/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+          "slug": "the-12-dates-of-christmas",
+          "tmdbId": "1600653",
+          "type": "movie",
+          "duration": "96 min"
+        },
+        {
+          "title": "Después de la oscuridad",
+          "synopsis": "Una médium itinerante que ayuda a almas perdidas a cruzar al más allá se encuentra con una entidad poderosa en una casa remota. Al investigar sus orígenes, descubre oscuros secretos y enfrenta una amenaza mortal inesperada.",
+          "rating": 6.8,
+          "year": "2026",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "穂志もえか, 稲垣来泉, 賀来賢人, Tae Kimura, 吉岡睦雄",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nwWccexKfYMzWwoJPsPOeChpZsz.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/o73vpmtXq89bfSUMcAulLVN4TKP.jpg",
+          "slug": "never-after-dark",
+          "tmdbId": "1629051",
+          "type": "movie",
+          "duration": "105 min"
+        },
+        {
+          "title": "Boiuna: La leyenda del Amazonas",
+          "synopsis": "Un equipo de médicos se embarca en una misión local en la selva amazónica, pero pronto queda claro que no todo el mundo, ni todo, está contento de verlos. Su repentina aparición llama la atención de un depredador animal, el «Boiúna».",
+          "rating": 6.03,
+          "year": "2026",
+          "genres": [
+            "Aventura",
+            "Terror",
+            "Suspenso"
+          ],
+          "cast": "Kiana Madeira, Jessica Rothe, Will Close, Juan Pablo Shuk, Logan Marshall-Green",
+          "posterUrl": "https://image.tmdb.org/t/p/original/hClFn5adaXOgmxrZyxixoKiBHEZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/lQNmDca1jbDtjo7WunEiqhWYtFA.jpg",
+          "slug": "boiuna-la-leyenda-del-amazonas",
+          "tmdbId": "1244523",
+          "type": "movie",
+          "duration": "104 min"
+        },
         {
           "title": "New Me",
           "synopsis": "A young mother, desperate to understand why she struggles to emotionally connect with her baby and husband, returns to her roots where reliving past traumas her memory has blocked allows her to become the artist, mother and lover she's always wanted to be. BUT at a terribly haunting price.",
@@ -263,123 +382,6 @@
           "tmdbId": "10016",
           "type": "movie",
           "duration": "98 min"
-        },
-        {
-          "title": "Another Disaster Holiday",
-          "synopsis": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Kenneth Nkosi, Lunathi Mampofu, Khumbulani Kay Sibiya, Tina Jaxa, Kopano Mahlasi",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-          "slug": "another-disaster-holiday",
-          "tmdbId": "1780021",
-          "type": "movie",
-          "duration": "92 min"
-        },
-        {
-          "title": "Dulce Destino",
-          "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
-          "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-          "slug": "dulce-destino",
-          "tmdbId": "1559982",
-          "type": "movie",
-          "duration": "97 min"
-        },
-        {
-          "title": "Os Crentes",
-          "synopsis": "",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Felipe Simas, Marco Luque, Malu Valle, Dan Mendes, Pretha Sousa",
-          "posterUrl": "https://image.tmdb.org/t/p/original/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
-          "slug": "os-crentes",
-          "tmdbId": "1760714",
-          "type": "movie"
-        },
-        {
-          "title": "De Gaulle: Francia Libre - Parte 1",
-          "synopsis": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
-          "rating": 7.8,
-          "year": "2026",
-          "genres": [
-            "Historia",
-            "Drama",
-            "Guerra"
-          ],
-          "cast": "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel, Mathieu Kassovitz",
-          "posterUrl": "https://image.tmdb.org/t/p/original/cbkCQWAKxA6XiAAOv5T9RfaZHhn.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-          "slug": "la-bataille-de-gaulle-lage-de-fer",
-          "tmdbId": "1165366",
-          "type": "movie",
-          "duration": "158 min"
-        },
-        {
-          "title": "Vengadores: Doomsday",
-          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "slug": "vengadores-doomsday",
-          "tmdbId": "1003596",
-          "type": "movie",
-          "duration": "165 min"
-        },
-        {
-          "title": "Hershey",
-          "synopsis": "Basado en la vida de Milton Hershey, fundador de la icónica compañía de chocolate Hershey.",
-          "rating": 8.79,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia",
-            "Romance"
-          ],
-          "cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck, Richard Kind, David Costabile",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
-          "slug": "hershey",
-          "tmdbId": "1461490",
-          "type": "movie",
-          "duration": "110 min"
-        },
-        {
-          "title": "Invitación a un pistolero",
-          "synopsis": "Los ciudadanos de un pequeño pueblo de México contratan los servicios de un pistolero para que se enfrente a los bandidos locales. Pero el mercenario tiene sus propios criterios, y al poco tiempo se da cuenta que el hombre que debe matar es el único con principios honestos.",
-          "rating": 5.94,
-          "year": "1964",
-          "genres": [
-            "Western"
-          ],
-          "cast": "Yul Brynner, Janice Rule, George Segal, Alfred Ryder, Clifford David",
-          "posterUrl": "https://image.tmdb.org/t/p/original/4YgM9Egw0yAqBmqLZkcfeSmvM0X.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gsscmNRUF8AfxNOZWZQ7a8GR0uG.jpg",
-          "slug": "invitacion-a-un-pistolero",
-          "tmdbId": "55150",
-          "type": "movie",
-          "duration": "92 min"
         }
       ]
     },
@@ -436,6 +438,39 @@
           "tmdbId": "1559982",
           "type": "movie",
           "duration": "97 min"
+        },
+        {
+          "title": "El crucero de los ladrones",
+          "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
+          "rating": 3.2,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Drama"
+          ],
+          "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+          "slug": "el-crucero-de-los-ladrones",
+          "tmdbId": "1417487",
+          "type": "movie"
+        },
+        {
+          "title": "Dune: Parte tres",
+          "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+          "rating": 7.23,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Aventura"
+          ],
+          "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+          "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+          "slug": "dune-parte-tres",
+          "tmdbId": "1170608",
+          "type": "movie",
+          "duration": "150 min"
         },
         {
           "title": "the eternal sunshine tour",
@@ -521,40 +556,6 @@
           "tmdbId": "1625106",
           "type": "movie",
           "duration": "105 min"
-        },
-        {
-          "title": "Ink. El escándalo es noticia",
-          "synopsis": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-          "rating": 6.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia"
-          ],
-          "cast": "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison, Patrick Kennedy",
-          "posterUrl": "https://image.tmdb.org/t/p/original/szw4uloM6CdDb5UOcfwKbyBCxmE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-          "slug": "ink-el-escandalo-es-noticia",
-          "tmdbId": "1532610",
-          "type": "movie",
-          "duration": "116 min"
-        },
-        {
-          "title": "The Gallerist",
-          "synopsis": "Una marchante de arte guiada por la ambición se enfrentará a rivalidades y escándalos durante el Miami Art Basel.",
-          "rating": 6.2,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Natalie Portman, Jenna Ortega, Sterling K. Brown, Daniel Brühl, Charli xcx",
-          "posterUrl": "https://image.tmdb.org/t/p/original/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
-          "slug": "the-gallerist",
-          "tmdbId": "1379537",
-          "type": "movie",
-          "duration": "94 min"
         }
       ]
     }
@@ -566,9 +567,88 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "De nueve a seis",
+          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
+          "rating": 4.9,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+          "slug": "de-nueve-a-seis",
+          "tmdbId": "310209",
+          "type": "series"
+        },
+        {
+          "title": "El primer matrimonio de Georgie y Mandy",
+          "synopsis": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.",
+          "rating": 8,
+          "year": "2024",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Montana Jordan, Emily Osment, Rachel Bay Jones, Will Sasso, Dougie Baldwin",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
+          "slug": "el-primer-matrimonio-de-georgie-y-mandy",
+          "tmdbId": "243875",
+          "type": "series"
+        },
+        {
+          "title": "ted: the animated series",
+          "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia"
+          ],
+          "cast": "Seth MacFarlane, Mark Wahlberg, Amanda Seyfried, Jessica Barth, Kyle Mooney",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+          "slug": "ted-the-animated-series",
+          "tmdbId": "291074",
+          "type": "series"
+        },
+        {
+          "title": "Tierra desacostumbrada",
+          "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+          "rating": 5.8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+          "slug": "tierra-desacostumbrada",
+          "tmdbId": "289729",
+          "type": "series"
+        },
+        {
+          "title": "Hasta verlo con los ojos",
+          "synopsis": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Misterio",
+            "Crimen"
+          ],
+          "cast": "Şevval Sam, Okan Yalabık, Fırat Çelik, Cem Yiğit Üzümoğlu, Mert Fırat",
+          "posterUrl": "https://image.tmdb.org/t/p/original/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+          "slug": "hasta-verlo-con-los-ojos",
+          "tmdbId": "320759",
+          "type": "series"
+        },
+        {
           "title": "NCIS: Nueva York",
           "synopsis": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
-          "rating": 6.3,
+          "rating": 6.4,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -596,22 +676,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
           "slug": "eternally-yours",
           "tmdbId": "313630",
-          "type": "series"
-        },
-        {
-          "title": "De nueve a seis",
-          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
-          "rating": 4.9,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-          "slug": "de-nueve-a-seis",
-          "tmdbId": "310209",
           "type": "series"
         },
         {
@@ -660,71 +724,6 @@
           "slug": "sticks-cracks-del-golf",
           "tmdbId": "248830",
           "type": "series"
-        },
-        {
-          "title": "Las chicas de Valley High",
-          "synopsis": "Valley Hills es un agradable barrio residencial de California… aunque a Olivia, que lleva toda la vida viviendo en Nueva York, no se lo parece tanto. Tras la separación de sus padres, a Olivia no le queda otra que empezar de cero en Valley High, donde conoce a Taylor, una apasionada de los caballos, y a Riley, una influencer. El primer año de instituto viene cargado de tropiezos, primeros besos y problemas familiares, pero juntas, estas tres amigas, que a priori no podrían ser más distintas, acaban encontrando juntas su lugar en el mundo.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo, Cal Tolentino",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
-          "slug": "las-chicas-de-valley-high",
-          "tmdbId": "331822",
-          "type": "series"
-        },
-        {
-          "title": "Mono malo",
-          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-          "rating": 7.2,
-          "year": "2024",
-          "genres": [
-            "Comedia",
-            "Crimen"
-          ],
-          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-          "slug": "mono-malo",
-          "tmdbId": "130853",
-          "type": "series"
-        },
-        {
-          "title": "Dragon Ball Super: Beerus",
-          "synopsis": "Años después de la derrota de Majin Buu, la Tierra ha recuperado la paz. Sin embargo, cuando Beerus, el Dios de la Destrucción, despierta, dicha paz se ve truncada. Atraído a la Tierra por los rumores sobre el Saiyan que derrotó a Freezer, Beerus busca desafiar a Goku con un poder capaz de destruir planetas enteros. Ahora, Goku y sus aliados deben enfrentarse a Beerus en una batalla que sacudirá el universo.",
-          "rating": 9.61,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Acción",
-            "Aventura",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Masako Nozawa, Ryo Horikawa, Naoko Watanabe, Unsho Ishizuka, Koichi Yamadera",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sGuCmIy8kEmx3FWZyMj654rF6g8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kIDWT8gOEu6AufLKvT3Zq0gRodh.jpg",
-          "slug": "dragon-ball-super-beerus",
-          "tmdbId": "312359",
-          "type": "series"
-        },
-        {
-          "title": "Minami, abogada extraordinaria",
-          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
-          "rating": 7.31,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
-          "slug": "minami-abogada-extraordinaria",
-          "tmdbId": "332713",
-          "type": "series"
         }
       ]
     },
@@ -733,6 +732,54 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "Hasta verlo con los ojos",
+          "synopsis": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
+          "rating": 6,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Misterio",
+            "Crimen"
+          ],
+          "cast": "Şevval Sam, Okan Yalabık, Fırat Çelik, Cem Yiğit Üzümoğlu, Mert Fırat",
+          "posterUrl": "https://image.tmdb.org/t/p/original/k9SMusl7aw4yLe4n4s58c9pYmTO.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+          "slug": "hasta-verlo-con-los-ojos",
+          "tmdbId": "320759",
+          "type": "series"
+        },
+        {
+          "title": "Tierra desacostumbrada",
+          "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+          "rating": 5.8,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+          "slug": "tierra-desacostumbrada",
+          "tmdbId": "289729",
+          "type": "series"
+        },
+        {
+          "title": "ted: the animated series",
+          "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia"
+          ],
+          "cast": "Seth MacFarlane, Mark Wahlberg, Amanda Seyfried, Jessica Barth, Kyle Mooney",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
+          "slug": "ted-the-animated-series",
+          "tmdbId": "291074",
+          "type": "series"
+        },
         {
           "title": "La isla misteriosa",
           "synopsis": "El globo de Diego, Pedro, Ana, Pompilio y Claudio cae en una isla que se hunde poco a poco. Separados, enfrentan criaturas misteriosas, piratas y alucinaciones que convierten sus miedos en realidad. Diego cree encontrar a Julio Verne, pero descubre que todo es un engaño de Nadar. Mientras, Pola, Martín y Gemma luchan por rescatar a los niños antes de que la isla se hunda.",
@@ -844,51 +891,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/6EErKOKJ8HFLcSzYWDFUiNwb4m.jpg",
           "slug": "ciberestafadores",
           "tmdbId": "336108",
-          "type": "series"
-        },
-        {
-          "title": "Motín",
-          "synopsis": "En la nueva Polonia democrática de 1989, un preso veterano y un político en alza deben evitar una matanza en la prisión de Mroki, donde cuesta poner fin a las viejas costumbres.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Borys Szyc, Filip Pławiak, Anita Szepelska, Artur Kujawa, Ryszard Kakietek",
-          "posterUrl": "https://image.tmdb.org/t/p/original/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cTHPSAIsvBv8xRaivUdeif9P2vu.jpg",
-          "slug": "motin",
-          "tmdbId": "338215",
-          "type": "series"
-        },
-        {
-          "title": "The Elite: Army Rangers",
-          "synopsis": "An unprecedented look inside U.S. Army Ranger School, one of the world's most demanding leadership courses. Over 62 grueling days, a class of soldiers pushes through extreme physical and mental challenges to prove they have what it takes to earn one of the military's highest honors: the coveted Ranger Tab",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Documental"
-          ],
-          "cast": "Sterling K. Brown",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lTLD2orOkHUOKNBbMPvITib1e7k.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cmrm3W9mNQNNNeOfLcEMv3u93UY.jpg",
-          "slug": "the-elite-army-rangers",
-          "tmdbId": "341792",
-          "type": "series"
-        },
-        {
-          "title": "Todo el amor que guardamos",
-          "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
-          "rating": 8.8,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali, Ahmed Ali Akbar",
-          "posterUrl": "https://image.tmdb.org/t/p/original/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
-          "slug": "todo-el-amor-que-guardamos",
-          "tmdbId": "233732",
           "type": "series"
         }
       ]
