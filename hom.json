@@ -54,38 +54,22 @@
       "duration": "145 min"
     },
     {
-      "title": "Dulce Destino",
-      "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-      "rating": 6,
+      "title": "Ramayana: El Nacimiento de una Leyenda",
+      "synopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+      "rating": 7.56,
       "year": "2026",
       "genres": [
-        "Drama"
+        "Fantasía",
+        "Acción",
+        "Aventura"
       ],
-      "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
-      "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-      "slug": "dulce-destino",
-      "tmdbId": "1559982",
+      "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, अरुण गोविल",
+      "posterUrl": "https://image.tmdb.org/t/p/original/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+      "slug": "ramayana-el-nacimiento-de-una-leyenda",
+      "tmdbId": "656908",
       "type": "movie",
-      "duration": "97 min"
-    },
-    {
-      "title": "El único carterista vivo de Nueva York (The Only Living Pickpocket in New York)",
-      "synopsis": "Harry Lehman es un carterista entrado en años que ejerce su oficio con resultados cada vez más escasos en una Nueva York que ha cambiado drásticamente. Las carteras repletas de efectivo han dado paso a tarjetas de crédito fáciles de cancelar, y Harry lucha por llegar a fin de mes mientras cuida a su esposa discapacitada, Rosie. Cuando, sin saberlo, roba y vende una valiosa memoria USB, Harry se ve envuelto en una carrera contrarreloj para devolver el botín o enfrentarse a la furia de una vengativa familia criminal.",
-      "rating": 7.5,
-      "year": "2026",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Suspenso"
-      ],
-      "cast": "John Turturro, Will Price, Steve Buscemi, Giancarlo Esposito, Jamie Lee Curtis",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8Ah853G7ofCoEnIj9qVwHzhWYzk.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "slug": "el-unico-carterista-vivo-de-nueva-york",
-      "tmdbId": "1458099",
-      "type": "movie",
-      "duration": "88 min"
+      "duration": "168 min"
     },
     {
       "title": "Paper Tiger. Negocios de familia",
@@ -104,6 +88,22 @@
       "tmdbId": "1381273",
       "type": "movie",
       "duration": "115 min"
+    },
+    {
+      "title": "Dulce Destino",
+      "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
+      "rating": 6,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
+      "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "slug": "dulce-destino",
+      "tmdbId": "1559982",
+      "type": "movie",
+      "duration": "97 min"
     }
   ],
   "seriesHero": [
@@ -565,6 +565,68 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "NCIS: Nueva York",
+          "synopsis": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
+          "rating": 6.3,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "LL Cool J, Scott Caan, Jennifer Beals, Jacqueline Byers, Devin Druid",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+          "slug": "ncis-nueva-york",
+          "tmdbId": "319800",
+          "type": "series"
+        },
+        {
+          "title": "Eternally Yours",
+          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
+          "rating": 8.1,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+          "slug": "eternally-yours",
+          "tmdbId": "313630",
+          "type": "series"
+        },
+        {
+          "title": "De nueve a seis",
+          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
+          "rating": 4.9,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
+          "slug": "de-nueve-a-seis",
+          "tmdbId": "310209",
+          "type": "series"
+        },
+        {
+          "title": "Beast Games",
+          "synopsis": "Unos increíbles 1000 concursantes compiten en desafíos físicos y mentales por una oportunidad de ganar un enorme premio en efectivo de 5 millones de dólares. Semana a semana, los concursantes utilizarán su fuerza e ingenio para permanecer en el juego, ¡con la esperanza de ser el ganador multimillonario!",
+          "rating": 7.3,
+          "year": "2024",
+          "genres": [],
+          "cast": "Jimmy Donaldson, Chandler Hallow, Karl Jacobs, Nolan Hansen, Tareq Salameh",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1t8GJTiZXYUXfEvLlHRXrCUuuUc.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/vK4dOhUKeBvroylOwFaNISLbJdg.jpg",
+          "slug": "beast-games",
+          "tmdbId": "249522",
+          "type": "series"
+        },
+        {
           "title": "La isla misteriosa",
           "synopsis": "El globo de Diego, Pedro, Ana, Pompilio y Claudio cae en una isla que se hunde poco a poco. Separados, enfrentan criaturas misteriosas, piratas y alucinaciones que convierten sus miedos en realidad. Diego cree encontrar a Julio Verne, pero descubre que todo es un engaño de Nadar. Mientras, Pola, Martín y Gemma luchan por rescatar a los niños antes de que la isla se hunda.",
           "rating": 10,
@@ -661,70 +723,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
           "slug": "minami-abogada-extraordinaria",
           "tmdbId": "332713",
-          "type": "series"
-        },
-        {
-          "title": "Sheriff Country",
-          "synopsis": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
-          "rating": 7.3,
-          "year": "2025",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Morena Baccarin, Matt Lauria, W. Earl Brown, Christopher Gorham, Michele Weaver",
-          "posterUrl": "https://image.tmdb.org/t/p/original/hBrbAYp4SGMkNYZGPeFhEd0xW7Z.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
-          "slug": "sheriff-country",
-          "tmdbId": "253391",
-          "type": "series"
-        },
-        {
-          "title": "El instituto",
-          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
-          "rating": 7.49,
-          "year": "2025",
-          "genres": [
-            "Misterio",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-          "slug": "el-instituto",
-          "tmdbId": "253372",
-          "type": "series"
-        },
-        {
-          "title": "Ciudad de Dios: La lucha sigue",
-          "synopsis": "Una comunidad atrapada en un conflicto brutal entre traficantes, policía y grupos paramilitares se une para luchar contra sus opresores.",
-          "rating": 7.57,
-          "year": "2024",
-          "genres": [
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Alexandre Rodrigues, Roberta Rodrigues, Andréia Horta, Sabrina Rosa, Dhon Augusto",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eYrfhsICvQNMMs0TbxpKCFQtZXJ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/KvlbwzWi5ldhfPFRzOZy67rsKz.jpg",
-          "slug": "ciudad-de-dios-la-lucha-sigue",
-          "tmdbId": "223397",
-          "type": "series"
-        },
-        {
-          "title": "Anatomía de Grey",
-          "synopsis": "La vida de Meredith Grey no es nada fácil. Intenta tomar las riendas de su vida, aunque su trabajo sea de esos que te hacen la vida imposible. Meredith es una cirujana interna de primer año en el Hospital Grace de Seattle, el programa de prácticas más duro de la Facultad de Medicina de Harvard. Y ella lo va a comprobar. Pero no estará sola. Un elenco de compañeros de promoción tendrán que superar la misma prueba. Ahora están en el mundo real, son doctores del hospital. Y en un mundo donde la experiencia en el trabajo puede ser un factor de vida o muerte, todos ellos tendrán que lidiar con los altibajos de sus vidas personales.",
-          "rating": 8.2,
-          "year": "2005",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone, Camilla Luddington",
-          "posterUrl": "https://image.tmdb.org/t/p/original/qn9yYUX73MqHRoivOiq1sAhcdbG.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
-          "slug": "anatomia-de-grey",
-          "tmdbId": "1416",
           "type": "series"
         }
       ]
