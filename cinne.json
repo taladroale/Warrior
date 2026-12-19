@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T14:08:01Z",
+  "updatedAt": "2026-12-19T14:59:52Z",
   "source": "cine",
   "peliculas": {
     "11": {"slug": "la-guerra-de-las-galaxias"},
@@ -1647,6 +1647,7 @@
     "40933": {"slug": "el-bolero-de-raquel"},
     "40996": {"slug": "el-bombero-atomico"},
     "41001": {"slug": "el-extra"},
+    "41002": {"slug": "el-mago"},
     "41004": {"slug": "el-senor-doctor"},
     "41216": {"slug": "gahoole-la-leyenda-de-los-guardianes"},
     "41283": {"slug": "venganza-letal"},
@@ -2833,6 +2834,7 @@
     "353610": {"slug": "los-condenados-2"},
     "353616": {"slug": "notas-perfectas-3"},
     "354110": {"slug": "regresando-a-casa"},
+    "354222": {"slug": "lesigenza-di-unirmi-ogni-volta-con-te"},
     "354287": {"slug": "maquina-de-guerra-2"},
     "354757": {"slug": "antes-del-fuego"},
     "354857": {"slug": "un-show-mas-la-pelicula"},
