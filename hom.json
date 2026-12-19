@@ -144,7 +144,7 @@
     {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
+      "rating": 8.32,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -159,18 +159,18 @@
       "type": "series"
     },
     {
-      "title": "Quiztopía",
-      "synopsis": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
-      "rating": 5.2,
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.2,
       "year": "2026",
       "genres": [
         "Drama"
       ],
-      "cast": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-      "slug": "quiztopia",
-      "tmdbId": "283220",
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
       "type": "series"
     },
     {
@@ -566,7 +566,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.3,
+          "rating": 8.32,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -583,7 +583,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.55,
+          "rating": 8.5,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -600,7 +600,7 @@
         {
           "title": "Yellowjackets",
           "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
+          "rating": 7.43,
           "year": "2021",
           "genres": [
             "Drama",
