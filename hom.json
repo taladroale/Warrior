@@ -19,23 +19,6 @@
       "duration": "165 min"
     },
     {
-      "title": "Dune: Parte tres",
-      "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "rating": 7.23,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Aventura"
-      ],
-      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "slug": "dune-parte-tres",
-      "tmdbId": "1170608",
-      "type": "movie",
-      "duration": "150 min"
-    },
-    {
       "title": "Ray Gunn",
       "synopsis": "En Metropia, una gigantesca ciudad en un futuro alternativo visto desde 1939, el detective privado Raymond Gunn y su compañero alienígena Eyera aceptan un trabajo de espionaje relacionado con la estrella del pop Venus Nova. Sin embargo, Gunn termina envuelto en un misterio de asesinato como ningún otro caso que haya investigado.",
       "rating": 9.2,
@@ -53,6 +36,23 @@
       "tmdbId": "940009",
       "type": "movie",
       "duration": "119 min"
+    },
+    {
+      "title": "Dune: Parte tres",
+      "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "rating": 7.23,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "slug": "dune-parte-tres",
+      "tmdbId": "1170608",
+      "type": "movie",
+      "duration": "150 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -73,6 +73,22 @@
       "duration": "145 min"
     },
     {
+      "title": "Felicidades",
+      "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
+      "rating": 7.5,
+      "year": "2026",
+      "genres": [
+        "Comedia"
+      ],
+      "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
+      "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "slug": "felicidades",
+      "tmdbId": "1619544",
+      "type": "movie",
+      "duration": "86 min"
+    },
+    {
       "title": "El crucero de los ladrones",
       "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
       "rating": 3.2,
@@ -87,23 +103,6 @@
       "slug": "el-crucero-de-los-ladrones",
       "tmdbId": "1417487",
       "type": "movie"
-    },
-    {
-      "title": "Yo soy Rocky",
-      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-      "rating": 8.3,
-      "year": "2026",
-      "genres": [
-        "Drama",
-        "Historia"
-      ],
-      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
-      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "slug": "yo-soy-rocky",
-      "tmdbId": "1286656",
-      "type": "movie",
-      "duration": "128 min"
     }
   ],
   "seriesHero": [
@@ -125,23 +124,6 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.55,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
       "rating": 8.32,
@@ -156,6 +138,23 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "slug": "tulsa-king",
       "tmdbId": "153312",
+      "type": "series"
+    },
+    {
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.5,
+      "year": "2025",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     },
     {
@@ -190,18 +189,18 @@
       "type": "series"
     },
     {
-      "title": "Tierra desacostumbrada",
-      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
-      "rating": 5.8,
+      "title": "Quiztopía",
+      "synopsis": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
+      "rating": 5.2,
       "year": "2026",
       "genres": [
         "Drama"
       ],
-      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
-      "slug": "tierra-desacostumbrada",
-      "tmdbId": "289729",
+      "cast": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子",
+      "posterUrl": "https://image.tmdb.org/t/p/original/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
+      "slug": "quiztopia",
+      "tmdbId": "283220",
       "type": "series"
     }
   ],
@@ -566,7 +565,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
+          "rating": 8.3,
           "year": "2022",
           "genres": [
             "Crimen",
