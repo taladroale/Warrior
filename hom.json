@@ -89,20 +89,21 @@
       "duration": "86 min"
     },
     {
-      "title": "El crucero de los ladrones",
-      "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
-      "rating": 3.2,
+      "title": "Yo soy Rocky",
+      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "rating": 8.3,
       "year": "2026",
       "genres": [
-        "Acción",
-        "Drama"
+        "Drama",
+        "Historia"
       ],
-      "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "slug": "el-crucero-de-los-ladrones",
-      "tmdbId": "1417487",
-      "type": "movie"
+      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
+      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "slug": "yo-soy-rocky",
+      "tmdbId": "1286656",
+      "type": "movie",
+      "duration": "128 min"
     }
   ],
   "seriesHero": [
@@ -126,7 +127,7 @@
     {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
+      "rating": 8.3,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -173,34 +174,35 @@
       "type": "series"
     },
     {
-      "title": "ted: the animated series",
-      "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-      "rating": 10,
-      "year": "2026",
+      "title": "Los diarios de la boticaria",
+      "synopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
+      "rating": 8.84,
+      "year": "2023",
       "genres": [
         "Animación",
-        "Comedia"
+        "Drama",
+        "Misterio"
       ],
-      "cast": "Seth MacFarlane, Mark Wahlberg, Amanda Seyfried, Jessica Barth, Kyle Mooney",
-      "posterUrl": "https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
-      "slug": "ted-the-animated-series",
-      "tmdbId": "291074",
+      "cast": "Aoi Yuki, Takeo Otsuka, Katsuyuki Konishi",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sUep3kEPjvXp3VKAfNikpzBZmzw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
+      "slug": "los-diarios-de-la-boticaria",
+      "tmdbId": "220542",
       "type": "series"
     },
     {
-      "title": "Quiztopía",
-      "synopsis": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
-      "rating": 5.2,
+      "title": "Tierra desacostumbrada",
+      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+      "rating": 5.8,
       "year": "2026",
       "genres": [
         "Drama"
       ],
-      "cast": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子",
-      "posterUrl": "https://image.tmdb.org/t/p/original/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-      "slug": "quiztopia",
-      "tmdbId": "283220",
+      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "slug": "tierra-desacostumbrada",
+      "tmdbId": "289729",
       "type": "series"
     }
   ],
@@ -210,6 +212,42 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Abducción Alienígena",
+          "synopsis": "Una familia de vacaciones se encuentra con una amenaza alienígena en este thriller basado en el fenómeno real ocurrido en Brown Mountain Lights, en Carolina del Norte.",
+          "rating": 5.88,
+          "year": "2014",
+          "genres": [
+            "Terror",
+            "Ciencia ficción",
+            "Suspenso"
+          ],
+          "cast": "Katherine Sigismund, Corey Eid, Riley Polanski, Jillian Clare, Jeff Bowser",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xUIzWsI01QrzV0MX6WJdgvFTDEy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9p29QBHdeeaZZeHbOVcKYb66M3s.jpg",
+          "slug": "abduccion-alienigena",
+          "tmdbId": "258193",
+          "type": "movie",
+          "duration": "85 min"
+        },
+        {
+          "title": "Vengadores: Doomsday",
+          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+          "rating": 6.7,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "slug": "vengadores-doomsday",
+          "tmdbId": "1003596",
+          "type": "movie",
+          "duration": "165 min"
+        },
         {
           "title": "Felicidades",
           "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
@@ -343,43 +381,6 @@
           "slug": "royal-runaways",
           "tmdbId": "1147016",
           "type": "movie"
-        },
-        {
-          "title": "El gato con sombrero",
-          "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-          "rating": 7.3,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Fantasía",
-            "Aventura",
-            "Familia",
-            "Comedia"
-          ],
-          "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-          "slug": "el-gato-con-sombrero",
-          "tmdbId": "1117898",
-          "type": "movie",
-          "duration": "108 min"
-        },
-        {
-          "title": "Dune: Parte tres",
-          "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-          "rating": 7.23,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Aventura"
-          ],
-          "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "slug": "dune-parte-tres",
-          "tmdbId": "1170608",
-          "type": "movie",
-          "duration": "150 min"
         }
       ]
     },
@@ -403,24 +404,6 @@
           "tmdbId": "1619544",
           "type": "movie",
           "duration": "86 min"
-        },
-        {
-          "title": "Vengadores: Doomsday",
-          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "slug": "vengadores-doomsday",
-          "tmdbId": "1003596",
-          "type": "movie",
-          "duration": "165 min"
         },
         {
           "title": "Os Crentes",
@@ -468,6 +451,24 @@
           "slug": "el-crucero-de-los-ladrones",
           "tmdbId": "1417487",
           "type": "movie"
+        },
+        {
+          "title": "Vengadores: Doomsday",
+          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+          "rating": 6.7,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+          "slug": "vengadores-doomsday",
+          "tmdbId": "1003596",
+          "type": "movie",
+          "duration": "165 min"
         },
         {
           "title": "Dune: Parte tres",
@@ -582,7 +583,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.5,
+          "rating": 8.55,
           "year": "2025",
           "genres": [
             "Crimen",
