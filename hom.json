@@ -55,40 +55,6 @@
       "duration": "119 min"
     },
     {
-      "title": "El crucero de los ladrones",
-      "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
-      "rating": 3.2,
-      "year": "2026",
-      "genres": [
-        "Acción",
-        "Drama"
-      ],
-      "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
-      "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "slug": "el-crucero-de-los-ladrones",
-      "tmdbId": "1417487",
-      "type": "movie"
-    },
-    {
-      "title": "Ramayana: El Nacimiento de una Leyenda",
-      "synopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
-      "rating": 7.56,
-      "year": "2026",
-      "genres": [
-        "Fantasía",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Ranbir Kapoor, Yash, Sai Pallavi, Ravi Dubey, अरुण गोविल",
-      "posterUrl": "https://image.tmdb.org/t/p/original/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-      "slug": "ramayana-el-nacimiento-de-una-leyenda",
-      "tmdbId": "656908",
-      "type": "movie",
-      "duration": "168 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -105,6 +71,39 @@
       "tmdbId": "969681",
       "type": "movie",
       "duration": "145 min"
+    },
+    {
+      "title": "El crucero de los ladrones",
+      "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
+      "rating": 3.2,
+      "year": "2026",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
+      "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+      "slug": "el-crucero-de-los-ladrones",
+      "tmdbId": "1417487",
+      "type": "movie"
+    },
+    {
+      "title": "Yo soy Rocky",
+      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
+      "rating": 8.3,
+      "year": "2026",
+      "genres": [
+        "Drama",
+        "Historia"
+      ],
+      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
+      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
+      "slug": "yo-soy-rocky",
+      "tmdbId": "1286656",
+      "type": "movie",
+      "duration": "128 min"
     }
   ],
   "seriesHero": [
@@ -175,21 +174,6 @@
       "type": "series"
     },
     {
-      "title": "Tierra desacostumbrada",
-      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
-      "rating": 5.8,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
-      "slug": "tierra-desacostumbrada",
-      "tmdbId": "289729",
-      "type": "series"
-    },
-    {
       "title": "ted: the animated series",
       "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
       "rating": 10,
@@ -204,6 +188,21 @@
       "slug": "ted-the-animated-series",
       "tmdbId": "291074",
       "type": "series"
+    },
+    {
+      "title": "Tierra desacostumbrada",
+      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
+      "rating": 5.8,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
+      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
+      "slug": "tierra-desacostumbrada",
+      "tmdbId": "289729",
+      "type": "series"
     }
   ],
   "movieSections": [
@@ -212,6 +211,38 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Felicidades",
+          "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
+          "rating": 7.5,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+          "slug": "felicidades",
+          "tmdbId": "1619544",
+          "type": "movie",
+          "duration": "86 min"
+        },
+        {
+          "title": "Let's Have Kids!",
+          "synopsis": "Cuenta la historia de Emma y Phoebe, mejores amigas de toda la vida, que deciden intentar tener sus primeros bebés al mismo tiempo para poder navegar juntas por el gran y desconocido mundo de la maternidad, pero descubren que su amistad se pone profundamente a prueba cuando solo una de ellas queda embarazada.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Karen Gillan, Zoë Chao, Sam Richardson, Max Greenfield, KJ Apa",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
+          "slug": "lets-have-kids",
+          "tmdbId": "1282159",
+          "type": "movie",
+          "duration": "90 min"
+        },
         {
           "title": "Descubriendo Nunca Jamás",
           "synopsis": "Basada en la vida de James Barrie, el autor \"Peter Pan\". La historia comienza en Londres en 1904 y muestra el proceso que desembocó en la creación de Peter Pan, desde que a Barrie se le ocurrió la idea hasta el estreno de la obra en el teatro Duke de Nueva York, una noche en la que no sólo cambió la vida del autor, sino la de todos los que estaban con él.",
@@ -350,39 +381,6 @@
           "tmdbId": "1170608",
           "type": "movie",
           "duration": "150 min"
-        },
-        {
-          "title": "The 12 Dates of Christmas",
-          "synopsis": "Christina ha dedicado toda su energía a su carrera a costa de su vida sentimental. Acude a 12 citas en las 12 semanas previas a la Navidad con la esperanza de encontrar al hombre ideal.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Romance"
-          ],
-          "cast": "Lucy Hale, Ian Harding, Greer Grammer, Paul Ben-Victor, Kahyun Kim",
-          "posterUrl": "https://image.tmdb.org/t/p/original/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
-          "slug": "the-12-dates-of-christmas",
-          "tmdbId": "1600653",
-          "type": "movie",
-          "duration": "96 min"
-        },
-        {
-          "title": "Después de la oscuridad",
-          "synopsis": "Una médium itinerante que ayuda a almas perdidas a cruzar al más allá se encuentra con una entidad poderosa en una casa remota. Al investigar sus orígenes, descubre oscuros secretos y enfrenta una amenaza mortal inesperada.",
-          "rating": 6.8,
-          "year": "2026",
-          "genres": [
-            "Terror"
-          ],
-          "cast": "穂志もえか, 稲垣来泉, 賀来賢人, Tae Kimura, 吉岡睦雄",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nwWccexKfYMzWwoJPsPOeChpZsz.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/o73vpmtXq89bfSUMcAulLVN4TKP.jpg",
-          "slug": "never-after-dark",
-          "tmdbId": "1629051",
-          "type": "movie",
-          "duration": "105 min"
         }
       ]
     },
@@ -391,6 +389,22 @@
       "type": "movie",
       "seeMoreSlug": "estrenos",
       "items": [
+        {
+          "title": "Felicidades",
+          "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
+          "rating": 7.5,
+          "year": "2026",
+          "genres": [
+            "Comedia"
+          ],
+          "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+          "slug": "felicidades",
+          "tmdbId": "1619544",
+          "type": "movie",
+          "duration": "86 min"
+        },
         {
           "title": "Vengadores: Doomsday",
           "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
@@ -539,24 +553,6 @@
           "tmdbId": "1780021",
           "type": "movie",
           "duration": "92 min"
-        },
-        {
-          "title": "Permafrost",
-          "synopsis": "Un virus mortal cae en las manos equivocadas y dos policías totalmente incompatibles deben trabajar en equipo para evitar un ataque durante la ceremonia de los Premios Nobel.",
-          "rating": 5.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia",
-            "Acción"
-          ],
-          "cast": "Björn Gustafsson, Aliette Opheim, Bahador Foladi, Marie Richardson, Vera Vitali",
-          "posterUrl": "https://image.tmdb.org/t/p/original/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vEboPaZRDTD8wUGev1GX37Gy0Kt.jpg",
-          "slug": "permafrost",
-          "tmdbId": "1625106",
-          "type": "movie",
-          "duration": "105 min"
         }
       ]
     }
@@ -567,6 +563,23 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "Tulsa King",
+          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+          "rating": 8.3,
+          "year": "2022",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+          "slug": "tulsa-king",
+          "tmdbId": "153312",
+          "type": "series"
+        },
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
@@ -711,22 +724,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
           "slug": "el-primer-matrimonio-de-georgie-y-mandy",
           "tmdbId": "243875",
-          "type": "series"
-        },
-        {
-          "title": "ted: the animated series",
-          "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-          "rating": 10,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Comedia"
-          ],
-          "cast": "Seth MacFarlane, Mark Wahlberg, Amanda Seyfried, Jessica Barth, Kyle Mooney",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
-          "slug": "ted-the-animated-series",
-          "tmdbId": "291074",
           "type": "series"
         }
       ]
