@@ -93,36 +93,38 @@
       "duration": "108 min"
     },
     {
-      "title": "Felicidades",
-      "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
-      "rating": 7.5,
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
       "year": "2026",
       "genres": [
-        "Comedia"
+        "Aventura",
+        "Acción",
+        "Fantasía"
       ],
-      "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
-      "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-      "slug": "felicidades",
-      "tmdbId": "1619544",
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
       "type": "movie",
-      "duration": "86 min"
+      "duration": "173 min"
     }
   ],
   "seriesHero": [
     {
       "title": "Frisco King",
-      "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 10,
+      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "rating": 8.6,
       "year": "2026",
       "genres": [
         "Crimen",
         "Drama",
         "Comedia"
       ],
-      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Lilah Pate, Savanna Gann",
-      "posterUrl": "https://image.tmdb.org/t/p/original/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "slug": "frisco-king",
       "tmdbId": "296244",
       "type": "series"
@@ -162,23 +164,6 @@
       "type": "series"
     },
     {
-      "title": "Los diarios de la boticaria",
-      "synopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
-      "rating": 8.84,
-      "year": "2023",
-      "genres": [
-        "Animación",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Aoi Yuki, Takeo Otsuka, Katsuyuki Konishi",
-      "posterUrl": "https://image.tmdb.org/t/p/original/sUep3kEPjvXp3VKAfNikpzBZmzw.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
-      "slug": "los-diarios-de-la-boticaria",
-      "tmdbId": "220542",
-      "type": "series"
-    },
-    {
       "title": "Black Clover",
       "synopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá.",
       "rating": 8.49,
@@ -195,6 +180,23 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
       "slug": "black-clover",
       "tmdbId": "73223",
+      "type": "series"
+    },
+    {
+      "title": "Los diarios de la boticaria",
+      "synopsis": "Maomao llevaba una vida tranquila ayudando a su padre, un boticario. Todo cambia el día que la venden como sirvienta al palacio del emperador, pero la vida entre nobles y realeza no es para ella. Cuando la familia imperial enferma, ella decide intervenir para encontrar una cura, lo que llama la atención de Jinshi, un guapo oficial de palacio que decide ascenderla como dama de compañía de una de las concubinas del emperador. ¡Su habilidad con la medicina la hará conocida en el palacio por ayudar a resolver muchos misterios!",
+      "rating": 8.84,
+      "year": "2023",
+      "genres": [
+        "Animación",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Aoi Yuki, Takeo Otsuka, Katsuyuki Konishi",
+      "posterUrl": "https://image.tmdb.org/t/p/original/sUep3kEPjvXp3VKAfNikpzBZmzw.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/lJuQBW4w1x6NgD514xDPqZ2Lbpz.jpg",
+      "slug": "los-diarios-de-la-boticaria",
+      "tmdbId": "220542",
       "type": "series"
     },
     {
@@ -622,17 +624,17 @@
         },
         {
           "title": "Frisco King",
-          "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-          "rating": 10,
+          "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+          "rating": 8.6,
           "year": "2026",
           "genres": [
             "Crimen",
             "Drama",
             "Comedia"
           ],
-          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Lilah Pate, Savanna Gann",
-          "posterUrl": "https://image.tmdb.org/t/p/original/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
           "slug": "frisco-king",
           "tmdbId": "296244",
           "type": "series"
@@ -742,17 +744,17 @@
       "items": [
         {
           "title": "Frisco King",
-          "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-          "rating": 10,
+          "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+          "rating": 8.6,
           "year": "2026",
           "genres": [
             "Crimen",
             "Drama",
             "Comedia"
           ],
-          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Lilah Pate, Savanna Gann",
-          "posterUrl": "https://image.tmdb.org/t/p/original/os92rN7yuta5okrQGldDIfWDJHk.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6MG430e13pF7hGfI2ke0Luw4sP4.jpg",
+          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
           "slug": "frisco-king",
           "tmdbId": "296244",
           "type": "series"
