@@ -73,39 +73,40 @@
       "duration": "145 min"
     },
     {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
+      "title": "El gato con sombrero",
+      "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
+      "rating": 7.3,
       "year": "2026",
       "genres": [
+        "Animación",
+        "Fantasía",
         "Aventura",
-        "Acción",
-        "Fantasía"
+        "Familia",
+        "Comedia"
       ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
+      "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
+      "slug": "el-gato-con-sombrero",
+      "tmdbId": "1117898",
       "type": "movie",
-      "duration": "173 min"
+      "duration": "108 min"
     },
     {
-      "title": "Yo soy Rocky",
-      "synopsis": "La electrizante historia real de un actor desconocido con la convicción inquebrantable de que no solo estaba destinado a escribir *Rocky*, sino a ser Rocky Balboa. Tras recibir negativas constantes, Sylvester Stallone lo apuesta todo a sí mismo y se mantiene firme en su empeño de interpretar el papel protagonista, contra todo pronóstico.",
-      "rating": 8.3,
+      "title": "Felicidades",
+      "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
+      "rating": 7.5,
       "year": "2026",
       "genres": [
-        "Drama",
-        "Historia"
+        "Comedia"
       ],
-      "cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell, Jay Duplass",
-      "posterUrl": "https://image.tmdb.org/t/p/original/e4hlLl4bbuWyqsjp7EunRcqDkRm.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
-      "slug": "yo-soy-rocky",
-      "tmdbId": "1286656",
+      "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
+      "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
+      "slug": "felicidades",
+      "tmdbId": "1619544",
       "type": "movie",
-      "duration": "128 min"
+      "duration": "86 min"
     }
   ],
   "seriesHero": [
