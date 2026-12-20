@@ -3,7 +3,7 @@
     {
       "title": "Vengadores: Doomsday",
       "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-      "rating": 7,
+      "rating": 6.7,
       "year": "2026",
       "genres": [
         "Ciencia ficción",
@@ -125,26 +125,9 @@
       "type": "series"
     },
     {
-      "title": "Tulsa King",
-      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
-      "year": "2022",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "slug": "tulsa-king",
-      "tmdbId": "153312",
-      "type": "series"
-    },
-    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
+      "rating": 8.55,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -159,18 +142,20 @@
       "type": "series"
     },
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.2,
-      "year": "2026",
+      "title": "Tulsa King",
+      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "rating": 8.3,
+      "year": "2022",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Comedia"
       ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
+      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "slug": "tulsa-king",
+      "tmdbId": "153312",
       "type": "series"
     },
     {
@@ -191,18 +176,35 @@
       "type": "series"
     },
     {
-      "title": "Tierra desacostumbrada",
-      "synopsis": "Parul Chaudhury (Frieda Pinto), esposa y madre, renunció a su primer amor de la universidad para respetar la voluntad de su padre. Tras un diagnóstico de cáncer que lo cambia todo, regresa con su familia desde la India al único lugar donde se sintió verdaderamente en casa: Cambridge, Massachusetts. Decidida a retomar el camino que dejó atrás, toma decisiones radicales que ponen patas arriba la vida de todos sus seres queridos y alteran para siempre el tejido de esta comunidad inmigrante. Inspirada en la célebre colección de relatos homónima de Jhumpa Lahiri.",
-      "rating": 5.8,
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.2,
       "year": "2026",
       "genres": [
         "Drama"
       ],
-      "cast": "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur, Sarayu Blue",
-      "posterUrl": "https://image.tmdb.org/t/p/original/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/kAckfXPW0jEAuP9Xz0WlvYqca91.jpg",
-      "slug": "tierra-desacostumbrada",
-      "tmdbId": "289729",
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
+      "type": "series"
+    },
+    {
+      "title": "Nocturno",
+      "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "rating": 7.62,
+      "year": "2026",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
+      "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "slug": "nocturno",
+      "tmdbId": "292741",
       "type": "series"
     }
   ],
