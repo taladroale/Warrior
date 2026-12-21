@@ -37,8 +37,8 @@
     },
     {
       "title": "Ray Gunn",
-      "synopsis": "En Metropia, una gigantesca ciudad en un futuro alternativo visto desde 1939, el detective privado Raymond Gunn y su compañero alienígena Eyera aceptan un trabajo de espionaje relacionado con la estrella del pop Venus Nova. Sin embargo, Gunn termina envuelto en un misterio de asesinato como ningún otro caso que haya investigado.",
-      "rating": 9.2,
+      "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+      "rating": 7.87,
       "year": "2026",
       "genres": [
         "Animación",
@@ -132,7 +132,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.55,
+      "rating": 8.54,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -164,6 +164,21 @@
       "type": "series"
     },
     {
+      "title": "La edad dorada",
+      "synopsis": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
+      "rating": 7.73,
+      "year": "2022",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton, Ben Ahlers",
+      "posterUrl": "https://image.tmdb.org/t/p/original/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "slug": "la-edad-dorada",
+      "tmdbId": "81723",
+      "type": "series"
+    },
+    {
       "title": "El instituto",
       "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
       "rating": 7.49,
@@ -181,33 +196,20 @@
       "type": "series"
     },
     {
-      "title": "La edad dorada",
-      "synopsis": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
-      "rating": 7.73,
-      "year": "2022",
+      "title": "Las brujas de Mayfair",
+      "synopsis": "Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.",
+      "rating": 7.3,
+      "year": "2023",
       "genres": [
-        "Drama"
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton, Ben Ahlers",
-      "posterUrl": "https://image.tmdb.org/t/p/original/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "slug": "la-edad-dorada",
-      "tmdbId": "81723",
-      "type": "series"
-    },
-    {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.2,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
+      "cast": "Alexandra Daddario, Tongayi Chirisa, Alyssa Jirrels, Jack Huston, Harry Hamlin",
+      "posterUrl": "https://image.tmdb.org/t/p/original/iRM12uCbKq5BONNERukJWzZv1pE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+      "slug": "las-brujas-de-mayfair",
+      "tmdbId": "207863",
       "type": "series"
     }
   ],
@@ -218,174 +220,173 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
-          "title": "Abducción Alienígena",
-          "synopsis": "Una familia de vacaciones se encuentra con una amenaza alienígena en este thriller basado en el fenómeno real ocurrido en Brown Mountain Lights, en Carolina del Norte.",
-          "rating": 5.88,
-          "year": "2014",
+          "title": "A fuego",
+          "synopsis": "Después de la muerte de su hermano Nico, Lola descubra El Búnker, un lugar donde los invitados pueden bailar, celebrar fiestas clandestinas y ser ellos mismos. Allí, encuentra a su grupo de amigos y vuelve a apasionarse por el mundo de la música y el baile.",
+          "rating": 8,
+          "year": "2026",
           "genres": [
-            "Terror",
-            "Ciencia ficción",
+            "Drama",
+            "Música"
+          ],
+          "cast": "Zoe Bonafonte, Miquel Melero, Marc Soler Rull, RUSLANA, Omar Banana",
+          "posterUrl": "https://image.tmdb.org/t/p/original/benVU7SN0lAzrmffBpzQUq03vmc.jpg",
+          "backdropUrl": null,
+          "slug": "a-fuego",
+          "tmdbId": "1567195",
+          "type": "movie"
+        },
+        {
+          "title": "El Ángel Guardián",
+          "synopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+          "rating": 8.35,
+          "year": "2026",
+          "genres": [
+            "Acción",
             "Suspenso"
           ],
-          "cast": "Katherine Sigismund, Corey Eid, Riley Polanski, Jillian Clare, Jeff Bowser",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xUIzWsI01QrzV0MX6WJdgvFTDEy.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/9p29QBHdeeaZZeHbOVcKYb66M3s.jpg",
-          "slug": "abduccion-alienigena",
-          "tmdbId": "258193",
-          "type": "movie",
-          "duration": "85 min"
-        },
-        {
-          "title": "Vengadores: Doomsday",
-          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-          "rating": 6.7,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "slug": "vengadores-doomsday",
-          "tmdbId": "1003596",
-          "type": "movie",
-          "duration": "165 min"
-        },
-        {
-          "title": "Felicidades",
-          "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
-          "rating": 7.5,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-          "slug": "felicidades",
-          "tmdbId": "1619544",
-          "type": "movie",
-          "duration": "86 min"
-        },
-        {
-          "title": "Let's Have Kids!",
-          "synopsis": "Cuenta la historia de Emma y Phoebe, mejores amigas de toda la vida, que deciden intentar tener sus primeros bebés al mismo tiempo para poder navegar juntas por el gran y desconocido mundo de la maternidad, pero descubren que su amistad se pone profundamente a prueba cuando solo una de ellas queda embarazada.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Karen Gillan, Zoë Chao, Sam Richardson, Max Greenfield, KJ Apa",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ciHBHFWAUn9tXNpm5NfDOkcgcMx.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dtOHrO67PmcU8foXQIt3vHhNpX7.jpg",
-          "slug": "lets-have-kids",
-          "tmdbId": "1282159",
+          "cast": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp",
+          "posterUrl": "https://image.tmdb.org/t/p/original/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+          "slug": "el-angel-guardian",
+          "tmdbId": "1562642",
           "type": "movie",
           "duration": "90 min"
         },
         {
-          "title": "Descubriendo Nunca Jamás",
-          "synopsis": "Basada en la vida de James Barrie, el autor \"Peter Pan\". La historia comienza en Londres en 1904 y muestra el proceso que desembocó en la creación de Peter Pan, desde que a Barrie se le ocurrió la idea hasta el estreno de la obra en el teatro Duke de Nueva York, una noche en la que no sólo cambió la vida del autor, sino la de todos los que estaban con él.",
-          "rating": 7.31,
-          "year": "2004",
+          "title": "Ramayana: El Nacimiento de una Leyenda",
+          "synopsis": "Una antigua epopeya sigue a un joven príncipe y a una princesa, cuyo matrimonio y posterior exilio marcan el comienzo de un viaje legendario. Su historia de amor, deber y destino prepara el terreno para desafíos aún mayores.",
+          "rating": 7.4,
+          "year": "2026",
           "genres": [
-            "Drama",
+            "Acción",
+            "Aventura",
             "Fantasía"
           ],
-          "cast": "Johnny Depp, Kate Winslet, Julie Christie, Dustin Hoffman, Freddie Highmore",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ibdzSgStiFFXXnQc3WsMrNqv0wt.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ursbJ6xP9YnmtlTFKf77KPxmw7U.jpg",
-          "slug": "descubriendo-nunca-jamas",
-          "tmdbId": "866",
+          "cast": "Ranbir Kapoor, ಯಶ್, Sai Pallavi, Ravi Dubey, अरुण गोविल",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nzL1ySE6vdmR6RxXhE7gLggkp41.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+          "slug": "ramayana-el-nacimiento-de-una-leyenda",
+          "tmdbId": "656908",
           "type": "movie",
-          "duration": "106 min"
+          "duration": "168 min"
         },
         {
-          "title": "En honor a la verdad",
-          "synopsis": "Guerra de Irak. Después de destruir accidentalmente uno de sus propios tanques, el teniente coronel Nathan Serling (Denzel Washington) vuelve a casa. El Ejército oculta el incidente y asigna a Serling la misión de investigar al capitán Karen Walden (Meg Ryan), una piloto de helicóptero que, a título póstumo, está a punto de convertirse en la primera mujer héroe de guerra que recibe la medalla al honor por una acción en combate. Ésta fue la primera película que se hizo en Hollywood sobre la I Guerra del Golfo.",
-          "rating": 6.55,
-          "year": "1996",
+          "title": "V",
+          "synopsis": "In the early 1990s, this city of desire, once a land of opportunity, was plagued by rampant crime and a breakdown of order. Man Tsz-keung, a working-class man desperate to change his fate, meets flight attendant Lok Ka-yuen, and the two team up to rob a large sum of money. This success fuels Man Tsz-keung's madness, pushing him into a deeper power struggle with wealthy businessman Chan Fai-yin. Meanwhile, mainland police officer Qi Honggang and Hong Kong police officer Guan Suchen continue their investigation of Wan Ziqiang, leading to a joint operation between the two police forces, setting the stage for a clash between good and evil. This film is fictional.",
+          "rating": 6.85,
+          "year": "2026",
           "genres": [
             "Drama",
-            "Suspenso",
-            "Misterio",
-            "Guerra"
+            "Crimen"
           ],
-          "cast": "Denzel Washington, Meg Ryan, Lou Diamond Phillips, Michael Moriarty, Matt Damon",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nqMlCYhD19ZvdYxMbUSAXAH4iNO.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sWaKmnieGBGSrstaPLopH4m1A3K.jpg",
-          "slug": "en-honor-a-la-verdad",
-          "tmdbId": "10684",
+          "cast": "朱一龙, 檀健次, 梁家輝, 衛詩雅, 惠英紅",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rNqQQ3hFknhKpy8OTyGfzk7FY20.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mm8VecTY7YxWevgS8F2ygqLMAiv.jpg",
+          "slug": "v",
+          "tmdbId": "1567937",
           "type": "movie",
-          "duration": "116 min"
+          "duration": "160 min"
         },
         {
-          "title": "Operación Teherán",
-          "synopsis": "Tras el final de la guerra en Afganistán, un grupo de exoperadores de la CIA se han quedado marcados por la violencia, el abandono y la culpa. Sin patria ni propósitos a corto plazo, aceptan una última misión y viajan a Teherán para llevar a cabo un golpe arriesgado e ilegal que podría ser su opción para perdonarse a sí mismos o para acabar del todo. Mientras el pasado los persigue y la desconfianza entre ellos va en aumento, la operación se transforma en una prueba moral en la que tendrán que decidir si ser soldados obedientes o son hombres dispuestos a recuperar el control de sus vidas.",
-          "rating": 5.7,
+          "title": "Mr. Irrelevant: La historia de John Tuggle",
+          "synopsis": "La historia real de John Tuggle, quien recibió el título tras ser la última elección de la última ronda del draft de la NFL de 1983.",
+          "rating": 0,
           "year": "2026",
           "genres": [
-            "Acción",
-            "Suspenso"
+            "Drama"
           ],
-          "cast": "Zachary Levi, Liam Neeson, Wes Chatham, Titus Welliver, Navid Negahban",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5uB1PWP3QHEcgMXKChsaYmtTUkQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
-          "slug": "operacion-teheran",
-          "tmdbId": "1228834",
+          "cast": "David Corenswet, Isabel May, Michael Shannon, David Krumholtz, Greg Hatton",
+          "posterUrl": "https://image.tmdb.org/t/p/original/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+          "slug": "mr-irrelevant-la-historia-de-john-tuggle",
+          "tmdbId": "1372443",
           "type": "movie",
-          "duration": "142 min"
+          "duration": "125 min"
         },
         {
-          "title": "Love Language",
-          "synopsis": "After a failed engagement, a woman discovers a talent for writing wedding vows, but her growing success and new romance are complicated when she’s hired to write vows for her former college flame’s wedding.",
-          "rating": 7.5,
+          "title": "Ray Gunn",
+          "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
+          "rating": 7.87,
           "year": "2026",
           "genres": [
-            "Romance",
-            "Comedia"
+            "Animación",
+            "Ciencia ficción",
+            "Crimen",
+            "Misterio"
           ],
-          "cast": "Chloë Grace Moretz, Anthony Ramos, Manny Jacinto, Isabel May, Lukas Gage",
-          "posterUrl": "https://image.tmdb.org/t/p/original/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg",
-          "slug": "love-language",
-          "tmdbId": "1371730",
+          "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk",
+          "posterUrl": "https://image.tmdb.org/t/p/original/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+          "slug": "ray-gunn",
+          "tmdbId": "940009",
           "type": "movie",
-          "duration": "104 min"
+          "duration": "119 min"
         },
         {
-          "title": "El crucero de los ladrones",
-          "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
-          "rating": 3.2,
+          "title": "Kung‑fu (versión internacional)",
+          "synopsis": "Dos adolescentes marginados quedan bajo la tutela de un excéntrico e impredecible maestro de kung‑fu y terminan involucrados en una ancestral disputa de artes marciales",
+          "rating": 6.8,
           "year": "2026",
           "genres": [
             "Acción",
             "Drama"
           ],
-          "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
-          "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-          "slug": "el-crucero-de-los-ladrones",
-          "tmdbId": "1417487",
-          "type": "movie"
+          "cast": "戴立忍, 柯震東, 朱軒洋, 王淨, 劉冠廷",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lhCUSCYRBdvETbID7NvpSsiWkUs.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
+          "slug": "kungfu-version-internacional",
+          "tmdbId": "1272405",
+          "type": "movie",
+          "duration": "127 min"
         },
         {
-          "title": "Royal Runaways",
-          "synopsis": "From the French nation of Caminelle to a winery in Maine, a defiant prince and orphaned girl take parallel paths to find each other but must first unravel a plot filled with twists.",
-          "rating": 7,
-          "year": "2025",
+          "title": "The Chosen: The Three Kings",
+          "synopsis": "Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.",
+          "rating": 7.1,
+          "year": "2026",
           "genres": [
-            "Romance",
             "Drama"
           ],
-          "cast": "Alex Day, Ashley Brinkman, Mario Silva, Faysal Shafaat, Eliza Roberts",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zpABxZgT5oSeafsAL0rvNbLzjIl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/24wsx8QFJLvx0TpDWK7bWtYXHaW.jpg",
-          "slug": "royal-runaways",
-          "tmdbId": "1147016",
-          "type": "movie"
+          "cast": "Raj Bond, Sara Ann Burciaga, Taye Diggs, Piter Marek, Rahul Rai",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+          "slug": "the-chosen-the-three-kings",
+          "tmdbId": "1822888",
+          "type": "movie",
+          "duration": "57 min"
+        },
+        {
+          "title": "Salmones Rosas",
+          "synopsis": "Tras sus mejores años, un pintor antaño célebre intenta recuperar su antigua gloria. Pero para ello, debe afrontar el peso emocional de un pasado que ha pasado años intentando reprimir. Atormentado por amargos recuerdos e incapaz de afrontar las verdades que lo han moldeado, su silencio creativo se profundiza.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Jaun Raúl Díaz Fabrega, Julia Dorto, Agostina Innella",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1dDj54qzG8dsDlMsnlmo0d8KgMm.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/vgQWY86eqDzHYkM4I3oirwF0kfJ.jpg",
+          "slug": "salmones-rosas",
+          "tmdbId": "1542396",
+          "type": "movie",
+          "duration": "95 min"
+        },
+        {
+          "title": "Los rivales de Amziah King",
+          "synopsis": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
+          "rating": 6.6,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Matthew McConaughey, Kurt Russell, Angelina LookingGlass, Cole Sprouse, Scott Shepherd",
+          "posterUrl": "https://image.tmdb.org/t/p/original/b2H3p1HnsA1oM79VbTPDsnstGcE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
+          "slug": "los-rivales-de-amziah-king",
+          "tmdbId": "1124142",
+          "type": "movie",
+          "duration": "130 min"
         }
       ]
     },
@@ -493,6 +494,22 @@
           "duration": "150 min"
         },
         {
+          "title": "The Chosen: The Three Kings",
+          "synopsis": "Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.",
+          "rating": 7.1,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Raj Bond, Sara Ann Burciaga, Taye Diggs, Piter Marek, Rahul Rai",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+          "slug": "the-chosen-the-three-kings",
+          "tmdbId": "1822888",
+          "type": "movie",
+          "duration": "57 min"
+        },
+        {
           "title": "the eternal sunshine tour",
           "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
           "rating": 9.3,
@@ -542,22 +559,6 @@
           "tmdbId": "1623160",
           "type": "movie",
           "duration": "126 min"
-        },
-        {
-          "title": "Another Disaster Holiday",
-          "synopsis": "When his ex's new beau wins over his kids, jinxed dad Joseph hatches a chaotic plan to crash their vacation using his wife's babymoon as perfect cover.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Kenneth Nkosi, Lunathi Mampofu, Khumbulani Kay Sibiya, Tina Jaxa, Kopano Mahlasi",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bEXZjPJn5jhxBbAAqkmm12gVVhj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/z5zZDTUQxcB1f0aJDlfFbLPTiFI.jpg",
-          "slug": "another-disaster-holiday",
-          "tmdbId": "1780021",
-          "type": "movie",
-          "duration": "92 min"
         }
       ]
     }
@@ -569,9 +570,55 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "El rastro del estafador",
+          "synopsis": "Habib lleva toda la vida intentando sobrevivir, hasta que dos inspectores amenazan con desenmascarar su intrincado mundo en una persecución en la que hay mucho en juego.",
+          "rating": 5.5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "علي كاكولي, عبدالله السيف, شيرين رضا, في فؤاد, Ahmad S AlNajjar",
+          "posterUrl": "https://image.tmdb.org/t/p/original/fyvaXeRlIPq8dIxM6X4WJudWp8d.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+          "slug": "el-rastro-del-estafador",
+          "tmdbId": "346145",
+          "type": "series"
+        },
+        {
+          "title": "La buena vida",
+          "synopsis": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
+          "rating": 5,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia"
+          ],
+          "cast": "Javone Prince",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+          "slug": "la-buena-vida",
+          "tmdbId": "305520",
+          "type": "series"
+        },
+        {
+          "title": "GTO",
+          "synopsis": "Eikichi Onizuka, un profesor fuera de lo común, acepta un nuevo y complejo desafío: conectar con los estudiantes de una academia digital de élite a través de una pantalla.",
+          "rating": 6.3,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Takashi Sorimachi, 生見愛瑠, 工藤阿須加, Maryjun Takahashi, 市川知宏",
+          "posterUrl": "https://image.tmdb.org/t/p/original/n4Tyoz66G6ik35gHhGmHpr8X3tv.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/qzwsyoOID2Z5qnpV4eGoeGm41rT.jpg",
+          "slug": "gto",
+          "tmdbId": "325022",
+          "type": "series"
+        },
+        {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
+          "rating": 8.3,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -588,7 +635,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.55,
+          "rating": 8.54,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -638,7 +685,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.62,
+          "rating": 7.6,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -655,7 +702,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.02,
+          "rating": 6.1,
           "year": "2026",
           "genres": [
             "Acción",
@@ -684,52 +731,6 @@
           "slug": "quiztopia",
           "tmdbId": "283220",
           "type": "series"
-        },
-        {
-          "title": "Maxton Hall: Un mundo entre nosotros",
-          "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-          "rating": 8.27,
-          "year": "2024",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-          "slug": "maxton-hall-die-welt-zwischen-uns",
-          "tmdbId": "250670",
-          "type": "series"
-        },
-        {
-          "title": "De nueve a seis",
-          "synopsis": "Tras ser acusada del incendio de un coche, la directora de Chronic Motors es degradada de su cargo. ¿Encontrará el amor y la felicidad en la oficina?",
-          "rating": 4.9,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Park Min-young, 육성재, 고수, 주현영, 김미경",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ivqPmbma8NSvw7BBNz4oK3hzPmX.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg",
-          "slug": "de-nueve-a-seis",
-          "tmdbId": "310209",
-          "type": "series"
-        },
-        {
-          "title": "El primer matrimonio de Georgie y Mandy",
-          "synopsis": "Georgie y Mandy crían a su joven familia en Texas mientras enfrentan los desafíos de la edad adulta, la crianza de su hija y el matrimonio.",
-          "rating": 8,
-          "year": "2024",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Montana Jordan, Emily Osment, Rachel Bay Jones, Will Sasso, Dougie Baldwin",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zsin2cqTLzXaiRtPaT3CSkCGXZy.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/h927CLfeAjiy0MNKRxWZgEq7bHR.jpg",
-          "slug": "el-primer-matrimonio-de-georgie-y-mandy",
-          "tmdbId": "243875",
-          "type": "series"
         }
       ]
     },
@@ -753,6 +754,37 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
           "slug": "frisco-king",
           "tmdbId": "296244",
+          "type": "series"
+        },
+        {
+          "title": "La buena vida",
+          "synopsis": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
+          "rating": 5,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Comedia"
+          ],
+          "cast": "Javone Prince",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
+          "slug": "la-buena-vida",
+          "tmdbId": "305520",
+          "type": "series"
+        },
+        {
+          "title": "El rastro del estafador",
+          "synopsis": "Habib lleva toda la vida intentando sobrevivir, hasta que dos inspectores amenazan con desenmascarar su intrincado mundo en una persecución en la que hay mucho en juego.",
+          "rating": 5.5,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "علي كاكولي, عبدالله السيف, شيرين رضا, في فؤاد, Ahmad S AlNajjar",
+          "posterUrl": "https://image.tmdb.org/t/p/original/fyvaXeRlIPq8dIxM6X4WJudWp8d.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
+          "slug": "el-rastro-del-estafador",
+          "tmdbId": "346145",
           "type": "series"
         },
         {
@@ -866,37 +898,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
           "slug": "garfield",
           "tmdbId": "255834",
-          "type": "series"
-        },
-        {
-          "title": "A paso lento e intenso",
-          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-          "rating": 7.2,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dfK0JVcyrl3L8UejUFVMAtxiJkp.jpg",
-          "slug": "a-paso-lento-e-intenso",
-          "tmdbId": "256726",
-          "type": "series"
-        },
-        {
-          "title": "Who the Hell Is Hamish?",
-          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-          "rating": 8.2,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Dominic Cooper, Claire van der Boom, Simone Kessell, Kate Jenkinson, William McKenna",
-          "posterUrl": "https://image.tmdb.org/t/p/original/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/evOAQl8k7JbbyBo26odTf5eBJgE.jpg",
-          "slug": "who-the-hell-is-hamish",
-          "tmdbId": "331480",
           "type": "series"
         }
       ]
