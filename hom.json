@@ -113,9 +113,24 @@
   ],
   "seriesHero": [
     {
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.9,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
+      "type": "series"
+    },
+    {
       "title": "Frisco King",
       "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.39,
+      "rating": 8.5,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -130,26 +145,9 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.54,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
+      "rating": 8.32,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -164,18 +162,20 @@
       "type": "series"
     },
     {
-      "title": "La edad dorada",
-      "synopsis": "La Edad Dorada comienza en 1882 con la mudanza de la joven Marian Brook de la zona rural de Pensilvania a la ciudad de Nueva York después de la muerte de su padre para vivir con sus tías adineradas Agnes van Rhijn y Ada Brook. Acompañada por Peggy Scott, una aspirante a escritora que busca un nuevo comienzo, Marian se ve envuelta de forma inesperada en una guerra social entre una de sus tías, hija de la vieja riqueza, y sus vecinos tremendamente ricos, un magnate ferroviario despiadado y su ambiciosa esposa, George y Bertha Russell. Expuesta a un mundo al borde de la Edad moderna, ¿Marian seguirá las reglas ya establecidas por la sociedad o forjará su propio camino?",
-      "rating": 7.73,
-      "year": "2022",
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.5,
+      "year": "2025",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "cast": "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton, Ben Ahlers",
-      "posterUrl": "https://image.tmdb.org/t/p/original/o6F0N46WsVc43h6LVJtnvQiky0s.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "slug": "la-edad-dorada",
-      "tmdbId": "81723",
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     },
     {
@@ -196,20 +196,19 @@
       "type": "series"
     },
     {
-      "title": "El instituto",
-      "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
-      "rating": 7.49,
-      "year": "2025",
+      "title": "Los Simpson",
+      "synopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel.",
+      "rating": 8.03,
+      "year": "1989",
       "genres": [
-        "Misterio",
-        "Ciencia ficción",
-        "Fantasía"
+        "Animación",
+        "Comedia"
       ],
-      "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
-      "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
-      "slug": "el-instituto",
-      "tmdbId": "253372",
+      "cast": "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith, Hank Azaria",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
+      "slug": "los-simpson",
+      "tmdbId": "456",
       "type": "series"
     }
   ],
@@ -219,6 +218,39 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Scorpion",
+          "synopsis": "Un asesino de la CIA pasa a la clandestinidad tras cargar con la culpa de una misión fallida. Para proteger a su hija, debe acabar con el jefe de la agencia que le tendió la trampa.",
+          "rating": 8,
+          "year": "2026",
+          "genres": [
+            "Suspenso"
+          ],
+          "cast": "Aaron Eckhart, Kaitlyn Kemp, Timothy V. Murphy, Laurie Love, May Badr",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lf8LEQi8krRSBeKMIeN9JGzj4Xn.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/4HGguU2fNzhw3GRa1KQ6vGiHLWB.jpg",
+          "slug": "scorpion",
+          "tmdbId": "1767284",
+          "type": "movie",
+          "duration": "90 min"
+        },
+        {
+          "title": "Mouse",
+          "synopsis": "La relación entre Callie y Minnie da un vuelco repentino al comienzo del verano previo a su último año de instituto. Desorientada y sin su carismática mejor amiga, Minnie empieza a entablar una complicada amistad con la madre de Callie.",
+          "rating": 7.4,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Sophie Okonedo, Katherine Mallen Kupferer, Chloe Coleman, David Hyde Pierce, Tara Mallen",
+          "posterUrl": "https://image.tmdb.org/t/p/original/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+          "slug": "mouse",
+          "tmdbId": "1241052",
+          "type": "movie",
+          "duration": "120 min"
+        },
         {
           "title": "Scrooge y los fantasmas de la Navidad",
           "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
@@ -355,39 +387,6 @@
           "tmdbId": "940009",
           "type": "movie",
           "duration": "119 min"
-        },
-        {
-          "title": "Kung‑fu (versión internacional)",
-          "synopsis": "Dos adolescentes marginados quedan bajo la tutela de un excéntrico e impredecible maestro de kung‑fu y terminan involucrados en una ancestral disputa de artes marciales",
-          "rating": 6.8,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Drama"
-          ],
-          "cast": "戴立忍, 柯震東, 朱軒洋, 王淨, 劉冠廷",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lhCUSCYRBdvETbID7NvpSsiWkUs.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/aKmWWZYCmMR5vyW2rAxeECgxsBU.jpg",
-          "slug": "kungfu-version-internacional",
-          "tmdbId": "1272405",
-          "type": "movie",
-          "duration": "127 min"
-        },
-        {
-          "title": "The Chosen: The Three Kings",
-          "synopsis": "Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.",
-          "rating": 7.1,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Raj Bond, Sara Ann Burciaga, Taye Diggs, Piter Marek, Rahul Rai",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
-          "slug": "the-chosen-the-three-kings",
-          "tmdbId": "1822888",
-          "type": "movie",
-          "duration": "57 min"
         }
       ]
     },
@@ -569,6 +568,19 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Secreto Millonario",
+          "synopsis": "En este reality de estrategia y engaño, doce famosos deben descubrir quién es el millonario que se esconde entre ellos para quedarse con el dinero y ganar el juego.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [],
+          "cast": "Adela Micha",
+          "posterUrl": "https://image.tmdb.org/t/p/original/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+          "slug": "secreto-millonario",
+          "tmdbId": "344510",
+          "type": "series"
+        },
+        {
           "title": "La jaula",
           "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
           "rating": 6.57,
@@ -708,23 +720,6 @@
           "slug": "yellowjackets",
           "tmdbId": "117488",
           "type": "series"
-        },
-        {
-          "title": "Frisco King",
-          "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.39,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-          "slug": "frisco-king",
-          "tmdbId": "296244",
-          "type": "series"
         }
       ]
     },
@@ -792,6 +787,19 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
           "slug": "la-familia-numerosa-de-nick-cannon",
           "tmdbId": "342511",
+          "type": "series"
+        },
+        {
+          "title": "Secreto Millonario",
+          "synopsis": "En este reality de estrategia y engaño, doce famosos deben descubrir quién es el millonario que se esconde entre ellos para quedarse con el dinero y ganar el juego.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [],
+          "cast": "Adela Micha",
+          "posterUrl": "https://image.tmdb.org/t/p/original/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+          "slug": "secreto-millonario",
+          "tmdbId": "344510",
           "type": "series"
         },
         {
@@ -873,21 +881,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/Il51wZmRs8XgiPrxoQLdAoySHw.jpg",
           "slug": "la-isla-misteriosa",
           "tmdbId": "345386",
-          "type": "series"
-        },
-        {
-          "title": "Las chicas de Valley High",
-          "synopsis": "Valley Hills es un agradable barrio residencial de California… aunque a Olivia, que lleva toda la vida viviendo en Nueva York, no se lo parece tanto. Tras la separación de sus padres, a Olivia no le queda otra que empezar de cero en Valley High, donde conoce a Taylor, una apasionada de los caballos, y a Riley, una influencer. El primer año de instituto viene cargado de tropiezos, primeros besos y problemas familiares, pero juntas, estas tres amigas, que a priori no podrían ser más distintas, acaban encontrando juntas su lugar en el mundo.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo, Cal Tolentino",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
-          "slug": "las-chicas-de-valley-high",
-          "tmdbId": "331822",
           "type": "series"
         }
       ]
