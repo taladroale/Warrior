@@ -149,7 +149,7 @@
     {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.32,
+      "rating": 8.3,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -161,24 +161,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "slug": "tulsa-king",
       "tmdbId": "153312",
-      "type": "series"
-    },
-    {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.49,
-      "year": "2022",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
       "type": "series"
     },
     {
@@ -194,6 +176,23 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/afUVsProh46h31w2EvL7qyHXrqj.jpg",
       "slug": "la-edad-dorada",
       "tmdbId": "81723",
+      "type": "series"
+    },
+    {
+      "title": "Las brujas de Mayfair",
+      "synopsis": "Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.",
+      "rating": 7.3,
+      "year": "2023",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Alexandra Daddario, Tongayi Chirisa, Alyssa Jirrels, Jack Huston, Harry Hamlin",
+      "posterUrl": "https://image.tmdb.org/t/p/original/iRM12uCbKq5BONNERukJWzZv1pE.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
+      "slug": "las-brujas-de-mayfair",
+      "tmdbId": "207863",
       "type": "series"
     },
     {
