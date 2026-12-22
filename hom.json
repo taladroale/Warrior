@@ -115,7 +115,7 @@
     {
       "title": "Frisco King",
       "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.6,
+      "rating": 8.39,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -149,7 +149,7 @@
     {
       "title": "Tulsa King",
       "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
+      "rating": 8.32,
       "year": "2022",
       "genres": [
         "Crimen",
@@ -161,6 +161,24 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
       "slug": "tulsa-king",
       "tmdbId": "153312",
+      "type": "series"
+    },
+    {
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
       "type": "series"
     },
     {
@@ -194,23 +212,6 @@
       "slug": "el-instituto",
       "tmdbId": "253372",
       "type": "series"
-    },
-    {
-      "title": "Las brujas de Mayfair",
-      "synopsis": "Basada en la trilogía superventas de Anne Rice, se centra en Rowan Mayfair, una joven e intuitiva neurocirujana que descubre que es la heredera de una familia de brujas. Mientras lidia con sus nuevos poderes, deberá enfrentarse a una presencia siniestra que ha perseguido a su familia durante generaciones.",
-      "rating": 7.3,
-      "year": "2023",
-      "genres": [
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Alexandra Daddario, Tongayi Chirisa, Alyssa Jirrels, Jack Huston, Harry Hamlin",
-      "posterUrl": "https://image.tmdb.org/t/p/original/iRM12uCbKq5BONNERukJWzZv1pE.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/9DHo5qXkG0titQmr2PF92N3aYYk.jpg",
-      "slug": "las-brujas-de-mayfair",
-      "tmdbId": "207863",
-      "type": "series"
     }
   ],
   "movieSections": [
@@ -219,6 +220,40 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Scrooge y los fantasmas de la Navidad",
+          "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+          "rating": 7.46,
+          "year": "2026",
+          "genres": [
+            "Fantasía",
+            "Comedia"
+          ],
+          "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
+          "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+          "slug": "scrooge-y-los-fantasmas-de-la-navidad",
+          "tmdbId": "1567605",
+          "type": "movie",
+          "duration": "115 min"
+        },
+        {
+          "title": "After the Silence",
+          "synopsis": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+          "rating": 7.08,
+          "year": "2026",
+          "genres": [
+            "Misterio",
+            "Suspenso"
+          ],
+          "cast": "Dónall Ó Héalai, Tracy Spiridakos, Andy Richter, Kevin Pollak, Կարեն Կարագուլյան",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+          "slug": "after-the-silence",
+          "tmdbId": "1393964",
+          "type": "movie",
+          "duration": "99 min"
+        },
         {
           "title": "A fuego",
           "synopsis": "Después de la muerte de su hermano Nico, Lola descubra El Búnker, un lugar donde los invitados pueden bailar, celebrar fiestas clandestinas y ser ellos mismos. Allí, encuentra a su grupo de amigos y vuelve a apasionarse por el mundo de la música y el baile.",
@@ -354,39 +389,6 @@
           "tmdbId": "1822888",
           "type": "movie",
           "duration": "57 min"
-        },
-        {
-          "title": "Salmones Rosas",
-          "synopsis": "Tras sus mejores años, un pintor antaño célebre intenta recuperar su antigua gloria. Pero para ello, debe afrontar el peso emocional de un pasado que ha pasado años intentando reprimir. Atormentado por amargos recuerdos e incapaz de afrontar las verdades que lo han moldeado, su silencio creativo se profundiza.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Jaun Raúl Díaz Fabrega, Julia Dorto, Agostina Innella",
-          "posterUrl": "https://image.tmdb.org/t/p/original/1dDj54qzG8dsDlMsnlmo0d8KgMm.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vgQWY86eqDzHYkM4I3oirwF0kfJ.jpg",
-          "slug": "salmones-rosas",
-          "tmdbId": "1542396",
-          "type": "movie",
-          "duration": "95 min"
-        },
-        {
-          "title": "Los rivales de Amziah King",
-          "synopsis": "En lo más profundo de los bosques de la Oklahoma rural, el carismático y musicalmente dotado Amziah King lidera una banda de inadaptados que tocan bluegrass mientras supervisa la principal operación de fabricación de miel del pueblo. Cuando la hija adoptiva de Amziah, Kateri, regresa inesperadamente, él trata de renovar su conexión y crear un negocio familiar. Pero el juego de la miel es despiadado, y los rivales de Amziah amenazan con destruir todo lo que ha construido.",
-          "rating": 6.6,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Matthew McConaughey, Kurt Russell, Angelina LookingGlass, Cole Sprouse, Scott Shepherd",
-          "posterUrl": "https://image.tmdb.org/t/p/original/b2H3p1HnsA1oM79VbTPDsnstGcE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
-          "slug": "los-rivales-de-amziah-king",
-          "tmdbId": "1124142",
-          "type": "movie",
-          "duration": "130 min"
         }
       ]
     },
@@ -410,6 +412,23 @@
           "tmdbId": "1619544",
           "type": "movie",
           "duration": "86 min"
+        },
+        {
+          "title": "After the Silence",
+          "synopsis": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
+          "rating": 7.08,
+          "year": "2026",
+          "genres": [
+            "Misterio",
+            "Suspenso"
+          ],
+          "cast": "Dónall Ó Héalai, Tracy Spiridakos, Andy Richter, Kevin Pollak, Կարեն Կարագուլյան",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
+          "slug": "after-the-silence",
+          "tmdbId": "1393964",
+          "type": "movie",
+          "duration": "99 min"
         },
         {
           "title": "Os Crentes",
@@ -540,25 +559,6 @@
           "tmdbId": "1515392",
           "type": "movie",
           "duration": "103 min"
-        },
-        {
-          "title": "En nombre de otro",
-          "synopsis": "En la mañana de Nochebuena, un hombre entra en una comisaría y confiesa haber matado a dos personas... o tres. Pero detrás de su confesión se esconde una pregunta más difícil de contestar: por qué ha decidido entregarse ahora y qué pretende con su confesión. A partir de ahí, su relato no tarda en vincularse a otro crimen que parecía cerrado, y cuya resolución escapa de toda lógica.",
-          "rating": 10,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-          "slug": "en-nombre-de-otro",
-          "tmdbId": "1623160",
-          "type": "movie",
-          "duration": "126 min"
         }
       ]
     }
@@ -569,6 +569,51 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "La jaula",
+          "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
+          "rating": 6.57,
+          "year": "2024",
+          "genres": [
+            "Acción",
+            "Aventura",
+            "Drama"
+          ],
+          "cast": "",
+          "posterUrl": "https://image.tmdb.org/t/p/original/8a2ndG4X5f2ewBsoTjPdlJagunW.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
+          "slug": "la-jaula",
+          "tmdbId": "230003",
+          "type": "series"
+        },
+        {
+          "title": "A paso lento e intenso",
+          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+          "rating": 7.9,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+          "slug": "a-paso-lento-e-intenso",
+          "tmdbId": "256726",
+          "type": "series"
+        },
+        {
+          "title": "La familia numerosa de Nick Cannon",
+          "synopsis": "La superestrella Nick Cannon desvela el mediático drama que supone criar a doce hijos junto con sus seis madres.",
+          "rating": 1,
+          "year": "2026",
+          "genres": [],
+          "cast": "Nick Cannon, Abby De La Rosa, Alyssa Scott, Bre Tiesi, Lanisha Cole",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+          "slug": "la-familia-numerosa-de-nick-cannon",
+          "tmdbId": "342511",
+          "type": "series"
+        },
         {
           "title": "El rastro del estafador",
           "synopsis": "Habib lleva toda la vida intentando sobrevivir, hasta que dos inspectores amenazan con desenmascarar su intrincado mundo en una persecución en la que hay mucho en juego.",
@@ -618,7 +663,7 @@
         {
           "title": "Tulsa King",
           "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.3,
+          "rating": 8.32,
           "year": "2022",
           "genres": [
             "Crimen",
@@ -668,7 +713,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.6,
+          "rating": 8.39,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -681,56 +726,6 @@
           "slug": "frisco-king",
           "tmdbId": "296244",
           "type": "series"
-        },
-        {
-          "title": "Nocturno",
-          "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.6,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
-          "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-          "slug": "nocturno",
-          "tmdbId": "292741",
-          "type": "series"
-        },
-        {
-          "title": "12 12 12",
-          "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.1,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-          "slug": "12-12-12",
-          "tmdbId": "254630",
-          "type": "series"
-        },
-        {
-          "title": "Quiztopía",
-          "synopsis": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
-          "rating": 5.2,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-          "slug": "quiztopia",
-          "tmdbId": "283220",
-          "type": "series"
         }
       ]
     },
@@ -742,7 +737,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.6,
+          "rating": 8.39,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -785,6 +780,19 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
           "slug": "el-rastro-del-estafador",
           "tmdbId": "346145",
+          "type": "series"
+        },
+        {
+          "title": "La familia numerosa de Nick Cannon",
+          "synopsis": "La superestrella Nick Cannon desvela el mediático drama que supone criar a doce hijos junto con sus seis madres.",
+          "rating": 1,
+          "year": "2026",
+          "genres": [],
+          "cast": "Nick Cannon, Abby De La Rosa, Alyssa Scott, Bre Tiesi, Lanisha Cole",
+          "posterUrl": "https://image.tmdb.org/t/p/original/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
+          "slug": "la-familia-numerosa-de-nick-cannon",
+          "tmdbId": "342511",
           "type": "series"
         },
         {
@@ -881,23 +889,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/mb69g84NcQDeUCZi1twkas3XLi3.jpg",
           "slug": "las-chicas-de-valley-high",
           "tmdbId": "331822",
-          "type": "series"
-        },
-        {
-          "title": "Garfield",
-          "synopsis": "Follows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-          "rating": 8.8,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Comedia",
-            "Familia"
-          ],
-          "cast": "Lamorne Morris, Joe Brogie, Michelle Ortiz, Alex Cazares",
-          "posterUrl": "https://image.tmdb.org/t/p/original/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
-          "slug": "garfield",
-          "tmdbId": "255834",
           "type": "series"
         }
       ]
