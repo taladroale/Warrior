@@ -55,6 +55,24 @@
       "duration": "119 min"
     },
     {
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
+      "type": "movie",
+      "duration": "145 min"
+    },
+    {
       "title": "El gato con sombrero",
       "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
       "rating": 7.3,
@@ -73,24 +91,6 @@
       "tmdbId": "1117898",
       "type": "movie",
       "duration": "108 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
     },
     {
       "title": "La Odisea",
@@ -113,18 +113,20 @@
   ],
   "seriesHero": [
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.9,
-      "year": "2026",
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.5,
+      "year": "2025",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Misterio"
       ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     },
     {
@@ -162,20 +164,21 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
-      "year": "2025",
+      "title": "12 12 12",
+      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+      "rating": 6.09,
+      "year": "2026",
       "genres": [
+        "Acción",
+        "Aventura",
         "Crimen",
-        "Drama",
-        "Misterio"
+        "Drama"
       ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
+      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
+      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "slug": "12-12-12",
+      "tmdbId": "254630",
       "type": "series"
     },
     {
@@ -196,19 +199,21 @@
       "type": "series"
     },
     {
-      "title": "Los Simpson",
-      "synopsis": "El día a día de una peculiar familia formada por Homer, Marge, Bart, Maggie y Lisa Simpson y otros divertidos personajes de la localidad norteamericana de Springfield. Homer, el padre, es un desastroso inspector de seguridad de una central nuclear. Marge, la madre, es un ama de casa acostumbrada a soportar a su peculiar familia. Bart, de diez años, intenta divertirse con travesuras de todo tipo. Lisa es la más inteligente de la familia, y Maggie, la más pequeña, es un bebé que todavía no habla, pero que juega un importante papel.",
-      "rating": 8.03,
-      "year": "1989",
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
       "genres": [
-        "Animación",
-        "Comedia"
+        "Misterio",
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
       ],
-      "cast": "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith, Hank Azaria",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9hmoEmntaYrrlb4HKSFisWUQnqy.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jIArNHIekrCSVgdMbKPAXpPY03Y.jpg",
-      "slug": "los-simpson",
-      "tmdbId": "456",
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
       "type": "series"
     }
   ],
@@ -568,6 +573,88 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "El instituto",
+          "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
+          "rating": 7.48,
+          "year": "2025",
+          "genres": [
+            "Misterio",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ben Barnes, Joe Freeman, Simone Miller, Fionn Laird, Hannah Galway",
+          "posterUrl": "https://image.tmdb.org/t/p/original/nuJzSRiz3zEbxeRie4ldgkKMm8l.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/9LALiE3I9dInFmMlI1BvzlhFMmP.jpg",
+          "slug": "el-instituto",
+          "tmdbId": "253372",
+          "type": "series"
+        },
+        {
+          "title": "Secret Service",
+          "synopsis": "Kate Henderson, una veterana oficial del MI6, inicia una investigación encubierta tras recibir pruebas de que un importante político británico es, en realidad, un activo de la inteligencia rusa. Mientras la amenaza se infiltra en las estructuras del Estado, Henderson deberá identificar al infiltrado y neutralizar la conspiración antes de que el control del gobierno quede comprometido.",
+          "rating": 6.6,
+          "year": "2026",
+          "genres": [
+            "Guerra",
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Gemma Arterton, Rafe Spall, Александр Терентьев, Roger Allam, Avi Nash",
+          "posterUrl": "https://image.tmdb.org/t/p/original/f7tksyddK3VvismfoWCwpXPqz0x.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/z5vJszVCv3feLAlsoPjIuMZjQ46.jpg",
+          "slug": "secret-service",
+          "tmdbId": "287450",
+          "type": "series"
+        },
+        {
+          "title": "Más allá de la sociedad",
+          "synopsis": "La historia del vuelo 571 no terminó el día en que los supervivientes fueron rescatados de los Andes. Para ellos, y para las familias de quienes no regresaron, lo más difícil estaba a punto de empezar. Mientras el silencio se imponía entre los protagonistas, el resto del mundo no dejó de intentar comprender lo ocurrido a través de libros, películas y documentales. Pero ¿cómo se reconstruye una vida después de una tragedia así?",
+          "rating": 8.5,
+          "year": "2026",
+          "genres": [
+            "Documental"
+          ],
+          "cast": "",
+          "posterUrl": "https://image.tmdb.org/t/p/original/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+          "slug": "mas-alla-de-la-sociedad",
+          "tmdbId": "330808",
+          "type": "series"
+        },
+        {
+          "title": "Noche de Paz",
+          "synopsis": "Nochebuena de 1976. Nieve, silencio y oscuridad. Tres jóvenes mueren bajo las ruedas de un autobús mientras regresan de la misa del gallo: una chica embarazada, su esposo y su hermano menor. Nadie vio nada. O nadie quiere hablar. En lugar de respuestas, se levanta un férreo muro de silencio en toda la comunidad. Aunque el caso es cerrado oficialmente como un trágico accidente, la madre de las víctimas y un joven policía, Henryk Maczek, se niegan a creer en la versión oficial. Él arriesga su carrera; ella, lo único que le queda en la vida. Cuanto más profundo excavan, más información impactante sale a la superficie. Y la verdad... podría resultar mucho peor que la mentira.",
+          "rating": 7.5,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Łukasz Simlat, Jędrzej Hycnar, Magdalena Biegańska, Adam Woronowicz, Justyna Wasilewska",
+          "posterUrl": "https://image.tmdb.org/t/p/original/x2a7JsINbxOLiPUGEjFjOFApt7l.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eAEHeiCnGGDH6yuwXDziQuZcSw1.jpg",
+          "slug": "noche-de-paz",
+          "tmdbId": "305245",
+          "type": "series"
+        },
+        {
+          "title": "Así es Florida, tío",
+          "synopsis": "Esta serie de comedia nocturna destaca las historias más impactantes del Estado del Sol, recreadas por algunos de los favoritos de Hollywood.",
+          "rating": 5.5,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Stephen Root, Danny McBride",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9iqnF9VuG9FNDJPpQ9Mfo9a7gr0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+          "slug": "asi-es-florida-tio",
+          "tmdbId": "273801",
+          "type": "series"
+        },
+        {
           "title": "Secreto Millonario",
           "synopsis": "En este reality de estrategia y engaño, doce famosos deben descubrir quién es el millonario que se esconde entre ellos para quedarse con el dinero y ganar el juego.",
           "rating": 7,
@@ -639,87 +726,6 @@
           "slug": "el-rastro-del-estafador",
           "tmdbId": "346145",
           "type": "series"
-        },
-        {
-          "title": "La buena vida",
-          "synopsis": "En una empresa de comida ecológica de Londres, dos grandes amigos sin blanca se meten en líos disparatados mientras tratan de ascender en el trabajo y encontrar el amor.",
-          "rating": 5,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Comedia"
-          ],
-          "cast": "Javone Prince",
-          "posterUrl": "https://image.tmdb.org/t/p/original/jbLrXQiw8HBZ7x3gzNWOZLPuY1v.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/z4PlvoIEkYai4nSVoJAX6agMiYb.jpg",
-          "slug": "la-buena-vida",
-          "tmdbId": "305520",
-          "type": "series"
-        },
-        {
-          "title": "GTO",
-          "synopsis": "Eikichi Onizuka, un profesor fuera de lo común, acepta un nuevo y complejo desafío: conectar con los estudiantes de una academia digital de élite a través de una pantalla.",
-          "rating": 6.3,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Takashi Sorimachi, 生見愛瑠, 工藤阿須加, Maryjun Takahashi, 市川知宏",
-          "posterUrl": "https://image.tmdb.org/t/p/original/n4Tyoz66G6ik35gHhGmHpr8X3tv.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/qzwsyoOID2Z5qnpV4eGoeGm41rT.jpg",
-          "slug": "gto",
-          "tmdbId": "325022",
-          "type": "series"
-        },
-        {
-          "title": "Tulsa King",
-          "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-          "rating": 8.32,
-          "year": "2022",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-          "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-          "slug": "tulsa-king",
-          "tmdbId": "153312",
-          "type": "series"
-        },
-        {
-          "title": "Dexter: Resurrección",
-          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.54,
-          "year": "2025",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-          "slug": "dexter-resurreccion",
-          "tmdbId": "259909",
-          "type": "series"
-        },
-        {
-          "title": "Yellowjackets",
-          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
-          "year": "2021",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-          "slug": "yellowjackets",
-          "tmdbId": "117488",
-          "type": "series"
         }
       ]
     },
@@ -731,7 +737,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.39,
+          "rating": 8.5,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -803,6 +809,21 @@
           "type": "series"
         },
         {
+          "title": "Más allá de la sociedad",
+          "synopsis": "La historia del vuelo 571 no terminó el día en que los supervivientes fueron rescatados de los Andes. Para ellos, y para las familias de quienes no regresaron, lo más difícil estaba a punto de empezar. Mientras el silencio se imponía entre los protagonistas, el resto del mundo no dejó de intentar comprender lo ocurrido a través de libros, películas y documentales. Pero ¿cómo se reconstruye una vida después de una tragedia así?",
+          "rating": 8.5,
+          "year": "2026",
+          "genres": [
+            "Documental"
+          ],
+          "cast": "",
+          "posterUrl": "https://image.tmdb.org/t/p/original/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
+          "slug": "mas-alla-de-la-sociedad",
+          "tmdbId": "330808",
+          "type": "series"
+        },
+        {
           "title": "Hasta verlo con los ojos",
           "synopsis": "Cuando un asesinato llega a manos de una periodista intrépida, los enrevesados vínculos y los secretos ocultos de un tranquilo pueblecito salen a la luz, una verdad devastadora tras otra.",
           "rating": 6,
@@ -863,24 +884,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
           "slug": "quiztopia",
           "tmdbId": "283220",
-          "type": "series"
-        },
-        {
-          "title": "La isla misteriosa",
-          "synopsis": "El globo de Diego, Pedro, Ana, Pompilio y Claudio cae en una isla que se hunde poco a poco. Separados, enfrentan criaturas misteriosas, piratas y alucinaciones que convierten sus miedos en realidad. Diego cree encontrar a Julio Verne, pero descubre que todo es un engaño de Nadar. Mientras, Pola, Martín y Gemma luchan por rescatar a los niños antes de que la isla se hunda.",
-          "rating": 10,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Óscar Jaenada, Margarita Rosa de Francisco, Sebastián García Huerta, Yankel Stevan, Mauricio “El Diablito” Barrientos",
-          "posterUrl": "https://image.tmdb.org/t/p/original/gdlkE3jJcxSTW8zHJzGaJKv3e7Y.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/Il51wZmRs8XgiPrxoQLdAoySHw.jpg",
-          "slug": "la-isla-misteriosa",
-          "tmdbId": "345386",
           "type": "series"
         }
       ]
