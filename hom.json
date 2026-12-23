@@ -36,6 +36,24 @@
       "duration": "150 min"
     },
     {
+      "title": "Las nuevas desventuras de Cliff Booth",
+      "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+      "rating": 7.91,
+      "year": "2026",
+      "genres": [
+        "Suspenso",
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
+      "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "slug": "las-nuevas-desventuras-de-cliff-booth",
+      "tmdbId": "1457866",
+      "type": "movie",
+      "duration": "141 min"
+    },
+    {
       "title": "Ray Gunn",
       "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
       "rating": 7.87,
@@ -73,49 +91,47 @@
       "duration": "145 min"
     },
     {
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-      "rating": 7.91,
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
       "year": "2026",
       "genres": [
-        "Suspenso",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
-      "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-      "slug": "las-nuevas-desventuras-de-cliff-booth",
-      "tmdbId": "1457866",
-      "type": "movie",
-      "duration": "141 min"
-    },
-    {
-      "title": "El gato con sombrero",
-      "synopsis": "Un astuto gato lleva el caos con sus travesuras a la vida de un par de hermanos que lidian con su mudanza a una nueva ciudad.",
-      "rating": 7.3,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Fantasía",
         "Aventura",
-        "Familia",
-        "Comedia"
+        "Acción",
+        "Fantasía"
       ],
-      "cast": "Bill Hader, Xochitl Gomez, Tiago Martinez, Matt Berry, Quinta Brunson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8TW5oOMZbxaMFVgletpW0bxd2Aa.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-      "slug": "el-gato-con-sombrero",
-      "tmdbId": "1117898",
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
       "type": "movie",
-      "duration": "108 min"
+      "duration": "173 min"
     }
   ],
   "seriesHero": [
     {
+      "title": "12 12 12",
+      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
+      "rating": 6.11,
+      "year": "2026",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Crimen",
+        "Drama"
+      ],
+      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
+      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "slug": "12-12-12",
+      "tmdbId": "254630",
+      "type": "series"
+    },
+    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.5,
+      "rating": 8.55,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -130,20 +146,20 @@
       "type": "series"
     },
     {
-      "title": "Tulsa King",
-      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
-      "rating": 8.3,
-      "year": "2022",
+      "title": "Nocturno",
+      "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
+      "rating": 7.61,
+      "year": "2026",
       "genres": [
         "Crimen",
         "Drama",
-        "Comedia"
+        "Misterio"
       ],
-      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
-      "slug": "tulsa-king",
-      "tmdbId": "153312",
+      "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
+      "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+      "slug": "nocturno",
+      "tmdbId": "292741",
       "type": "series"
     },
     {
@@ -164,38 +180,20 @@
       "type": "series"
     },
     {
-      "title": "Solo asesinatos en el edificio",
-      "synopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
-      "rating": 8.39,
-      "year": "2021",
+      "title": "Tulsa King",
+      "synopsis": "Justo después de ser liberado de prisión después de 25 años, el capo de la mafia de Nueva York, Dwight \"El General\" Manfredi, es exiliado sin contemplaciones por su jefe para instalarse en Tulsa, Oklahoma. Al darse cuenta de que su familia de la mafia puede no tener sus mejores intereses en mente, Dwight construye lentamente una \"tripulación\" a partir de un grupo de personajes inverosímiles, para ayudarlo a establecer un nuevo imperio criminal en un lugar que para él bien podría ser otro planeta.",
+      "rating": 8.32,
+      "year": "2022",
       "genres": [
-        "Comedia",
-        "Misterio",
-        "Crimen"
-      ],
-      "cast": "Steve Martin, Martin Short, Selena Gómez",
-      "posterUrl": "https://image.tmdb.org/t/p/original/fOEiX00L6uw4GSYKD0JrxRr7Zrc.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "slug": "solo-asesinatos-en-el-edificio",
-      "tmdbId": "107113",
-      "type": "series"
-    },
-    {
-      "title": "12 12 12",
-      "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-      "rating": 6.09,
-      "year": "2026",
-      "genres": [
-        "Acción",
-        "Aventura",
         "Crimen",
-        "Drama"
+        "Drama",
+        "Comedia"
       ],
-      "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-      "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
-      "slug": "12-12-12",
-      "tmdbId": "254630",
+      "cast": "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza, Annabella Sciorra",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lnwfeOINGA9NdmYvNDAn9doFCQa.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/v1d3baYqMfyQKxBHXu5Pmu6vTZ3.jpg",
+      "slug": "tulsa-king",
+      "tmdbId": "153312",
       "type": "series"
     },
     {
@@ -220,6 +218,39 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Victorian Psycho",
+          "synopsis": "En 1858, la misteriosa institutriz Winifred Notty llega a Ensor House para educar a los hijos de la familia. Su disciplina extrema y su inquietante presencia despiertan sospechas, mientras los empleados de la mansión comienzan a desaparecer sin dejar rastro. Los dueños pronto descubren que tras su apariencia impecable se esconden secretos perturbadores.",
+          "rating": 6.38,
+          "year": "2026",
+          "genres": [
+            "Terror",
+            "Suspenso"
+          ],
+          "cast": "Maika Monroe, Thomasin McKenzie, Ruth Wilson, Jason Isaacs, Evie Templeton",
+          "posterUrl": "https://image.tmdb.org/t/p/original/2r09thBfqsWkoyGVtrxc00uYpSy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+          "slug": "victorian-psycho",
+          "tmdbId": "1379486",
+          "type": "movie",
+          "duration": "102 min"
+        },
+        {
+          "title": "Las cinco calaveras",
+          "synopsis": "Gira en torno a cinco meigas quemadas en la hoguera cuyos espíritus, a través de las calaveras, leen el corazón de quienes se acercan y exigen que las parejas se besen ante ellas para comprobar la verdad de su amor.",
+          "rating": 3,
+          "year": "2026",
+          "genres": [
+            "Misterio",
+            "Drama"
+          ],
+          "cast": "Daniel Ortiz, Ariadna Figuero, Fátima Padial",
+          "posterUrl": "https://image.tmdb.org/t/p/original/vOSHLHxyS3znDuCJ33zV1ddfXRz.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/v983ulb1N7whpdheCLBPDmXkltD.jpg",
+          "slug": "las-cinco-calaveras",
+          "tmdbId": "1857055",
+          "type": "movie"
+        },
         {
           "title": "Scorpion",
           "synopsis": "Un asesino de la CIA pasa a la clandestinidad tras cargar con la culpa de una misión fallida. Para proteger a su hija, debe acabar con el jefe de la agencia que le tendió la trampa.",
@@ -354,41 +385,6 @@
           "tmdbId": "1567937",
           "type": "movie",
           "duration": "160 min"
-        },
-        {
-          "title": "Mr. Irrelevant: La historia de John Tuggle",
-          "synopsis": "La historia real de John Tuggle, quien recibió el título tras ser la última elección de la última ronda del draft de la NFL de 1983.",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "David Corenswet, Isabel May, Michael Shannon, David Krumholtz, Greg Hatton",
-          "posterUrl": "https://image.tmdb.org/t/p/original/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
-          "slug": "mr-irrelevant-la-historia-de-john-tuggle",
-          "tmdbId": "1372443",
-          "type": "movie",
-          "duration": "125 min"
-        },
-        {
-          "title": "Ray Gunn",
-          "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
-          "rating": 7.87,
-          "year": "2026",
-          "genres": [
-            "Animación",
-            "Ciencia ficción",
-            "Crimen",
-            "Misterio"
-          ],
-          "cast": "Sam Rockwell, Scarlett Johansson, Tom Waits, Bobby Cannavale, Alan Tudyk",
-          "posterUrl": "https://image.tmdb.org/t/p/original/beGZqhL2Eb3lmAMLBGOmXPRuUnc.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-          "slug": "ray-gunn",
-          "tmdbId": "940009",
-          "type": "movie",
-          "duration": "119 min"
         }
       ]
     },
@@ -570,6 +566,70 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Eternally Yours",
+          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
+          "rating": 8.23,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+          "slug": "eternally-yours",
+          "tmdbId": "313630",
+          "type": "series"
+        },
+        {
+          "title": "Minami, abogada extraordinaria",
+          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
+          "slug": "minami-abogada-extraordinaria",
+          "tmdbId": "332713",
+          "type": "series"
+        },
+        {
+          "title": "Lisbon Noir",
+          "synopsis": "En Lisboa, un psicópata moderno arroja a sus víctimas desde rascacielos y sitios turísticos. Inspirado en el primer asesino en serie de Portugal, Diogo Alves.",
+          "rating": 5.3,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Pêpê Rapazote, Beatriz Godinho, Luís Filipe Eusébio, Mina El Hammani",
+          "posterUrl": "https://image.tmdb.org/t/p/original/t8pJgw27hci7eSQMsVwCiPeI7Lg.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/a5nhICZWrFXOXl18v47mDv9cUto.jpg",
+          "slug": "lisbon-noir",
+          "tmdbId": "293940",
+          "type": "series"
+        },
+        {
+          "title": "Sheriff Country",
+          "synopsis": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
+          "rating": 7.3,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Morena Baccarin, Matt Lauria, W. Earl Brown, Christopher Gorham, Michele Weaver",
+          "posterUrl": "https://image.tmdb.org/t/p/original/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+          "slug": "sheriff-country",
+          "tmdbId": "253391",
+          "type": "series"
+        },
+        {
           "title": "El instituto",
           "synopsis": "Luke Ellis, un genio de 14 años, es secuestrado en plena noche y trasladado al Instituto, una instalación en el Maine rural que recluye a niños con habilidades psíquicas. Su directora es la Sra. Sigsby, una sádica y firme defensora de la causa que hará cualquier cosa para llevar a cabo su misión. Sigsby y Luke chocan de inmediato en un letal enfrentamiento de opiniones.",
           "rating": 7.48,
@@ -662,66 +722,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
           "slug": "secreto-millonario",
           "tmdbId": "344510",
-          "type": "series"
-        },
-        {
-          "title": "La jaula",
-          "synopsis": "Un joven que aspira a ser luchador profesional se deja la piel para hacerse ver, hasta que un combate insólito le pone frente a la oportunidad de triunfar... y a un despiadado rival.",
-          "rating": 6.57,
-          "year": "2024",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Drama"
-          ],
-          "cast": "",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8a2ndG4X5f2ewBsoTjPdlJagunW.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/5jjjX3oo5tY9woSGwRvFG8N8W1l.jpg",
-          "slug": "la-jaula",
-          "tmdbId": "230003",
-          "type": "series"
-        },
-        {
-          "title": "A paso lento e intenso",
-          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-          "rating": 7.9,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-          "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-          "slug": "a-paso-lento-e-intenso",
-          "tmdbId": "256726",
-          "type": "series"
-        },
-        {
-          "title": "La familia numerosa de Nick Cannon",
-          "synopsis": "La superestrella Nick Cannon desvela el mediático drama que supone criar a doce hijos junto con sus seis madres.",
-          "rating": 1,
-          "year": "2026",
-          "genres": [],
-          "cast": "Nick Cannon, Abby De La Rosa, Alyssa Scott, Bre Tiesi, Lanisha Cole",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7EPDelR2eoSm0ng5ugquwp1YWVw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/eAWiG6mPHwaAQlxCQNqdw9HQJ0V.jpg",
-          "slug": "la-familia-numerosa-de-nick-cannon",
-          "tmdbId": "342511",
-          "type": "series"
-        },
-        {
-          "title": "El rastro del estafador",
-          "synopsis": "Habib lleva toda la vida intentando sobrevivir, hasta que dos inspectores amenazan con desenmascarar su intrincado mundo en una persecución en la que hay mucho en juego.",
-          "rating": 5.5,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "علي كاكولي, عبدالله السيف, شيرين رضا, في فؤاد, Ahmad S AlNajjar",
-          "posterUrl": "https://image.tmdb.org/t/p/original/fyvaXeRlIPq8dIxM6X4WJudWp8d.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/nwWZ9GZ1AgMsQhYObJSlTE6iEk6.jpg",
-          "slug": "el-rastro-del-estafador",
-          "tmdbId": "346145",
           "type": "series"
         }
       ]
