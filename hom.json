@@ -54,6 +54,24 @@
       "duration": "150 min"
     },
     {
+      "title": "La venganza",
+      "synopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
+      "rating": 6,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Suspenso",
+        "Crimen"
+      ],
+      "cast": "Vanessa Aleksander, Izabela Kuna, Michał Żebrowski, Stanisław Linowski, Zuzanna Lit",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
+      "slug": "la-venganza-1620334",
+      "tmdbId": "1620334",
+      "type": "movie",
+      "duration": "96 min"
+    },
+    {
       "title": "Ray Gunn",
       "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
       "rating": 7.87,
@@ -88,24 +106,6 @@
       "tmdbId": "1585239",
       "type": "movie",
       "duration": "122 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
     }
   ],
   "seriesHero": [
@@ -128,9 +128,25 @@
       "type": "series"
     },
     {
+      "title": "Emily en París",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "rating": 7.61,
+      "year": "2020",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "slug": "emily-en-paris",
+      "tmdbId": "82596",
+      "type": "series"
+    },
+    {
       "title": "Nocturno",
       "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "rating": 7.59,
+      "rating": 7.56,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -142,6 +158,21 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "slug": "nocturno",
       "tmdbId": "292741",
+      "type": "series"
+    },
+    {
+      "title": "Maxton Hall: Un mundo entre nosotros",
+      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
+      "rating": 8.28,
+      "year": "2024",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
+      "slug": "maxton-hall-die-welt-zwischen-uns",
+      "tmdbId": "250670",
       "type": "series"
     },
     {
@@ -159,39 +190,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.27,
-      "year": "2024",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
-      "type": "series"
-    },
-    {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.49,
-      "year": "2022",
-      "genres": [
-        "Misterio",
-        "Drama",
-        "Ciencia ficción",
-        "Fantasía"
-      ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
       "type": "series"
     },
     {
