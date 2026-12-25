@@ -54,24 +54,6 @@
       "duration": "150 min"
     },
     {
-      "title": "La venganza",
-      "synopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
-      "rating": 6,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Suspenso",
-        "Crimen"
-      ],
-      "cast": "Vanessa Aleksander, Izabela Kuna, Michał Żebrowski, Stanisław Linowski, Zuzanna Lit",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
-      "slug": "la-venganza-1620334",
-      "tmdbId": "1620334",
-      "type": "movie",
-      "duration": "96 min"
-    },
-    {
       "title": "Ray Gunn",
       "synopsis": "Las aventuras de Raymond Gunn, el último detective humano, en un mundo futurista habitado por igual por humanos y alienígenas.",
       "rating": 7.87,
@@ -107,6 +89,24 @@
       "tmdbId": "969681",
       "type": "movie",
       "duration": "145 min"
+    },
+    {
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
+      "year": "2026",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
+      "type": "movie",
+      "duration": "173 min"
     }
   ],
   "seriesHero": [
@@ -129,7 +129,7 @@
     {
       "title": "12 12 12",
       "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-      "rating": 6.16,
+      "rating": 6.2,
       "year": "2026",
       "genres": [
         "Acción",
@@ -139,9 +139,26 @@
       ],
       "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
       "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
       "slug": "12-12-12",
       "tmdbId": "254630",
+      "type": "series"
+    },
+    {
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.6,
+      "year": "2025",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
       "type": "series"
     },
     {
@@ -162,41 +179,25 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.55,
-      "year": "2025",
+      "title": "Rompiendo el hielo",
+      "synopsis": "A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola... hasta que aparece Minato, que se empeña en derretir su muro de hielo.",
+      "rating": 8.54,
+      "year": "2026",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Maxton Hall: Un mundo entre nosotros",
-      "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-      "rating": 8.28,
-      "year": "2024",
-      "genres": [
+        "Animación",
         "Drama"
       ],
-      "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-      "slug": "maxton-hall-die-welt-zwischen-uns",
-      "tmdbId": "250670",
+      "cast": "Anna Nagase, Fuka Izumi, Shoya Chiba, Satoshi Inomata",
+      "posterUrl": "https://image.tmdb.org/t/p/original/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "slug": "rompiendo-el-hielo",
+      "tmdbId": "283428",
       "type": "series"
     },
     {
       "title": "Frisco King",
       "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.4,
+      "rating": 8.6,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -401,6 +402,22 @@
       "seeMoreSlug": "estrenos",
       "items": [
         {
+          "title": "Mr. Irrelevant: La historia de John Tuggle",
+          "synopsis": "La historia real de John Tuggle, quien recibió el título tras ser la última elección de la última ronda del draft de la NFL de 1983.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "David Corenswet, Isabel May, Michael Shannon, David Krumholtz, Greg Hatton",
+          "posterUrl": "https://image.tmdb.org/t/p/original/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/xhQsgJwT9vSLsqNWQCqKEgx6A1G.jpg",
+          "slug": "mr-irrelevant-la-historia-de-john-tuggle",
+          "tmdbId": "1372443",
+          "type": "movie",
+          "duration": "125 min"
+        },
+        {
           "title": "La venganza",
           "synopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
           "rating": 6,
@@ -548,22 +565,6 @@
           "tmdbId": "1822888",
           "type": "movie",
           "duration": "57 min"
-        },
-        {
-          "title": "the eternal sunshine tour",
-          "synopsis": "La gira Eternal Sunshine (2026) sigue una narrativa de cinco actos centrada en Peaches—el personaje que Ariana Grande interpreta en su era visual Brighter Days Ahead—quien intenta escapar de un pasado traumático mediante la eliminación de recuerdos, el renacimiento cósmico y la reconexión con su niño interior.",
-          "rating": 9.3,
-          "year": "2026",
-          "genres": [
-            "Música"
-          ],
-          "cast": "Ariana Grande, Taya Shawki, Darrion Gallegos, Amanda LaCount, Kassidy Bright",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8y0M57UEaAnVBljFuYUHOFSIlpL.jpg",
-          "slug": "the-eternal-sunshine-tour",
-          "tmdbId": "1841136",
-          "type": "movie",
-          "duration": "102 min"
         }
       ]
     }
@@ -608,7 +609,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.56,
+          "rating": 7.55,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -747,7 +748,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.4,
+          "rating": 8.6,
           "year": "2026",
           "genres": [
             "Crimen",
