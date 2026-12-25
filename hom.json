@@ -111,6 +111,24 @@
   ],
   "seriesHero": [
     {
+      "title": "Harry Potter",
+      "synopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+      "rating": 7.2,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Fantasía",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Paapa Essiedu, Nick Frost",
+      "posterUrl": "https://image.tmdb.org/t/p/original/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+      "slug": "harry-potter",
+      "tmdbId": "224377",
+      "type": "series"
+    },
+    {
       "title": "Emily en París",
       "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
       "rating": 7.61,
@@ -124,6 +142,38 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "slug": "emily-en-paris",
       "tmdbId": "82596",
+      "type": "series"
+    },
+    {
+      "title": "Dexter: Resurrección",
+      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+      "rating": 8.56,
+      "year": "2025",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Misterio"
+      ],
+      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "slug": "dexter-resurreccion",
+      "tmdbId": "259909",
+      "type": "series"
+    },
+    {
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.9,
+      "year": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
       "type": "series"
     },
     {
@@ -145,23 +195,6 @@
       "type": "series"
     },
     {
-      "title": "Dexter: Resurrección",
-      "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.6,
-      "year": "2025",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
-      ],
-      "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "slug": "dexter-resurreccion",
-      "tmdbId": "259909",
-      "type": "series"
-    },
-    {
       "title": "Nocturno",
       "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
       "rating": 7.55,
@@ -176,39 +209,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "slug": "nocturno",
       "tmdbId": "292741",
-      "type": "series"
-    },
-    {
-      "title": "Frisco King",
-      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.6,
-      "year": "2026",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "slug": "frisco-king",
-      "tmdbId": "296244",
-      "type": "series"
-    },
-    {
-      "title": "Rompiendo el hielo",
-      "synopsis": "A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola... hasta que aparece Minato, que se empeña en derretir su muro de hielo.",
-      "rating": 8.54,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Drama"
-      ],
-      "cast": "Anna Nagase, Fuka Izumi, Shoya Chiba, Satoshi Inomata",
-      "posterUrl": "https://image.tmdb.org/t/p/original/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "slug": "rompiendo-el-hielo",
-      "tmdbId": "283428",
       "type": "series"
     }
   ],
@@ -576,6 +576,24 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Harry Potter",
+          "synopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+          "rating": 7.2,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Fantasía",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Paapa Essiedu, Nick Frost",
+          "posterUrl": "https://image.tmdb.org/t/p/original/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+          "slug": "harry-potter",
+          "tmdbId": "224377",
+          "type": "series"
+        },
+        {
           "title": "Maxton Hall: Un mundo entre nosotros",
           "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
           "rating": 8.28,
@@ -721,22 +739,6 @@
           "slug": "lisbon-noir",
           "tmdbId": "293940",
           "type": "series"
-        },
-        {
-          "title": "Sheriff Country",
-          "synopsis": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
-          "rating": 7.3,
-          "year": "2025",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Morena Baccarin, Matt Lauria, W. Earl Brown, Christopher Gorham, Michele Weaver",
-          "posterUrl": "https://image.tmdb.org/t/p/original/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
-          "slug": "sheriff-country",
-          "tmdbId": "253391",
-          "type": "series"
         }
       ]
     },
@@ -745,6 +747,24 @@
       "type": "series",
       "seeMoreSlug": "estrenos-series",
       "items": [
+        {
+          "title": "Harry Potter",
+          "synopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
+          "rating": 7.2,
+          "year": "2026",
+          "genres": [
+            "Ciencia ficción",
+            "Fantasía",
+            "Acción",
+            "Aventura"
+          ],
+          "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Paapa Essiedu, Nick Frost",
+          "posterUrl": "https://image.tmdb.org/t/p/original/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
+          "slug": "harry-potter",
+          "tmdbId": "224377",
+          "type": "series"
+        },
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
@@ -880,21 +900,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
           "slug": "ted-the-animated-series",
           "tmdbId": "291074",
-          "type": "series"
-        },
-        {
-          "title": "Quiztopía",
-          "synopsis": "En un Japón alternativo, la vida del presentador de un concurso mortal en el que se gana o se pierde todo se desmorona cuando unos rebeldes lo señalan como objetivo.",
-          "rating": 5.2,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "山田孝之, 倉科カナ, Riko Ishida, Koji Seto, 小池栄子",
-          "posterUrl": "https://image.tmdb.org/t/p/original/6YEFGkfyDTmqJkzM06A95cBoWoT.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lHJnbocsJXA0nwxdpnLpPrNePFJ.jpg",
-          "slug": "quiztopia",
-          "tmdbId": "283220",
           "type": "series"
         }
       ]
