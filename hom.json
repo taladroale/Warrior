@@ -19,6 +19,23 @@
       "duration": "165 min"
     },
     {
+      "title": "Dune: Parte tres",
+      "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+      "rating": 7.23,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "slug": "dune-parte-tres",
+      "tmdbId": "1170608",
+      "type": "movie",
+      "duration": "150 min"
+    },
+    {
       "title": "Las nuevas desventuras de Cliff Booth",
       "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
       "rating": 7.58,
@@ -37,21 +54,22 @@
       "duration": "141 min"
     },
     {
-      "title": "Dune: Parte tres",
-      "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-      "rating": 7.23,
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
         "Ciencia ficción",
+        "Acción",
         "Aventura"
       ],
-      "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "slug": "dune-parte-tres",
-      "tmdbId": "1170608",
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
       "type": "movie",
-      "duration": "150 min"
+      "duration": "145 min"
     },
     {
       "title": "Ray Gunn",
@@ -71,24 +89,6 @@
       "tmdbId": "940009",
       "type": "movie",
       "duration": "119 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
     },
     {
       "title": "La Odisea",
@@ -164,7 +164,7 @@
     {
       "title": "Nocturno",
       "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "rating": 7.56,
+      "rating": 7.55,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -176,22 +176,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
       "slug": "nocturno",
       "tmdbId": "292741",
-      "type": "series"
-    },
-    {
-      "title": "Rompiendo el hielo",
-      "synopsis": "A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola... hasta que aparece Minato, que se empeña en derretir su muro de hielo.",
-      "rating": 8.54,
-      "year": "2026",
-      "genres": [
-        "Animación",
-        "Drama"
-      ],
-      "cast": "Anna Nagase, Fuka Izumi, Shoya Chiba, Satoshi Inomata",
-      "posterUrl": "https://image.tmdb.org/t/p/original/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
-      "slug": "rompiendo-el-hielo",
-      "tmdbId": "283428",
       "type": "series"
     },
     {
@@ -209,6 +193,22 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "slug": "frisco-king",
       "tmdbId": "296244",
+      "type": "series"
+    },
+    {
+      "title": "Rompiendo el hielo",
+      "synopsis": "A Koyuki le cuesta relacionarse y le parece bien pasar sus años de instituto sola... hasta que aparece Minato, que se empeña en derretir su muro de hielo.",
+      "rating": 8.54,
+      "year": "2026",
+      "genres": [
+        "Animación",
+        "Drama"
+      ],
+      "cast": "Anna Nagase, Fuka Izumi, Shoya Chiba, Satoshi Inomata",
+      "posterUrl": "https://image.tmdb.org/t/p/original/n2DMlpO3DPqSmW1r8atuhcIgl7A.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ht6WUmez8cFbwlrFmGdjbYyn3RG.jpg",
+      "slug": "rompiendo-el-hielo",
+      "tmdbId": "283428",
       "type": "series"
     }
   ],
