@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:47:49Z",
+  "updatedAt": "2026-12-26T13:14:47Z",
   "source": "cine",
   "peliculas": {
     "11": {"slug": "la-guerra-de-las-galaxias"},
@@ -8338,6 +8338,7 @@
     "615": {"slug": "futurama"},
     "668": {"slug": "x-men-evolucion"},
     "931": {"slug": "he-man-y-los-amos-del-universo"},
+    "1018": {"slug": "bonanza"},
     "1100": {"slug": "como-conoci-a-tu-madre"},
     "1104": {"slug": "mad-men"},
     "1274": {"slug": "seis-pies-bajo-tierra"},
