@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T13:58:03Z",
+  "updatedAt": "2026-12-26T13:24:05Z",
   "source": "cuepro",
   "peliculas": {
     "11": {"slug": "la-guerra-de-las-galaxias"},
@@ -19826,6 +19826,7 @@
     "224285": {"slug": "la-isla-del-drama"},
     "224361": {"slug": "hysteria"},
     "224372": {"slug": "el-caballero-de-los-siete-reinos"},
+    "224377": {"slug": "harry-potter"},
     "224382": {"slug": "smartless-on-the-road"},
     "224387": {"slug": "la-reina-cleopatra"},
     "224414": {"slug": "tu-y-todo-lo-demas"},
