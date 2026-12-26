@@ -54,6 +54,24 @@
       "duration": "141 min"
     },
     {
+      "title": "La Odisea",
+      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
+      "rating": 8,
+      "year": "2026",
+      "genres": [
+        "Aventura",
+        "Acción",
+        "Fantasía"
+      ],
+      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
+      "slug": "la-odisea-1368337",
+      "tmdbId": "1368337",
+      "type": "movie",
+      "duration": "173 min"
+    },
+    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -89,24 +107,6 @@
       "tmdbId": "940009",
       "type": "movie",
       "duration": "119 min"
-    },
-    {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
-      "year": "2026",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
-      "type": "movie",
-      "duration": "173 min"
     }
   ],
   "seriesHero": [
@@ -129,22 +129,6 @@
       "type": "series"
     },
     {
-      "title": "Emily en París",
-      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "rating": 7.61,
-      "year": "2020",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
-      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "slug": "emily-en-paris",
-      "tmdbId": "82596",
-      "type": "series"
-    },
-    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "rating": 8.56,
@@ -162,24 +146,42 @@
       "type": "series"
     },
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.9,
+      "title": "Emily en París",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "rating": 7.61,
+      "year": "2020",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "slug": "emily-en-paris",
+      "tmdbId": "82596",
+      "type": "series"
+    },
+    {
+      "title": "Frisco King",
+      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "rating": 8.6,
       "year": "2026",
       "genres": [
-        "Drama"
+        "Crimen",
+        "Drama",
+        "Comedia"
       ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
+      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "slug": "frisco-king",
+      "tmdbId": "296244",
       "type": "series"
     },
     {
       "title": "12 12 12",
       "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-      "rating": 6.2,
+      "rating": 6.1,
       "year": "2026",
       "genres": [
         "Acción",
@@ -195,20 +197,18 @@
       "type": "series"
     },
     {
-      "title": "Nocturno",
-      "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-      "rating": 7.55,
+      "title": "A paso lento e intenso",
+      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+      "rating": 7.9,
       "year": "2026",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Misterio"
+        "Drama"
       ],
-      "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
-      "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
-      "slug": "nocturno",
-      "tmdbId": "292741",
+      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
+      "slug": "a-paso-lento-e-intenso",
+      "tmdbId": "256726",
       "type": "series"
     }
   ],
@@ -627,7 +627,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.55,
+          "rating": 7.58,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -636,7 +636,7 @@
           ],
           "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
           "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sGbaYFECaPLnwSsYijbek9UsTGY.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
           "slug": "nocturno",
           "tmdbId": "292741",
           "type": "series"
@@ -660,7 +660,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.2,
+          "rating": 6.1,
           "year": "2026",
           "genres": [
             "Acción",
