@@ -53,6 +53,23 @@
       "duration": "150 min"
     },
     {
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "rating": 7.46,
+      "year": "2026",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
+      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
+      "tmdbId": "1567605",
+      "type": "movie",
+      "duration": "115 min"
+    },
+    {
       "title": "Las nuevas desventuras de Cliff Booth",
       "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
       "rating": 7.58,
@@ -69,24 +86,6 @@
       "tmdbId": "1457866",
       "type": "movie",
       "duration": "141 min"
-    },
-    {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
-      "year": "2026",
-      "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
-      ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
-      "type": "movie",
-      "duration": "173 min"
     },
     {
       "title": "Spider-Man: Brand New Day",
@@ -159,6 +158,23 @@
       "type": "series"
     },
     {
+      "title": "Los crímenes de Åre",
+      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "rating": 6.69,
+      "year": "2025",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "slug": "los-crimenes-de-are",
+      "tmdbId": "224021",
+      "type": "series"
+    },
+    {
       "title": "Black Clover",
       "synopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá.",
       "rating": 8.49,
@@ -178,36 +194,19 @@
       "type": "series"
     },
     {
-      "title": "Frisco King",
-      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.44,
-      "year": "2026",
+      "title": "Ludwig",
+      "synopsis": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "rating": 6.3,
+      "year": "2024",
       "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
+        "Comedia",
+        "Drama"
       ],
-      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "slug": "frisco-king",
-      "tmdbId": "296244",
-      "type": "series"
-    },
-    {
-      "title": "Emily en París",
-      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "rating": 7.61,
-      "year": "2020",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
-      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "slug": "emily-en-paris",
-      "tmdbId": "82596",
+      "cast": "David Mitchell, Anna Maxwell Martin, Dipo Ola, Gerran Howell, Izuka Hoyle",
+      "posterUrl": "https://image.tmdb.org/t/p/original/okPERzZxAiVWbd3B9qFepxa2Vfq.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sjwF7hWN2FauC4ZyL2cfVM8DD35.jpg",
+      "slug": "ludwig",
+      "tmdbId": "243360",
       "type": "series"
     }
   ],
@@ -626,7 +625,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.53,
+          "rating": 7.52,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -659,7 +658,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.19,
+          "rating": 6.2,
           "year": "2026",
           "genres": [
             "Acción",
@@ -767,7 +766,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.44,
+          "rating": 8.2,
           "year": "2026",
           "genres": [
             "Crimen",
