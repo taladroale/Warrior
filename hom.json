@@ -144,39 +144,6 @@
       "type": "series"
     },
     {
-      "title": "Emily en París",
-      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
-      "rating": 7.61,
-      "year": "2020",
-      "genres": [
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
-      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "slug": "emily-en-paris",
-      "tmdbId": "82596",
-      "type": "series"
-    },
-    {
-      "title": "Frisco King",
-      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.44,
-      "year": "2026",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "slug": "frisco-king",
-      "tmdbId": "296244",
-      "type": "series"
-    },
-    {
       "title": "A paso lento e intenso",
       "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
       "rating": 7.9,
@@ -208,6 +175,39 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
       "slug": "black-clover",
       "tmdbId": "73223",
+      "type": "series"
+    },
+    {
+      "title": "Frisco King",
+      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "rating": 8.44,
+      "year": "2026",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "slug": "frisco-king",
+      "tmdbId": "296244",
+      "type": "series"
+    },
+    {
+      "title": "Emily en París",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "rating": 7.61,
+      "year": "2020",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "slug": "emily-en-paris",
+      "tmdbId": "82596",
       "type": "series"
     }
   ],
