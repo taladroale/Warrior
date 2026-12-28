@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:14:47Z",
+  "updatedAt": "2026-12-28T15:13:56Z",
   "source": "cine",
   "peliculas": {
     "11": {"slug": "la-guerra-de-las-galaxias"},
@@ -8369,6 +8369,7 @@
     "2022": {"slug": "the-batman"},
     "2085": {"slug": "coraje-el-perro-cobarde"},
     "2098": {"slug": "batman-la-serie-animada"},
+    "2122": {"slug": "los-reyes-de-la-colina"},
     "2131": {"slug": "daria"},
     "2190": {"slug": "south-park"},
     "2228": {"slug": "pinky-y-cerebro"},
