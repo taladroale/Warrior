@@ -19,21 +19,21 @@
       "duration": "165 min"
     },
     {
-      "title": "El Ángel Guardián",
-      "synopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
-      "rating": 8.35,
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "rating": 7.46,
       "year": "2026",
       "genres": [
-        "Acción",
-        "Suspenso"
+        "Fantasía",
+        "Comedia"
       ],
-      "cast": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp",
-      "posterUrl": "https://image.tmdb.org/t/p/original/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "slug": "el-angel-guardian",
-      "tmdbId": "1562642",
+      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
+      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
+      "tmdbId": "1567605",
       "type": "movie",
-      "duration": "90 min"
+      "duration": "115 min"
     },
     {
       "title": "Dune: Parte tres",
@@ -53,21 +53,21 @@
       "duration": "150 min"
     },
     {
-      "title": "Scrooge y los fantasmas de la Navidad",
-      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "rating": 7.46,
+      "title": "El Ángel Guardián",
+      "synopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+      "rating": 8.35,
       "year": "2026",
       "genres": [
-        "Fantasía",
-        "Comedia"
+        "Acción",
+        "Suspenso"
       ],
-      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
-      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
-      "tmdbId": "1567605",
+      "cast": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp",
+      "posterUrl": "https://image.tmdb.org/t/p/original/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+      "slug": "el-angel-guardian",
+      "tmdbId": "1562642",
       "type": "movie",
-      "duration": "115 min"
+      "duration": "90 min"
     },
     {
       "title": "Las nuevas desventuras de Cliff Booth",
@@ -126,6 +126,23 @@
       "type": "series"
     },
     {
+      "title": "Los crímenes de Åre",
+      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "rating": 6.69,
+      "year": "2025",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "slug": "los-crimenes-de-are",
+      "tmdbId": "224021",
+      "type": "series"
+    },
+    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "rating": 8.57,
@@ -143,6 +160,22 @@
       "type": "series"
     },
     {
+      "title": "Ludwig",
+      "synopsis": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
+      "rating": 6.3,
+      "year": "2024",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "David Mitchell, Anna Maxwell Martin, Dipo Ola, Gerran Howell, Izuka Hoyle",
+      "posterUrl": "https://image.tmdb.org/t/p/original/okPERzZxAiVWbd3B9qFepxa2Vfq.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/sjwF7hWN2FauC4ZyL2cfVM8DD35.jpg",
+      "slug": "ludwig",
+      "tmdbId": "243360",
+      "type": "series"
+    },
+    {
       "title": "A paso lento e intenso",
       "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
       "rating": 7.9,
@@ -155,23 +188,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
       "slug": "a-paso-lento-e-intenso",
       "tmdbId": "256726",
-      "type": "series"
-    },
-    {
-      "title": "Los crímenes de Åre",
-      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
-      "rating": 6.69,
-      "year": "2025",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
-      "slug": "los-crimenes-de-are",
-      "tmdbId": "224021",
       "type": "series"
     },
     {
@@ -191,22 +207,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
       "slug": "black-clover",
       "tmdbId": "73223",
-      "type": "series"
-    },
-    {
-      "title": "Ludwig",
-      "synopsis": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "rating": 6.3,
-      "year": "2024",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "David Mitchell, Anna Maxwell Martin, Dipo Ola, Gerran Howell, Izuka Hoyle",
-      "posterUrl": "https://image.tmdb.org/t/p/original/okPERzZxAiVWbd3B9qFepxa2Vfq.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sjwF7hWN2FauC4ZyL2cfVM8DD35.jpg",
-      "slug": "ludwig",
-      "tmdbId": "243360",
       "type": "series"
     }
   ],
