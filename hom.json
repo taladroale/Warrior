@@ -21,16 +21,15 @@
     {
       "title": "Digger",
       "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.5,
+      "rating": 7.4,
       "year": "2026",
       "genres": [
         "Comedia",
-        "Drama",
-        "Ciencia ficción"
+        "Drama"
       ],
       "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
       "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "slug": "digger",
       "tmdbId": "1248832",
       "type": "movie",
@@ -57,7 +56,7 @@
     {
       "title": "Scrooge y los fantasmas de la Navidad",
       "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "rating": 7.46,
+      "rating": 7.52,
       "year": "2026",
       "genres": [
         "Fantasía",
@@ -89,21 +88,21 @@
       "duration": "150 min"
     },
     {
-      "title": "El Ángel Guardián",
-      "synopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
-      "rating": 8.35,
+      "title": "Ahora los suegros son ellos",
+      "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "rating": 6.9,
       "year": "2026",
       "genres": [
-        "Acción",
-        "Suspenso"
+        "Comedia",
+        "Romance"
       ],
-      "cast": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp",
-      "posterUrl": "https://image.tmdb.org/t/p/original/4SGiw29f5tqLcfBIJV3Kv3bw73m.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "slug": "el-angel-guardian",
-      "tmdbId": "1562642",
+      "cast": "Ben Stiller, Ariana Grande, Robert De Niro, Skyler Gisondo, Teri Polo",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "slug": "ahora-los-suegros-son-ellos",
+      "tmdbId": "1400336",
       "type": "movie",
-      "duration": "90 min"
+      "duration": "105 min"
     }
   ],
   "seriesHero": [
@@ -126,23 +125,6 @@
       "type": "series"
     },
     {
-      "title": "Los crímenes de Åre",
-      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
-      "rating": 6.69,
-      "year": "2025",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
-      "slug": "los-crimenes-de-are",
-      "tmdbId": "224021",
-      "type": "series"
-    },
-    {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
       "rating": 8.57,
@@ -157,6 +139,23 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
+      "type": "series"
+    },
+    {
+      "title": "Los crímenes de Åre",
+      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+      "rating": 6.69,
+      "year": "2025",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Misterio"
+      ],
+      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
+      "slug": "los-crimenes-de-are",
+      "tmdbId": "224021",
       "type": "series"
     },
     {
@@ -175,28 +174,25 @@
       "type": "series"
     },
     {
-      "title": "Black Clover",
-      "synopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá.",
-      "rating": 8.49,
-      "year": "2017",
+      "title": "Emily en París",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "rating": 7.61,
+      "year": "2020",
       "genres": [
-        "Animación",
-        "Acción",
-        "Aventura",
-        "Ciencia ficción",
-        "Fantasía"
+        "Drama",
+        "Comedia"
       ],
-      "cast": "Gakuto Kajiwara, Nobunaga Shimazaki, Kana Yuuki, Junichi Suwabe, Genki Muro",
-      "posterUrl": "https://image.tmdb.org/t/p/original/p3rUhlE81nWxPqpPR8F2u7a01Tl.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
-      "slug": "black-clover",
-      "tmdbId": "73223",
+      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "slug": "emily-en-paris",
+      "tmdbId": "82596",
       "type": "series"
     },
     {
       "title": "Frisco King",
       "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.3,
+      "rating": 8.2,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -218,180 +214,175 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
-          "title": "Jimmy",
-          "synopsis": "Un recorrido por la vida del actor estadounidense James Stewart, cuya inspiradora historia de valentía, propósito y fe cautivará a todos.",
-          "rating": 8.55,
+          "title": "Ahora los suegros son ellos",
+          "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+          "rating": 6.9,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Ben Stiller, Ariana Grande, Robert De Niro, Skyler Gisondo, Teri Polo",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+          "slug": "ahora-los-suegros-son-ellos",
+          "tmdbId": "1400336",
+          "type": "movie",
+          "duration": "105 min"
+        },
+        {
+          "title": "La constelación del perro",
+          "synopsis": "En un mundo postapocalíptico, un virus aniquila a prácticamente toda la humanidad. Los supervivientes se enfrentan a unos carroñeros errantes llamados \"Segadores\". El protagonista, Hig, un piloto, sobrevivió a la gripe pero perdió a su mujer.",
+          "rating": 7.08,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Suspenso",
+            "Ciencia ficción"
+          ],
+          "cast": "Jacob Elordi, Josh Brolin, Margaret Qualley, Guy Pearce, Benedict Wong",
+          "posterUrl": "https://image.tmdb.org/t/p/original/yLF5V8Ca1cyp8avqABzTZuoHc2K.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+          "slug": "la-constelacion-del-perro",
+          "tmdbId": "1384216",
+          "type": "movie",
+          "duration": "119 min"
+        },
+        {
+          "title": "Soldado fantasma",
+          "synopsis": "Henry Fitzgerald, un agente gubernamental que vive apartado de la sociedad en Wyoming, diseña nuevos sistemas para una agencia de investigación armamentística. Cuando una firma de gestión de inversiones multimillonaria empieza a utilizar policías corruptos y mercenarios extranjeros para expulsar a los ganaderos de sus tierras, este veterano de los Boinas Verdes decide emplear sus prototipos de armas para ayudar a sus vecinos.",
+          "rating": 7.6,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Suspenso"
+          ],
+          "cast": "Jim Caviezel, Cameron Gayden, Olivia Thirlby, Shea Whigham, Beau Knapp",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tqiST8qoz4XIYfCDrNskNzlDNq5.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
+          "slug": "el-angel-guardian",
+          "tmdbId": "1562642",
+          "type": "movie",
+          "duration": "90 min"
+        },
+        {
+          "title": "Ballistic",
+          "synopsis": "Una madre desconsolada que trabaja en una fábrica de municiones descubre que la bala que mató a su hijo en Afganistán fue fabricada en su propia línea de montaje. Decidida a encontrar respuestas, se embarca en una peligrosa búsqueda de la verdad que la llevará a enfrentarse a la misma industria para la que trabaja y a los secretos detrás de la muerte de su hijo.",
+          "rating": 5.72,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Drama"
+          ],
+          "cast": "Lena Headey, Hamza Haq, Amybeth McNulty, Jordan Kronis, Enrico Colantoni",
+          "posterUrl": "https://image.tmdb.org/t/p/original/f8GUHZjNPSGLjUhi7HzVn9541bY.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hC11CgiCUdpCwG1I6dSY18nJXrP.jpg",
+          "slug": "ballistic",
+          "tmdbId": "1243741",
+          "type": "movie",
+          "duration": "91 min"
+        },
+        {
+          "title": "A Toda Madre",
+          "synopsis": "Cuando Martín se entera de que su madre se va a casar con Juan, el acosador que le atormentaba de niño, hace lo que cualquier hijo haría: sabotear la boda... acostándose con la madre de Juan.",
+          "rating": 8,
           "year": "2026",
           "genres": [
             "Drama",
+            "Comedia"
+          ],
+          "cast": "Hugo 'El Cojo Feliz', Ricardo Pérez, Lourdes Echevarría, Jaro Hernandez, Bombón Rodman",
+          "posterUrl": "https://image.tmdb.org/t/p/original/WMMSmmsZMqYsxYo88xD65IGLtu.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/uEPambGmvBah566FHlTRwCdegRu.jpg",
+          "slug": "a-toda-madre",
+          "tmdbId": "1661441",
+          "type": "movie",
+          "duration": "88 min"
+        },
+        {
+          "title": "Enjambre",
+          "synopsis": "Lluc  lo ha perdido todo cuando Alba  le ofrece una salida: integrarse en una aldea aislada donde un grupo de desheredados convive en aparente armonía. Lluc se agarra a esta segunda oportunidad, aprende a vivir bajo las normas comunitarias y encuentra el amor de Silvia. Pero el espejismo se resquebraja, revelando la perversión del sistema creado por Alba y los oscuros secretos de su origen. En su intento por recuperar su libertad, Lluc se juega lo único que le queda: su vida.",
+          "rating": 6.44,
+          "year": "2026",
+          "genres": [
+            "Suspenso",
+            "Misterio"
+          ],
+          "cast": "Pablo Molinero, María Maroto, Pablo Derqui, Gloria March, Marta Belenguer",
+          "posterUrl": "https://image.tmdb.org/t/p/original/kcRsKLIYiFI9L9F1ukhuRfImLPl.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/AlguUdXIzn6BWhBT4IrRXLEdIhR.jpg",
+          "slug": "enjambre",
+          "tmdbId": "1740328",
+          "type": "movie",
+          "duration": "100 min"
+        },
+        {
+          "title": "Secretos del deporte (Reino Unido): El milagro de Estambul",
+          "synopsis": "En la media parte de la final de la Liga de Campeones de 2005, el Liverpool perdía por 3-0. Lo que pasó después hizo historia, como recuerdan los jugadores en este documental.",
+          "rating": 7.1,
+          "year": "2026",
+          "genres": [
+            "Documental",
             "Historia"
           ],
-          "cast": "KJ Apa, Jason Alexander, Max Casella, Sarah Drew, Julian Works",
-          "posterUrl": "https://image.tmdb.org/t/p/original/xcMiTqj4kvSnUHhSLZ1WUvI9rzH.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
-          "slug": "jimmy",
-          "tmdbId": "1241478",
+          "cast": "Jamie Carragher, Steven Gerrard, Rafael Benítez, Jerzy Dudek, Didi Hamann",
+          "posterUrl": "https://image.tmdb.org/t/p/original/qh9NoE5FtvzS93WI03WslBgFN2U.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
+          "slug": "secretos-del-deporte-reino-unido-el-milagro-de-estambul",
+          "tmdbId": "1684244",
+          "type": "movie",
+          "duration": "78 min"
+        },
+        {
+          "title": "Licantropo",
+          "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
+          "rating": 7.63,
+          "year": "2026",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp, Vidal Arzoni, Ralph Ineson",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+          "slug": "licantropo",
+          "tmdbId": "1421903",
           "type": "movie",
           "duration": "120 min"
         },
         {
-          "title": "Gremlins: The Rough Cut",
-          "synopsis": "A previously thought lost original version of Joe Dante's 1984 horror/comedy classic Gremlins, recently re-discovered through a handful of VHS tapes. This version features approximately 40 minutes of extra footage that has never seen the light of day until now.",
-          "rating": 9.3,
-          "year": "1984",
-          "genres": [
-            "Terror",
-            "Comedia"
-          ],
-          "cast": "Zach Galligan, Phoebe Cates, Hoyt Axton, Frances Lee McCain, Corey Feldman",
-          "posterUrl": "https://image.tmdb.org/t/p/original/uqxiLpbyMa2zgOb6bRmFmFnzTB4.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/c71AMvhLiHUPPjr8oljMaZJovdn.jpg",
-          "slug": "gremlins-the-rough-cut",
-          "tmdbId": "1885310",
-          "type": "movie",
-          "duration": "174 min"
-        },
-        {
-          "title": "Made in Abyss: Mezameru Shinpi",
-          "synopsis": "Sequel to Made in Abyss: The Golden City of the Scorching Sun.",
-          "rating": 5.5,
+          "title": "Scrooge y los fantasmas de la Navidad",
+          "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+          "rating": 7.52,
           "year": "2026",
           "genres": [
-            "Animación",
-            "Ciencia ficción",
             "Fantasía",
-            "Aventura"
-          ],
-          "cast": "Miyu Tomita, Mariya Ise, Shiori Izawa, Misaki Kuno, Sumire Morohoshi",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7HfBlYDlMVaHnvd7NEpZLd8r7FO.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/7vZSK3hXn9fNiaij2YjvNXdwOUn.jpg",
-          "slug": "made-in-abyss-mezameru-shinpi",
-          "tmdbId": "1526917",
-          "type": "movie",
-          "duration": "71 min"
-        },
-        {
-          "title": "Las nuevas desventuras de Cliff Booth",
-          "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-          "rating": 7.58,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
-          "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-          "slug": "las-nuevas-desventuras-de-cliff-booth",
-          "tmdbId": "1457866",
-          "type": "movie",
-          "duration": "141 min"
-        },
-        {
-          "title": "Club Kid",
-          "synopsis": "Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora.",
-          "rating": 7.9,
-          "year": "2026",
-          "genres": [
-            "Drama",
             "Comedia"
           ],
-          "cast": "Jordan Firstman, Reggie Absolom, Cara Delevingne, Diego Calva, Kirby Howell-Baptiste",
-          "posterUrl": "https://image.tmdb.org/t/p/original/l4q1gziNMhpVQAzCIwmtbLSB1T9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
-          "slug": "club-kid",
-          "tmdbId": "1585239",
+          "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
+          "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+          "slug": "scrooge-y-los-fantasmas-de-la-navidad",
+          "tmdbId": "1567605",
           "type": "movie",
-          "duration": "122 min"
+          "duration": "115 min"
         },
         {
-          "title": "La venganza",
-          "synopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
-          "rating": 6,
+          "title": "Primetime",
+          "synopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
+          "rating": 6.64,
           "year": "2026",
           "genres": [
-            "Comedia",
             "Suspenso",
+            "Drama",
             "Crimen"
           ],
-          "cast": "Vanessa Aleksander, Izabela Kuna, Michał Żebrowski, Stanisław Linowski, Zuzanna Lit",
-          "posterUrl": "https://image.tmdb.org/t/p/original/tZUeXzgnQFtB8aeU87gEspDdQbb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/nTYNC5KMMr1hGjzox9Ihc7zAgQ2.jpg",
-          "slug": "la-venganza-1620334",
-          "tmdbId": "1620334",
+          "cast": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher, Bokeem Woodbine",
+          "posterUrl": "https://image.tmdb.org/t/p/original/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
+          "slug": "primetime",
+          "tmdbId": "1375441",
           "type": "movie",
-          "duration": "96 min"
-        },
-        {
-          "title": "Confinement",
-          "synopsis": "Embarazada y viuda desde hace poco, Stella es acogida por la familia de su difunto marido, con la que no tenía relación. Pero tras su generosidad se esconde algo profundamente inquietante, lo que lleva a Stella a luchar por su vida cuando la obsesión de ellos por su hijo aún no nacido se vuelve mortal. Cuando se ve obligada a quedarse hasta dar a luz, debe enfrentarse a la duda de si su hijo está maldito o si ella está perdiendo la cabeza.",
-          "rating": 5.8,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Terror"
-          ],
-          "cast": "Nathalie Emmanuel, Eloise Lovell Anderson, Charlie Hiscock, Ben Cura, Tina Gray",
-          "posterUrl": "https://image.tmdb.org/t/p/original/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
-          "slug": "confinement",
-          "tmdbId": "1742458",
-          "type": "movie",
-          "duration": "92 min"
-        },
-        {
-          "title": "Un mal partido",
-          "synopsis": "An overprotective father clashes with his daughter's boyfriend during a family trip, leading to comedic tension as he struggles to accept their relationship while trying to maintain control.",
-          "rating": 5,
-          "year": "2026",
-          "genres": [
-            "Familia",
-            "Comedia"
-          ],
-          "cast": "Mauricio Ochmann, Loreto Peralta, José Antonio Toledano, Ana Layevska, Roberto Duarte",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nBtMCF5cfXi2iNwKHddQROolhCZ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/6sSHexjMDwG6olP83BNWaqJRK1j.jpg",
-          "slug": "un-mal-partido",
-          "tmdbId": "1785139",
-          "type": "movie",
-          "duration": "94 min"
-        },
-        {
-          "title": "Pepita la pistolera",
-          "synopsis": "Ambientada en Mar del Plata en 1985, la trama narra el ascenso de una trabajadora sexual embarazada en los bajos fondos del mundo del crimen argentino.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Suspenso"
-          ],
-          "cast": "Luisana Lopilato, Claudio Tolcachir, Alberto Ajaka, Charo López, Marcelo Subiotto",
-          "posterUrl": "https://image.tmdb.org/t/p/original/BL6BX56y85VG0AbapEjV6qfaq3.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lsaJCdurouotrAijkGTLbu9K1hE.jpg",
-          "slug": "pepita-la-pistolera",
-          "tmdbId": "1634739",
-          "type": "movie",
-          "duration": "106 min"
-        },
-        {
-          "title": "El samurai y el prisionero",
-          "synopsis": "Basada en la novela de Honobu Yonezawa. Ambientada en el Japón del siglo XVI, sigue al señor Murashige Araki quien, sitiado en su castillo, enfrenta crímenes misteriosos y se alía con el estratega prisionero Kanbei Kuroda.",
-          "rating": 7.5,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Historia",
-            "Misterio"
-          ],
-          "cast": "本木雅弘, Masaki Suda, Yuriko Yoshitaka, Munetaka Aoki, 宮舘涼太",
-          "posterUrl": "https://image.tmdb.org/t/p/original/nx7cSoAKzEf0O6mqNbWhjjU9eRz.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/dk1EJbIBFKByf1ZyoAIm0GNRnl4.jpg",
-          "slug": "el-samurai-y-el-prisionero",
-          "tmdbId": "1620313",
-          "type": "movie",
-          "duration": "147 min"
+          "duration": "110 min"
         }
       ]
     },
@@ -417,6 +408,56 @@
           "duration": "125 min"
         },
         {
+          "title": "Misiones cruzadas 2",
+          "synopsis": "Justo cuando la vida vuelve a la normalidad, una misión secreta irrumpe en la vida de un ex agente y su esposa, una detective: recuperar un tesoro real perdido de la dinastía Joseon.",
+          "rating": 7.2,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Comedia"
+          ],
+          "cast": "황정민, 염정아, 정만식, 윤경호, 임성재",
+          "posterUrl": "https://image.tmdb.org/t/p/original/5c414htW0Cwhib9ORqZn7x9brHB.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/2L9USMyzeNsSNY3wjyBhrpYZOPS.jpg",
+          "slug": "misiones-cruzadas-2",
+          "tmdbId": "1579433",
+          "type": "movie",
+          "duration": "113 min"
+        },
+        {
+          "title": "Un partido aparte",
+          "synopsis": "Raghav, un antiguo jugador de críquet que se separa de su esposa Ria, se convierte en el entrenador de Armaan, una estrella del críquet en ascenso. Las complicaciones surgen cuando Ria siente algo por Armaan, creando un triángulo amoroso.",
+          "rating": 10,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Imran Khan, Bhumi Pednekar, Gurfateh Pirzada, Cyrus Sahukar, Gauahar Khan",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lg4QGn6ZbpQxMkAfjIBjmcbZy3M.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/rfe521QoAHqZteElMuI0PSOQEIb.jpg",
+          "slug": "un-partido-aparte",
+          "tmdbId": "1395907",
+          "type": "movie",
+          "duration": "119 min"
+        },
+        {
+          "title": "Licantropo",
+          "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
+          "rating": 7.63,
+          "year": "2026",
+          "genres": [
+            "Terror"
+          ],
+          "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp, Vidal Arzoni, Ralph Ineson",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+          "slug": "licantropo",
+          "tmdbId": "1421903",
+          "type": "movie",
+          "duration": "120 min"
+        },
+        {
           "title": "La venganza",
           "synopsis": "Una esposa une fuerzas con la examante de su marido, y la venganza de ambas se convierte en un viaje caótico pero entrañable hacia la amistad y la aceptación de una misma.",
           "rating": 6,
@@ -433,6 +474,45 @@
           "tmdbId": "1620334",
           "type": "movie",
           "duration": "96 min"
+        },
+        {
+          "title": "Angry Birds 3: La Pelicula",
+          "synopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [
+            "Aventura",
+            "Animación",
+            "Comedia",
+            "Familia",
+            "Ciencia ficción"
+          ],
+          "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+          "slug": "angry-birds-3-la-pelicula",
+          "tmdbId": "1300926",
+          "type": "movie",
+          "duration": "96 min"
+        },
+        {
+          "title": "Jumanji: Mundo abierto",
+          "synopsis": "Nuestros héroes ya han logrado escapar de las peligrosas selvas de Jumanji, pero esta vez Jumanji se libera de su consola y desata el caos en nuestro mundo.",
+          "rating": 6.81,
+          "year": "2026",
+          "genres": [
+            "Aventura",
+            "Comedia",
+            "Fantasía",
+            "Acción"
+          ],
+          "cast": "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan, Alex Wolff",
+          "posterUrl": "https://image.tmdb.org/t/p/original/bhR6ki6T9yfPkzxNAstM7ckWwOR.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/a8xudyesPoFALJ7l56MY27MJivu.jpg",
+          "slug": "jumanji-mundo-abierto",
+          "tmdbId": "1260649",
+          "type": "movie",
+          "duration": "121 min"
         },
         {
           "title": "Felicidades",
@@ -481,89 +561,6 @@
           "slug": "os-crentes",
           "tmdbId": "1760714",
           "type": "movie"
-        },
-        {
-          "title": "Dulce Destino",
-          "synopsis": "Lenore es una mujer felizmente casada que ha encontrado seguridad en su trabajo como contable en una gran empresa. Pero cuando a los 55 años no consigue el ascenso que esperaba, decide que es hora de hacer algo que siempre ha querido hacer: abrir su propia panadería, donde encuentra la verdadera felicidad.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Taraji P. Henson, Joey Bada$$, Aunjanue Ellis-Taylor, Russell Hornsby, Alexis Louder",
-          "posterUrl": "https://image.tmdb.org/t/p/original/aLAQ44kOXhO6wVDCLJQUR3YTkeI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-          "slug": "dulce-destino",
-          "tmdbId": "1559982",
-          "type": "movie",
-          "duration": "97 min"
-        },
-        {
-          "title": "El crucero de los ladrones",
-          "synopsis": "En un crucero, una corona de valor incalculable se convierte en el eje central de un peligroso juego de engaños, trasfondo del mayor atraco jamás visto en el mar.",
-          "rating": 3.2,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Drama"
-          ],
-          "cast": "Yami Gautam Dhar, Sunny Kaushal, Shreya Chaudhary, Sharad Kelkar, Indraneil Sengupta",
-          "posterUrl": "https://image.tmdb.org/t/p/original/2vODsBIz3bNp6kMaBQJDVEDM9D.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-          "slug": "el-crucero-de-los-ladrones",
-          "tmdbId": "1417487",
-          "type": "movie"
-        },
-        {
-          "title": "Vengadores: Doomsday",
-          "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-          "rating": 6.7,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd",
-          "posterUrl": "https://image.tmdb.org/t/p/original/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "slug": "vengadores-doomsday",
-          "tmdbId": "1003596",
-          "type": "movie",
-          "duration": "165 min"
-        },
-        {
-          "title": "Dune: Parte tres",
-          "synopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
-          "rating": 7.23,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Aventura"
-          ],
-          "cast": "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh, Rebecca Ferguson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/viQkjYdpKm73qDqx66f9xRIAwoI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "slug": "dune-parte-tres",
-          "tmdbId": "1170608",
-          "type": "movie",
-          "duration": "150 min"
-        },
-        {
-          "title": "The Chosen: The Three Kings",
-          "synopsis": "Sigue el viaje de los Tres Reyes a Belén siguiendo una señal profética que les lleva al descubrimiento del Rey recién nacido.",
-          "rating": 7.1,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Raj Bond, Sara Ann Burciaga, Taye Diggs, Piter Marek, Rahul Rai",
-          "posterUrl": "https://image.tmdb.org/t/p/original/8LwZEUVK6HRH5YZ0Xmtjh3jF5kS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
-          "slug": "the-chosen-the-three-kings",
-          "tmdbId": "1822888",
-          "type": "movie",
-          "duration": "57 min"
         }
       ]
     }
@@ -626,7 +623,7 @@
         {
           "title": "Nocturno",
           "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.52,
+          "rating": 7.48,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -643,7 +640,7 @@
         {
           "title": "Sticks: Cracks del golf",
           "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-          "rating": 7.38,
+          "rating": 7.4,
           "year": "2025",
           "genres": [
             "Comedia",
@@ -659,7 +656,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.13,
+          "rating": 6.3,
           "year": "2026",
           "genres": [
             "Acción",
@@ -767,7 +764,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.3,
+          "rating": 8.23,
           "year": "2026",
           "genres": [
             "Crimen",
