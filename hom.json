@@ -1,6 +1,24 @@
 {
   "movieHero": [
     {
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.31,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "tmdbId": "1300968",
+      "type": "movie",
+      "duration": "159 min"
+    },
+    {
       "title": "Vengadores: Doomsday",
       "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "rating": 6.7,
@@ -17,6 +35,24 @@
       "tmdbId": "1003596",
       "type": "movie",
       "duration": "165 min"
+    },
+    {
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.5,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
+      "type": "movie",
+      "duration": "129 min"
     },
     {
       "title": "Scrooge y los fantasmas de la Navidad",
@@ -68,42 +104,6 @@
       "tmdbId": "1562642",
       "type": "movie",
       "duration": "90 min"
-    },
-    {
-      "title": "Las nuevas desventuras de Cliff Booth",
-      "synopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
-      "rating": 7.58,
-      "year": "2026",
-      "genres": [
-        "Suspenso",
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Brad Pitt, Elizabeth Debicki, Scott Caan, Yahya Abdul-Mateen II, Carla Gugino",
-      "posterUrl": "https://image.tmdb.org/t/p/original/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "slug": "las-nuevas-desventuras-de-cliff-booth",
-      "tmdbId": "1457866",
-      "type": "movie",
-      "duration": "141 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
     }
   ],
   "seriesHero": [
@@ -160,22 +160,6 @@
       "type": "series"
     },
     {
-      "title": "Ludwig",
-      "synopsis": "John Taylor lives in quiet solitude, designing puzzles for a living, under the nom-de-plume of 'Ludwig'. When his identical twin, James, disappears off the face of the earth, John takes over his brother's identity in a quest to discover his whereabouts.",
-      "rating": 6.3,
-      "year": "2024",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "David Mitchell, Anna Maxwell Martin, Dipo Ola, Gerran Howell, Izuka Hoyle",
-      "posterUrl": "https://image.tmdb.org/t/p/original/okPERzZxAiVWbd3B9qFepxa2Vfq.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sjwF7hWN2FauC4ZyL2cfVM8DD35.jpg",
-      "slug": "ludwig",
-      "tmdbId": "243360",
-      "type": "series"
-    },
-    {
       "title": "A paso lento e intenso",
       "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
       "rating": 7.9,
@@ -207,6 +191,22 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
       "slug": "black-clover",
       "tmdbId": "73223",
+      "type": "series"
+    },
+    {
+      "title": "Emily en París",
+      "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
+      "rating": 7.61,
+      "year": "2020",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Lily Collins, Philippine Leroy-Beaulieu, Ashley Park, Lucas Bravo, Samuel Arnold",
+      "posterUrl": "https://image.tmdb.org/t/p/original/oNyz3A1cPzNbYYyCUlcXU96ZsDh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "slug": "emily-en-paris",
+      "tmdbId": "82596",
       "type": "series"
     }
   ],
@@ -609,7 +609,7 @@
         {
           "title": "Mono malo",
           "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-          "rating": 7.18,
+          "rating": 7.2,
           "year": "2024",
           "genres": [
             "Comedia",
@@ -642,7 +642,7 @@
         {
           "title": "Sticks: Cracks del golf",
           "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-          "rating": 7.37,
+          "rating": 7.38,
           "year": "2025",
           "genres": [
             "Comedia",
@@ -658,7 +658,7 @@
         {
           "title": "12 12 12",
           "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.2,
+          "rating": 6.13,
           "year": "2026",
           "genres": [
             "Acción",
@@ -766,7 +766,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.2,
+          "rating": 8.3,
           "year": "2026",
           "genres": [
             "Crimen",
