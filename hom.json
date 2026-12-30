@@ -19,23 +19,6 @@
       "duration": "159 min"
     },
     {
-      "title": "Digger",
-      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.4,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
-      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "slug": "digger",
-      "tmdbId": "1248832",
-      "type": "movie",
-      "duration": "129 min"
-    },
-    {
       "title": "Vengadores: Doomsday",
       "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "rating": 6.7,
@@ -54,21 +37,21 @@
       "duration": "165 min"
     },
     {
-      "title": "Scrooge y los fantasmas de la Navidad",
-      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "rating": 7.52,
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.4,
       "year": "2026",
       "genres": [
-        "Fantasía",
-        "Comedia"
+        "Comedia",
+        "Drama"
       ],
-      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
-      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
-      "tmdbId": "1567605",
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
       "type": "movie",
-      "duration": "115 min"
+      "duration": "129 min"
     },
     {
       "title": "Dune: Parte tres",
@@ -86,6 +69,23 @@
       "tmdbId": "1170608",
       "type": "movie",
       "duration": "150 min"
+    },
+    {
+      "title": "Scrooge y los fantasmas de la Navidad",
+      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
+      "rating": 7.52,
+      "year": "2026",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
+      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
+      "tmdbId": "1567605",
+      "type": "movie",
+      "duration": "115 min"
     },
     {
       "title": "Ahora los suegros son ellos",
@@ -142,6 +142,41 @@
       "type": "series"
     },
     {
+      "title": "From",
+      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
+      "rating": 8.49,
+      "year": "2022",
+      "genres": [
+        "Misterio",
+        "Drama",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "slug": "from",
+      "tmdbId": "124364",
+      "type": "series"
+    },
+    {
+      "title": "Frisco King",
+      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+      "rating": 8.23,
+      "year": "2026",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Comedia"
+      ],
+      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "slug": "frisco-king",
+      "tmdbId": "296244",
+      "type": "series"
+    },
+    {
       "title": "Los crímenes de Åre",
       "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
       "rating": 6.69,
@@ -159,21 +194,6 @@
       "type": "series"
     },
     {
-      "title": "A paso lento e intenso",
-      "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
-      "rating": 7.9,
-      "year": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
-      "posterUrl": "https://image.tmdb.org/t/p/original/5SzLNVXBqpukDEwYkkocXZy8dd.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/sBozS6tNw3g3yLXv7xQVKQjza2Z.jpg",
-      "slug": "a-paso-lento-e-intenso",
-      "tmdbId": "256726",
-      "type": "series"
-    },
-    {
       "title": "Emily en París",
       "synopsis": "Nuevas pasiones. Nuevas modas. ¿Nueva Emily? Una intrépida estadounidense experta en marketing alza el vuelo en la vida y el amor tras conseguir el trabajo de sus sueños en París.",
       "rating": 7.61,
@@ -187,23 +207,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
       "slug": "emily-en-paris",
       "tmdbId": "82596",
-      "type": "series"
-    },
-    {
-      "title": "Frisco King",
-      "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.2,
-      "year": "2026",
-      "genres": [
-        "Crimen",
-        "Drama",
-        "Comedia"
-      ],
-      "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "slug": "frisco-king",
-      "tmdbId": "296244",
       "type": "series"
     }
   ],
@@ -572,6 +575,56 @@
       "seeMoreSlug": "ultimas-series",
       "items": [
         {
+          "title": "Frisco King",
+          "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
+          "rating": 8.23,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+          "slug": "frisco-king",
+          "tmdbId": "296244",
+          "type": "series"
+        },
+        {
+          "title": "Dexter: Resurrección",
+          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
+          "rating": 8.57,
+          "year": "2025",
+          "genres": [
+            "Crimen",
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+          "slug": "dexter-resurreccion",
+          "tmdbId": "259909",
+          "type": "series"
+        },
+        {
+          "title": "Yellowjackets",
+          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
+          "rating": 7.4,
+          "year": "2021",
+          "genres": [
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
+          "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+          "slug": "yellowjackets",
+          "tmdbId": "117488",
+          "type": "series"
+        },
+        {
           "title": "Harry Potter",
           "synopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
           "rating": 7.2,
@@ -686,54 +739,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/vf3hKPv3HKcaqIo3VsxM6ztT31L.jpg",
           "slug": "los-ecos-de-parrish-station",
           "tmdbId": "301284",
-          "type": "series"
-        },
-        {
-          "title": "Eternally Yours",
-          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
-          "rating": 8.2,
-          "year": "2026",
-          "genres": [
-            "Comedia",
-            "Ciencia ficción",
-            "Fantasía"
-          ],
-          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
-          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-          "slug": "eternally-yours",
-          "tmdbId": "313630",
-          "type": "series"
-        },
-        {
-          "title": "Minami, abogada extraordinaria",
-          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
-          "rating": 7.3,
-          "year": "2026",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
-          "posterUrl": "https://image.tmdb.org/t/p/original/ax4KpZOjZ59hp6IjYNOfJMAYge0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/w7p0SUuixmEyf5a5wVKAgHNkh8e.jpg",
-          "slug": "minami-abogada-extraordinaria",
-          "tmdbId": "332713",
-          "type": "series"
-        },
-        {
-          "title": "Lisbon Noir",
-          "synopsis": "En Lisboa, un psicópata moderno arroja a sus víctimas desde rascacielos y sitios turísticos. Inspirado en el primer asesino en serie de Portugal, Diogo Alves.",
-          "rating": 5.3,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Pêpê Rapazote, Beatriz Godinho, Luís Filipe Eusébio, Mina El Hammani",
-          "posterUrl": "https://image.tmdb.org/t/p/original/t8pJgw27hci7eSQMsVwCiPeI7Lg.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/a5nhICZWrFXOXl18v47mDv9cUto.jpg",
-          "slug": "lisbon-noir",
-          "tmdbId": "293940",
           "type": "series"
         }
       ]
