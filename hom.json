@@ -1,24 +1,6 @@
 {
   "movieHero": [
     {
-      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
-      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
-      "rating": 7.31,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
-      "tmdbId": "1300968",
-      "type": "movie",
-      "duration": "159 min"
-    },
-    {
       "title": "Vengadores: Doomsday",
       "synopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
       "rating": 6.7,
@@ -35,23 +17,6 @@
       "tmdbId": "1003596",
       "type": "movie",
       "duration": "165 min"
-    },
-    {
-      "title": "Digger",
-      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.4,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
-      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "slug": "digger",
-      "tmdbId": "1248832",
-      "type": "movie",
-      "duration": "129 min"
     },
     {
       "title": "Dune: Parte tres",
@@ -71,6 +36,41 @@
       "duration": "150 min"
     },
     {
+      "title": "Los Juegos del Hambre: Amanecer en la cosecha",
+      "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
+      "rating": 7.31,
+      "year": "2026",
+      "genres": [
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
+      ],
+      "cast": "Joseph Zada, Mckenna Grace, Ralph Fiennes, Jesse Plemons, Glenn Close",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8K4lZ5oepk3kArMWfQuqSegxSRe.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "slug": "los-juegos-del-hambre-amanecer-en-la-cosecha",
+      "tmdbId": "1300968",
+      "type": "movie",
+      "duration": "159 min"
+    },
+    {
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.4,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
+      "type": "movie",
+      "duration": "129 min"
+    },
+    {
       "title": "Ahora los suegros son ellos",
       "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
       "rating": 6.9,
@@ -88,21 +88,22 @@
       "duration": "105 min"
     },
     {
-      "title": "Scrooge y los fantasmas de la Navidad",
-      "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-      "rating": 7.52,
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
-        "Fantasía",
-        "Comedia"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
-      "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "slug": "scrooge-y-los-fantasmas-de-la-navidad",
-      "tmdbId": "1567605",
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
       "type": "movie",
-      "duration": "115 min"
+      "duration": "145 min"
     }
   ],
   "seriesHero": [
@@ -127,7 +128,7 @@
     {
       "title": "Dexter: Resurrección",
       "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-      "rating": 8.57,
+      "rating": 8.6,
       "year": "2025",
       "genres": [
         "Crimen",
@@ -139,23 +140,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
       "slug": "dexter-resurreccion",
       "tmdbId": "259909",
-      "type": "series"
-    },
-    {
-      "title": "Los crímenes de Åre",
-      "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
-      "rating": 6.69,
-      "year": "2025",
-      "genres": [
-        "Drama",
-        "Crimen",
-        "Misterio"
-      ],
-      "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Pia Johansson",
-      "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/mQqJNXIBDCWXgTmwvJV7kEgnDpW.jpg",
-      "slug": "los-crimenes-de-are",
-      "tmdbId": "224021",
       "type": "series"
     },
     {
@@ -177,26 +161,25 @@
       "type": "series"
     },
     {
-      "title": "Solo asesinatos en el edificio",
-      "synopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
-      "rating": 8.4,
-      "year": "2021",
+      "title": "Sticks: Cracks del golf",
+      "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
+      "rating": 7.4,
+      "year": "2025",
       "genres": [
         "Comedia",
-        "Misterio",
-        "Crimen"
+        "Drama"
       ],
-      "cast": "Steve Martin, Martin Short, Selena Gómez",
-      "posterUrl": "https://image.tmdb.org/t/p/original/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
-      "slug": "solo-asesinatos-en-el-edificio",
-      "tmdbId": "107113",
+      "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
+      "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "slug": "sticks-cracks-del-golf",
+      "tmdbId": "248830",
       "type": "series"
     },
     {
       "title": "Frisco King",
       "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-      "rating": 8.23,
+      "rating": 8.3,
       "year": "2026",
       "genres": [
         "Crimen",
@@ -209,6 +192,25 @@
       "slug": "frisco-king",
       "tmdbId": "296244",
       "type": "series"
+    },
+    {
+      "title": "Black Clover",
+      "synopsis": "La historia de Black Clover nos pone en la piel de un joven llamado Asta, el cual quiere convertirse en el mago más grande del reino. Sin embargo, hay un inconveniente: ¡no puede usar magia! Por suerte, Asta recibe el grimorio trébol de cinco hojas, que le otorga el poder de la anti-magia. ¿Puede alguien carente de magia convertirse en el Rey Hechicero? Una cosa está clara, Asta nunca se rendirá.",
+      "rating": 8.49,
+      "year": "2017",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Aventura",
+        "Ciencia ficción",
+        "Fantasía"
+      ],
+      "cast": "Gakuto Kajiwara, Nobunaga Shimazaki, Kana Yuuki, Junichi Suwabe, Genki Muro",
+      "posterUrl": "https://image.tmdb.org/t/p/original/p3rUhlE81nWxPqpPR8F2u7a01Tl.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/oUsm3pq6rUga7lVGQFS3g84etVE.jpg",
+      "slug": "black-clover",
+      "tmdbId": "73223",
+      "type": "series"
     }
   ],
   "movieSections": [
@@ -217,6 +219,40 @@
       "type": "movie",
       "seeMoreSlug": "ultimas",
       "items": [
+        {
+          "title": "Verão da Lata",
+          "synopsis": "In 1987, two police officers with polar-opposite personalities must team up for the biggest case of their lives when thousands of cans filled with marijuana wash up on Brazilian beaches, threatening to plunge the country into total chaos.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Samantha Schmütz, Babu Santana, Alane Dias, Igor Jansen, Polly Marinho",
+          "posterUrl": "https://image.tmdb.org/t/p/original/xQV8Rjf0DllRgvZ97QeKlsTCQk5.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/17s3t5aBef5UdmXfhT4022inUeM.jpg",
+          "slug": "verao-da-lata",
+          "tmdbId": "1587351",
+          "type": "movie",
+          "duration": "85 min"
+        },
+        {
+          "title": "King",
+          "synopsis": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+          "rating": 5.7,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Suspenso"
+          ],
+          "cast": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर, Jackie Shroff",
+          "posterUrl": "https://image.tmdb.org/t/p/original/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg",
+          "slug": "king-1145110",
+          "tmdbId": "1145110",
+          "type": "movie",
+          "duration": "197 min"
+        },
         {
           "title": "Ahora los suegros son ellos",
           "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
@@ -352,41 +388,6 @@
           "tmdbId": "1421903",
           "type": "movie",
           "duration": "120 min"
-        },
-        {
-          "title": "Scrooge y los fantasmas de la Navidad",
-          "synopsis": "Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-          "rating": 7.52,
-          "year": "2026",
-          "genres": [
-            "Fantasía",
-            "Comedia"
-          ],
-          "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Ian McKellen, Andrea Riseborough",
-          "posterUrl": "https://image.tmdb.org/t/p/original/gnG15MkiNeObCoPbHcLUX4zrNWh.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-          "slug": "scrooge-y-los-fantasmas-de-la-navidad",
-          "tmdbId": "1567605",
-          "type": "movie",
-          "duration": "115 min"
-        },
-        {
-          "title": "Primetime",
-          "synopsis": "En 2006, Chris Hansen, presentador de *To Catch a Predator*, se propone hacer historia en la televisión.",
-          "rating": 6.64,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Drama",
-            "Crimen"
-          ],
-          "cast": "Robert Pattinson, Merritt Wever, Skyler Gisondo, Matthew Maher, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/vuhUSvoR20hbYqOdjPCAVobFdbA.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-          "slug": "primetime",
-          "tmdbId": "1375441",
-          "type": "movie",
-          "duration": "110 min"
         }
       ]
     },
@@ -519,6 +520,23 @@
           "duration": "121 min"
         },
         {
+          "title": "King",
+          "synopsis": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+          "rating": 5.7,
+          "year": "2026",
+          "genres": [
+            "Acción",
+            "Suspenso"
+          ],
+          "cast": "Shah Rukh Khan, Suhana Khan, Deepika Padukone, अनिल कपूर, Jackie Shroff",
+          "posterUrl": "https://image.tmdb.org/t/p/original/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/tInyP783MTHruydmJMSo7mfag1U.jpg",
+          "slug": "king-1145110",
+          "tmdbId": "1145110",
+          "type": "movie",
+          "duration": "197 min"
+        },
+        {
           "title": "Felicidades",
           "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
           "rating": 7.5,
@@ -550,21 +568,6 @@
           "tmdbId": "1393964",
           "type": "movie",
           "duration": "99 min"
-        },
-        {
-          "title": "Os Crentes",
-          "synopsis": "",
-          "rating": 0,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Felipe Simas, Marco Luque, Malu Valle, Dan Mendes, Pretha Sousa",
-          "posterUrl": "https://image.tmdb.org/t/p/original/2CBuuC4fjo29RoOzW3yZLQ3hmZP.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/gRpWVmb5biD2nkBLy9rxnhSvupk.jpg",
-          "slug": "os-crentes",
-          "tmdbId": "1760714",
-          "type": "movie"
         }
       ]
     }
@@ -578,7 +581,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.23,
+          "rating": 8.3,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -595,7 +598,7 @@
         {
           "title": "Dexter: Resurrección",
           "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.57,
+          "rating": 8.6,
           "year": "2025",
           "genres": [
             "Crimen",
@@ -612,7 +615,7 @@
         {
           "title": "Yellowjackets",
           "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
+          "rating": 7.43,
           "year": "2021",
           "genres": [
             "Drama",
@@ -770,7 +773,7 @@
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.23,
+          "rating": 8.3,
           "year": "2026",
           "genres": [
             "Crimen",
@@ -835,8 +838,8 @@
           "year": "2026",
           "genres": [],
           "cast": "Adela Micha",
-          "posterUrl": "https://image.tmdb.org/t/p/original/cN26jthgkprVTUOtoQsafuhnQQ7.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2uZeCrSksjdlXjZXlVD9Ykabxx1.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rOAOa49GG0eXyGG400Nq7tyZaDw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/cpUPXsazI0qThSRNopm0QA8726V.jpg",
           "slug": "secreto-millonario",
           "tmdbId": "344510",
           "type": "series"
