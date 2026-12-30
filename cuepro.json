@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:24:05Z",
+  "updatedAt": "2026-12-30T13:34:26Z",
   "source": "cuepro",
   "peliculas": {
     "11": {"slug": "la-guerra-de-las-galaxias"},
@@ -15393,6 +15393,7 @@
     "1259735": {"slug": "persona"},
     "1260040": {"slug": "broken-lance"},
     "1260345": {"slug": "the-way-my-way"},
+    "1260649": {"slug": "jumanji-en-el-mundo-real"},
     "1260916": {"slug": "el-viaje-2"},
     "1260944": {"slug": "dark-feathers-dance-of-the-geisha"},
     "1261049": {"slug": "the-opera-arie-per-un-eclissi"},
@@ -16906,6 +16907,7 @@
     "1577457": {"slug": "franco-battiato-il-lungo-viaggio"},
     "1577498": {"slug": "despues-de-kim"},
     "1578488": {"slug": "encontrando-la-navidad"},
+    "1579433": {"slug": "misiones-cruzadas-2"},
     "1579471": {"slug": "calcinacion"},
     "1580353": {"slug": "el-falsecuestro"},
     "1580803": {"slug": "susana-y-elvira-sin-plan-b"},
@@ -17166,6 +17168,7 @@
     "1739320": {"slug": "racing-heart"},
     "1739632": {"slug": "jurassic-sharks"},
     "1739960": {"slug": "jared-leto-hollywood-s-dark-secret"},
+    "1740328": {"slug": "enjambre"},
     "1740877": {"slug": "storm-on-sesame-street"},
     "1741201": {"slug": "chomphu-dek-hai-thi-thuk-luem"},
     "1741207": {"slug": "la-maldicion-del-tiburon"},
