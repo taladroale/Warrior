@@ -71,23 +71,6 @@
       "duration": "129 min"
     },
     {
-      "title": "Ahora los suegros son ellos",
-      "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
-      "rating": 6.9,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Romance"
-      ],
-      "cast": "Ben Stiller, Ariana Grande, Robert De Niro, Skyler Gisondo, Teri Polo",
-      "posterUrl": "https://image.tmdb.org/t/p/original/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-      "slug": "ahora-los-suegros-son-ellos",
-      "tmdbId": "1400336",
-      "type": "movie",
-      "duration": "105 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -104,6 +87,23 @@
       "tmdbId": "969681",
       "type": "movie",
       "duration": "145 min"
+    },
+    {
+      "title": "Ahora los suegros son ellos",
+      "synopsis": "Henry, hijo de Greg y Pam Focker, se enfrenta al caos familiar cuando decide casarse con una mujer de carácter fuerte que parece ser totalmente incompatible con él.",
+      "rating": 6.9,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "cast": "Ben Stiller, Ariana Grande, Robert De Niro, Skyler Gisondo, Teri Polo",
+      "posterUrl": "https://image.tmdb.org/t/p/original/zjjjbiDmCNl3Yjxefc9PgwTxaKL.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
+      "slug": "ahora-los-suegros-son-ellos",
+      "tmdbId": "1400336",
+      "type": "movie",
+      "duration": "105 min"
     }
   ],
   "seriesHero": [
@@ -397,6 +397,23 @@
       "seeMoreSlug": "estrenos",
       "items": [
         {
+          "title": "The 12 Dates of Christmas",
+          "synopsis": "Christina ha dedicado toda su energía a su carrera a costa de su vida sentimental. Acude a 12 citas en las 12 semanas previas a la Navidad con la esperanza de encontrar al hombre ideal.",
+          "rating": 0,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Romance"
+          ],
+          "cast": "Lucy Hale, Ian Harding, Greer Grammer, Paul Ben-Victor, Kahyun Kim",
+          "posterUrl": "https://image.tmdb.org/t/p/original/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/uRVWQyHPmkyKmjjkPQRO0Q475II.jpg",
+          "slug": "the-12-dates-of-christmas",
+          "tmdbId": "1600653",
+          "type": "movie",
+          "duration": "96 min"
+        },
+        {
           "title": "Mr. Irrelevant: La historia de John Tuggle",
           "synopsis": "La historia real de John Tuggle, quien recibió el título tras ser la última elección de la última ronda del draft de la NFL de 1983.",
           "rating": 0,
@@ -551,23 +568,6 @@
           "tmdbId": "1619544",
           "type": "movie",
           "duration": "86 min"
-        },
-        {
-          "title": "After the Silence",
-          "synopsis": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
-          "rating": 7.08,
-          "year": "2026",
-          "genres": [
-            "Misterio",
-            "Suspenso"
-          ],
-          "cast": "Dónall Ó Héalai, Tracy Spiridakos, Andy Richter, Kevin Pollak, Կարեն Կարագուլյան",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9Iz5KhFlc46UxvxteAcBliwkdXy.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/lwMiVCUkNjtiz1kC4YtKBxio8UI.jpg",
-          "slug": "after-the-silence",
-          "tmdbId": "1393964",
-          "type": "movie",
-          "duration": "99 min"
         }
       ]
     }
@@ -578,6 +578,114 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "Legítima defensa",
+          "synopsis": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
+          "rating": 7.8,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Misterio"
+          ],
+          "cast": "Milo Callaghan, Lana Parrilla, Madison Iseman, P.J. Byrne, Merle Dandridge",
+          "posterUrl": "https://image.tmdb.org/t/p/original/pvQt3LEajjXmpVZwrlypPcYY0yz.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hDJbcLaY3YU7BaJDVE70gMyOdV6.jpg",
+          "slug": "the-rainmaker",
+          "tmdbId": "256711",
+          "type": "series"
+        },
+        {
+          "title": "Los crímenes de Åre",
+          "synopsis": "Una policía de Estocolmo sometida a una investigación interna se va a una estación de esquí para desconectar, pero la desaparición de una chica la obliga a volver al trabajo.",
+          "rating": 6.65,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Crimen",
+            "Misterio"
+          ],
+          "cast": "Carla Sehn, Kardo Razzazi, Charlie Gustafsson, Francisco Sobrado, Maxida Märak",
+          "posterUrl": "https://image.tmdb.org/t/p/original/lMmD68IHT4XnWMXEmoC4hrbzMfN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/jTR4on48eFFDwrwW3vKxZ5VNIoC.jpg",
+          "slug": "los-crimenes-de-are",
+          "tmdbId": "224021",
+          "type": "series"
+        },
+        {
+          "title": "Sheriff Country",
+          "synopsis": "Mickey Fox investiga actividades criminales y patrulla las calles de la pequeña ciudad de Edgewater mientras lidia con su padre ex-convicto y un misterioso incidente que involucra a su caprichosa hija.",
+          "rating": 7.3,
+          "year": "2025",
+          "genres": [
+            "Drama",
+            "Crimen"
+          ],
+          "cast": "Morena Baccarin, Matt Lauria, W. Earl Brown, Christopher Gorham, Michele Weaver",
+          "posterUrl": "https://image.tmdb.org/t/p/original/uSSzKMBWVxcXDrgBf2sFngOPjhg.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg",
+          "slug": "sheriff-country",
+          "tmdbId": "253391",
+          "type": "series"
+        },
+        {
+          "title": "Minami, abogada extraordinaria",
+          "synopsis": "Con una memoria prodigiosa y una perspectiva única, Minami se enfrenta a retos dentro y fuera de los tribunales como abogada novata con trastorno del espectro autista",
+          "rating": 7.06,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "芦田愛菜, Fumiya Takahashi, 細田佳央太, 久保史緒里, 柿原りんか",
+          "posterUrl": "https://image.tmdb.org/t/p/original/loGUdp0KQWIkh4b82Wb1ElLUYEQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/q1yKEe2M8kROWpJ4BTMqpmnIfAG.jpg",
+          "slug": "minami-abogada-extraordinaria",
+          "tmdbId": "332713",
+          "type": "series"
+        },
+        {
+          "title": "Así es Florida, tío",
+          "synopsis": "Esta serie de comedia nocturna destaca las historias más impactantes del Estado del Sol, recreadas por algunos de los favoritos de Hollywood.",
+          "rating": 5.5,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Drama"
+          ],
+          "cast": "Stephen Root, Danny McBride",
+          "posterUrl": "https://image.tmdb.org/t/p/original/9iqnF9VuG9FNDJPpQ9Mfo9a7gr0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/hbWqmgF9NYU2ATBWqvhLnOCeW2V.jpg",
+          "slug": "asi-es-florida-tio",
+          "tmdbId": "273801",
+          "type": "series"
+        },
+        {
+          "title": "A paso lento e intenso",
+          "synopsis": "El mundo de la farándula en Corea se mantuvo a flote durante años de represiones y miedo, con la esperanza de alcanzar la gloria en su lucha por salvar su profesión.",
+          "rating": 8.1,
+          "year": "2026",
+          "genres": [
+            "Drama"
+          ],
+          "cast": "Song Hye-kyo, 공유, 김설현, 차승원, 이하늬",
+          "posterUrl": "https://image.tmdb.org/t/p/original/6OxqITejrxUF0VaxuzGxeieBZD.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
+          "slug": "a-paso-lento-e-intenso",
+          "tmdbId": "256726",
+          "type": "series"
+        },
+        {
+          "title": "Secreto Millonario",
+          "synopsis": "En este reality de estrategia y engaño, doce famosos deben descubrir quién es el millonario que se esconde entre ellos para quedarse con el dinero y ganar el juego.",
+          "rating": 7,
+          "year": "2026",
+          "genres": [],
+          "cast": "Adela Micha",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rOAOa49GG0eXyGG400Nq7tyZaDw.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/cpUPXsazI0qThSRNopm0QA8726V.jpg",
+          "slug": "secreto-millonario",
+          "tmdbId": "344510",
+          "type": "series"
+        },
         {
           "title": "Frisco King",
           "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
@@ -626,123 +734,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
           "slug": "yellowjackets",
           "tmdbId": "117488",
-          "type": "series"
-        },
-        {
-          "title": "Harry Potter",
-          "synopsis": "Harry Potter no tiene nada de especial, o al menos eso es lo que le dice su tía Petunia. Pero cuando llega una misteriosa carta de admisión en el Colegio Hogwarts de Magia y Hechicería se abre la puerta a un mundo oculto de magia, amistad y aventura. Sin embargo, tras los muros encantados de Hogwarts se esconden oscuros secretos. Harry debe encontrar el coraje para demostrar su valía frente al mago más oscuro de todos.",
-          "rating": 7.2,
-          "year": "2026",
-          "genres": [
-            "Ciencia ficción",
-            "Fantasía",
-            "Acción",
-            "Aventura"
-          ],
-          "cast": "Dominic McLaughlin, Arabella Stanton, Alastair Stout, Paapa Essiedu, Nick Frost",
-          "posterUrl": "https://image.tmdb.org/t/p/original/a2GxWR4986mkv2xBsl4xrf85eHj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/8wWi0uWbHlsp2L304PnRI4CgeHY.jpg",
-          "slug": "harry-potter",
-          "tmdbId": "224377",
-          "type": "series"
-        },
-        {
-          "title": "Maxton Hall: Un mundo entre nosotros",
-          "synopsis": "Ruby Bell, una estudiante becada, se convierte en testigo de un secreto explosivo en la escuela privada de Maxton Hall. Este inconveniente hará que James Beaufort, un heredero millonario tremendamente arrogante, se vea obligado a lidiar con ella. Y es que para bien o para mal, James está decidido a silenciarla, pero su enfrentamiento enciende una chispa inesperada entre ambos.",
-          "rating": 8.28,
-          "year": "2024",
-          "genres": [
-            "Drama"
-          ],
-          "cast": "Damian Hardung, Harriet Herbig-Matten, Sonja Weißer, Fedja van Huêt",
-          "posterUrl": "https://image.tmdb.org/t/p/original/zFiAQUrWfD0xdQzyMLDEqsKIHVQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/rKL1oWbuC1rfMCg6sSsWlqHPPem.jpg",
-          "slug": "maxton-hall-die-welt-zwischen-uns",
-          "tmdbId": "250670",
-          "type": "series"
-        },
-        {
-          "title": "Mono malo",
-          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
-          "rating": 7.2,
-          "year": "2024",
-          "genres": [
-            "Comedia",
-            "Crimen"
-          ],
-          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-          "slug": "mono-malo",
-          "tmdbId": "130853",
-          "type": "series"
-        },
-        {
-          "title": "Nocturno",
-          "synopsis": "Cuando una víctima del famoso asesino en serie Jurek Walter reaparece viva de manera inesperada, el inspector Jonah Lynn inicia una carrera contrarreloj para encontrar a la única persona que sigue desaparecida, mientras que su protegida, Saga Bauer, se infiltra para obtener respuestas directamente del asesino.",
-          "rating": 7.52,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Stephen Graham, Liev Schreiber, Zazie Beetz, Chrissy Metz, Gary Carr",
-          "posterUrl": "https://image.tmdb.org/t/p/original/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/sWahRDCekZhfmLfO6N9CAgRHuWz.jpg",
-          "slug": "nocturno",
-          "tmdbId": "292741",
-          "type": "series"
-        },
-        {
-          "title": "Sticks: Cracks del golf",
-          "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-          "rating": 7.39,
-          "year": "2025",
-          "genres": [
-            "Comedia",
-            "Drama"
-          ],
-          "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
-          "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-          "slug": "sticks-cracks-del-golf",
-          "tmdbId": "248830",
-          "type": "series"
-        },
-        {
-          "title": "12 12 12",
-          "synopsis": "Un robo lleva 12 meses de planificación y 12 horas de ejecución. Y, si no se atrapa al ladrón al cabo de 12 días, ya no se lo atrapa. A través de tres frenéticas líneas temporales, un agente del FBI y un delincuente habitual juegan al gato y el ratón por toda Europa con resultados fatales.",
-          "rating": 6.27,
-          "year": "2026",
-          "genres": [
-            "Acción",
-            "Aventura",
-            "Crimen",
-            "Drama"
-          ],
-          "cast": "Anthony Mackie, Jamie Dornan, Jack Kesy, Agathe Rousselle, Sallie Harmsen",
-          "posterUrl": "https://image.tmdb.org/t/p/original/wqiJp937rgCXf2eZRTo5m5dhpp2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg",
-          "slug": "12-12-12",
-          "tmdbId": "254630",
-          "type": "series"
-        },
-        {
-          "title": "Los Ecos de Parrish Station",
-          "synopsis": "Georgia Cooke investiga los asesinatos de científicos con un superviviente. Su investigación sobre los elementos ocultos lo pone todo en riesgo. 37 años después, nuevos asesinatos la obligan a volver a vivir el horror de Parrish Station.",
-          "rating": 6,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Mia Wasikowska, Xavier Samuel, Heather Mitchell, Doris Younane, Alex Malone",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9XfUjpDmFKLG9EYLzSTX2jj5JR8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vf3hKPv3HKcaqIo3VsxM6ztT31L.jpg",
-          "slug": "los-ecos-de-parrish-station",
-          "tmdbId": "301284",
           "type": "series"
         }
       ]
@@ -847,7 +838,7 @@
         {
           "title": "Más allá de la sociedad",
           "synopsis": "La historia del vuelo 571 no terminó el día en que los supervivientes fueron rescatados de los Andes. Para ellos, y para las familias de quienes no regresaron, lo más difícil estaba a punto de empezar. Mientras el silencio se imponía entre los protagonistas, el resto del mundo no dejó de intentar comprender lo ocurrido a través de libros, películas y documentales. Pero ¿cómo se reconstruye una vida después de una tragedia así?",
-          "rating": 8.5,
+          "rating": 8,
           "year": "2026",
           "genres": [
             "Documental"
