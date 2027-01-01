@@ -36,6 +36,23 @@
       "duration": "150 min"
     },
     {
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.4,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
+      "type": "movie",
+      "duration": "129 min"
+    },
+    {
       "title": "Los Juegos del Hambre: Amanecer en la cosecha",
       "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "rating": 7.31,
@@ -54,21 +71,22 @@
       "duration": "159 min"
     },
     {
-      "title": "Digger",
-      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.4,
+      "title": "Spider-Man: Brand New Day",
+      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
+      "rating": 8.5,
       "year": "2026",
       "genres": [
-        "Comedia",
-        "Drama"
+        "Ciencia ficción",
+        "Acción",
+        "Aventura"
       ],
-      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
-      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "slug": "digger",
-      "tmdbId": "1248832",
+      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
+      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
+      "slug": "spider-man-brand-new-day",
+      "tmdbId": "969681",
       "type": "movie",
-      "duration": "129 min"
+      "duration": "145 min"
     },
     {
       "title": "La Odisea",
@@ -87,24 +105,6 @@
       "tmdbId": "1368337",
       "type": "movie",
       "duration": "173 min"
-    },
-    {
-      "title": "Spider-Man: Brand New Day",
-      "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
-      "rating": 8.5,
-      "year": "2026",
-      "genres": [
-        "Ciencia ficción",
-        "Acción",
-        "Aventura"
-      ],
-      "cast": "Tom Holland, Sadie Sink, Tramell Tillman, Zendaya, Jacob Batalon",
-      "posterUrl": "https://image.tmdb.org/t/p/original/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/dzeCorl61ZdxbzfnciUkrc8JSZj.jpg",
-      "slug": "spider-man-brand-new-day",
-      "tmdbId": "969681",
-      "type": "movie",
-      "duration": "145 min"
     }
   ],
   "seriesHero": [
@@ -216,6 +216,79 @@
       "seeMoreSlug": "ultimas",
       "items": [
         {
+          "title": "De Gaulle: Parte 2. Escribo tu nombre",
+          "synopsis": "Desde las barricadas de París hasta las arenas del desierto africano, el pueblo responde al llamado de De Gaulle para liberar su país. Pero, mientras los Aliados deciden el futuro de Francia sin él, la resistencia desafía lo que la Historia parecía haber escrito ya.",
+          "rating": 7.89,
+          "year": "2026",
+          "genres": [
+            "Historia",
+            "Drama",
+            "Guerra"
+          ],
+          "cast": "Simon Abkarian, Niels Schneider, Thierry Lhermitte, Karim Leklou, Anamaria Vartolomei",
+          "posterUrl": "https://image.tmdb.org/t/p/original/jKGThNGZTQoA6FnMZkO3SvZ0bjT.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/xxV9AJ3n5izxUd88UduwroYqXZp.jpg",
+          "slug": "de-gaulle-francia-libre-parte-2",
+          "tmdbId": "1165369",
+          "type": "movie",
+          "duration": "159 min"
+        },
+        {
+          "title": "De Gaulle: Parte 1. La edad de hierro",
+          "synopsis": "Francia está ocupada por los nazis, pero un hombre se niega a rendirse. Sin tropas, sin país y movido por una convicción inquebrantable, el general De Gaulle intenta convencer al mundo de que la batalla por su país aún no ha terminado.",
+          "rating": 7.78,
+          "year": "2026",
+          "genres": [
+            "Historia",
+            "Drama",
+            "Guerra"
+          ],
+          "cast": "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel, Mathieu Kassovitz",
+          "posterUrl": "https://image.tmdb.org/t/p/original/s4odbYgpVyOVXENYobHztEzy3PS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+          "slug": "la-bataille-de-gaulle-lage-de-fer",
+          "tmdbId": "1165366",
+          "type": "movie",
+          "duration": "158 min"
+        },
+        {
+          "title": "Artificial",
+          "synopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Andrew Garfield, Юра Борисов, Jason Schwartzman, Cooper Koch, Cooper Hoffman",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+          "slug": "artificial",
+          "tmdbId": "1492198",
+          "type": "movie",
+          "duration": "141 min"
+        },
+        {
+          "title": "Angry Birds 3: La Pelicula",
+          "synopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
+          "rating": 6.98,
+          "year": "2026",
+          "genres": [
+            "Animación",
+            "Aventura",
+            "Comedia",
+            "Familia",
+            "Ciencia ficción"
+          ],
+          "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Emma Myers, Walker Scobell",
+          "posterUrl": "https://image.tmdb.org/t/p/original/sfsPbkzjah7V4Buus5EYmi0b2Hk.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+          "slug": "angry-birds-3-la-pelicula",
+          "tmdbId": "1300926",
+          "type": "movie",
+          "duration": "96 min"
+        },
+        {
           "title": "Verão da Lata",
           "synopsis": "In 1987, two police officers with polar-opposite personalities must team up for the biggest case of their lives when thousands of cans filled with marijuana wash up on Brazilian beaches, threatening to plunge the country into total chaos.",
           "rating": 0,
@@ -317,73 +390,6 @@
           "tmdbId": "1243741",
           "type": "movie",
           "duration": "91 min"
-        },
-        {
-          "title": "A Toda Madre",
-          "synopsis": "Cuando Martín se entera de que su madre se va a casar con Juan, el acosador que le atormentaba de niño, hace lo que cualquier hijo haría: sabotear la boda... acostándose con la madre de Juan.",
-          "rating": 8,
-          "year": "2026",
-          "genres": [
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Hugo 'El Cojo Feliz', Ricardo Pérez, Lourdes Echevarría, Jaro Hernandez, Bombón Rodman",
-          "posterUrl": "https://image.tmdb.org/t/p/original/WMMSmmsZMqYsxYo88xD65IGLtu.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/uEPambGmvBah566FHlTRwCdegRu.jpg",
-          "slug": "a-toda-madre",
-          "tmdbId": "1661441",
-          "type": "movie",
-          "duration": "88 min"
-        },
-        {
-          "title": "Enjambre",
-          "synopsis": "Lluc  lo ha perdido todo cuando Alba  le ofrece una salida: integrarse en una aldea aislada donde un grupo de desheredados convive en aparente armonía. Lluc se agarra a esta segunda oportunidad, aprende a vivir bajo las normas comunitarias y encuentra el amor de Silvia. Pero el espejismo se resquebraja, revelando la perversión del sistema creado por Alba y los oscuros secretos de su origen. En su intento por recuperar su libertad, Lluc se juega lo único que le queda: su vida.",
-          "rating": 6.44,
-          "year": "2026",
-          "genres": [
-            "Suspenso",
-            "Misterio"
-          ],
-          "cast": "Pablo Molinero, María Maroto, Pablo Derqui, Gloria March, Marta Belenguer",
-          "posterUrl": "https://image.tmdb.org/t/p/original/kcRsKLIYiFI9L9F1ukhuRfImLPl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/AlguUdXIzn6BWhBT4IrRXLEdIhR.jpg",
-          "slug": "enjambre",
-          "tmdbId": "1740328",
-          "type": "movie",
-          "duration": "100 min"
-        },
-        {
-          "title": "Secretos del deporte (Reino Unido): El milagro de Estambul",
-          "synopsis": "En la media parte de la final de la Liga de Campeones de 2005, el Liverpool perdía por 3-0. Lo que pasó después hizo historia, como recuerdan los jugadores en este documental.",
-          "rating": 7.1,
-          "year": "2026",
-          "genres": [
-            "Documental",
-            "Historia"
-          ],
-          "cast": "Jamie Carragher, Steven Gerrard, Rafael Benítez, Jerzy Dudek, Didi Hamann",
-          "posterUrl": "https://image.tmdb.org/t/p/original/qh9NoE5FtvzS93WI03WslBgFN2U.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
-          "slug": "secretos-del-deporte-reino-unido-el-milagro-de-estambul",
-          "tmdbId": "1684244",
-          "type": "movie",
-          "duration": "78 min"
-        },
-        {
-          "title": "Licantropo",
-          "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
-          "rating": 7.63,
-          "year": "2026",
-          "genres": [
-            "Terror"
-          ],
-          "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp, Vidal Arzoni, Ralph Ineson",
-          "posterUrl": "https://image.tmdb.org/t/p/original/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/1FJ1T657TcQFqavlf4blZayajOr.jpg",
-          "slug": "licantropo",
-          "tmdbId": "1421903",
-          "type": "movie",
-          "duration": "120 min"
         }
       ]
     },
@@ -443,6 +449,23 @@
           "duration": "113 min"
         },
         {
+          "title": "Artificial",
+          "synopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+          "rating": 7.3,
+          "year": "2026",
+          "genres": [
+            "Drama",
+            "Comedia"
+          ],
+          "cast": "Andrew Garfield, Юра Борисов, Jason Schwartzman, Cooper Koch, Cooper Hoffman",
+          "posterUrl": "https://image.tmdb.org/t/p/original/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/Aq3Tlm44enzAL8imUMskqRLQbrw.jpg",
+          "slug": "artificial",
+          "tmdbId": "1492198",
+          "type": "movie",
+          "duration": "141 min"
+        },
+        {
           "title": "Un partido aparte",
           "synopsis": "Raghav, un antiguo jugador de críquet que se separa de su esposa Ria, se convierte en el entrenador de Armaan, una estrella del críquet en ascenso. Las complicaciones surgen cuando Ria siente algo por Armaan, creando un triángulo amoroso.",
           "rating": 10,
@@ -496,11 +519,11 @@
         {
           "title": "Angry Birds 3: La Pelicula",
           "synopsis": "Red se enfrenta a su mayor desafío hasta la fecha: sobrevivir a la paternidad mientras salva el mundo.",
-          "rating": 7,
+          "rating": 6.98,
           "year": "2026",
           "genres": [
-            "Aventura",
             "Animación",
+            "Aventura",
             "Comedia",
             "Familia",
             "Ciencia ficción"
@@ -548,22 +571,6 @@
           "tmdbId": "1145110",
           "type": "movie",
           "duration": "197 min"
-        },
-        {
-          "title": "Felicidades",
-          "synopsis": "Un marido intenta evitar una crisis de pareja organizando una celebración especial de cumpleaños para su esposa. Lo que debería ser una noche perfecta se convierte en caos con la llegada de una vidente. Los invitados quedan atrapados en sus propias mentiras dentro de una casa que parece tener vida propia.",
-          "rating": 7.5,
-          "year": "2026",
-          "genres": [
-            "Comedia"
-          ],
-          "cast": "Griselda Siciliani, Benjamín Vicuña, Violeta Urtizberea, Mike Amigorena, Martín Garabal",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/t5x49EhdIzWTn6VKZt94IFxYZd1.jpg",
-          "slug": "felicidades",
-          "tmdbId": "1619544",
-          "type": "movie",
-          "duration": "86 min"
         }
       ]
     }
@@ -574,6 +581,72 @@
       "type": "series",
       "seeMoreSlug": "ultimas-series",
       "items": [
+        {
+          "title": "NCIS: Nueva York",
+          "synopsis": "El legendario agente del NCIS Sam Hanna regresa a la oficina local de su ciudad natal en Nueva York y se une a un agente rebelde para dirigir un nuevo equipo en misiones de alto riesgo destinadas a defender una de las ciudades y puertos más importantes del mundo.",
+          "rating": 6.85,
+          "year": "2026",
+          "genres": [
+            "Crimen",
+            "Drama"
+          ],
+          "cast": "LL Cool J, Scott Caan, Jennifer Beals, Jacqueline Byers, Devin Druid",
+          "posterUrl": "https://image.tmdb.org/t/p/original/ifmi1Rr9v2qckSsxhNiQIVLE51p.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/wLL8oRsz9XGFQpnCpgi8S0Pj6sO.jpg",
+          "slug": "ncis-nueva-york",
+          "tmdbId": "319800",
+          "type": "series"
+        },
+        {
+          "title": "Solo asesinatos en el edificio",
+          "synopsis": "Tres extraños que comparten la obsesión por los crímenes reales y de repente se ven envueltos en uno al investigar la misteriosa muerte de un vecino en su edificio de Nueva York.",
+          "rating": 8.4,
+          "year": "2021",
+          "genres": [
+            "Comedia",
+            "Misterio",
+            "Crimen"
+          ],
+          "cast": "Steve Martin, Martin Short, Selena Gómez",
+          "posterUrl": "https://image.tmdb.org/t/p/original/AaQuoyvGkAH9RpL3QWxLRswpoVl.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+          "slug": "solo-asesinatos-en-el-edificio",
+          "tmdbId": "107113",
+          "type": "series"
+        },
+        {
+          "title": "Mono malo",
+          "synopsis": "Un detective convertido en inspector de restaurantes en el sur de Florida se ve arrastrado a un mundo de codicia y corrupción cuando un turista encuentra un brazo amputado mientras pescaba. Y sí, hay un mono.",
+          "rating": 7.2,
+          "year": "2024",
+          "genres": [
+            "Comedia",
+            "Crimen"
+          ],
+          "cast": "Vince Vaughn, Natalie Martinez, John Ortiz, Charlotte Lawrence, John Malkovich",
+          "posterUrl": "https://image.tmdb.org/t/p/original/rE8D4fwfB3elFSSD7gPQzB9fmmE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+          "slug": "mono-malo",
+          "tmdbId": "130853",
+          "type": "series"
+        },
+        {
+          "title": "Eternally Yours",
+          "synopsis": "La historia se centra en Liz y Charles, dos vampiros que viven en el Seattle actual. Tras cinco siglos de relación, su apasionado romance se ha convertido en una rutina monótona y aburrida. Su vida da un giro cuando su hija se enamora y comienza a salir con un humano común y corriente, en lugar de elegir a otro vampiro.",
+          "rating": 8.2,
+          "year": "2026",
+          "genres": [
+            "Comedia",
+            "Ciencia ficción",
+            "Fantasía"
+          ],
+          "cast": "Ed Weeks, Allegra Edwards, Jaren Lewison, Helen J. Shen, Parker Young",
+          "posterUrl": "https://image.tmdb.org/t/p/original/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/original/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+          "slug": "eternally-yours",
+          "tmdbId": "313630",
+          "type": "series"
+        },
         {
           "title": "Legítima defensa",
           "synopsis": "Recién salido de la facultad de derecho, Rudy Baylor se enfrenta al magnate de los tribunales Leo Drummond y a su novia, Sarah. Rudy, junto con su jefe, Bruiser, y su desaliñado asistente legal, Deck, destapa dos conspiraciones relacionadas con la misteriosa muerte del hijo de su cliente.",
@@ -667,69 +740,6 @@
           "backdropUrl": "https://image.tmdb.org/t/p/original/dyTzrmDkl2lcV7vd9YvP2CKvwKX.jpg",
           "slug": "a-paso-lento-e-intenso",
           "tmdbId": "256726",
-          "type": "series"
-        },
-        {
-          "title": "Secreto Millonario",
-          "synopsis": "En este reality de estrategia y engaño, doce famosos deben descubrir quién es el millonario que se esconde entre ellos para quedarse con el dinero y ganar el juego.",
-          "rating": 7,
-          "year": "2026",
-          "genres": [],
-          "cast": "Adela Micha",
-          "posterUrl": "https://image.tmdb.org/t/p/original/rOAOa49GG0eXyGG400Nq7tyZaDw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/cpUPXsazI0qThSRNopm0QA8726V.jpg",
-          "slug": "secreto-millonario",
-          "tmdbId": "344510",
-          "type": "series"
-        },
-        {
-          "title": "Frisco King",
-          "synopsis": "El gánster de Nueva Orleans, Russell Lee Washington Jr., llega a Frisco, Texas, donde transforma pequeños negocios ilícitos en grandes empresas, con la ayuda de un ambicioso protegido, un chófer leal y una creciente red de socios excéntricos.",
-          "rating": 8.3,
-          "year": "2026",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Comedia"
-          ],
-          "cast": "Samuel L. Jackson, Asa Germann, Kai Caster, Savanna Gann, Lilah Pate",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-          "slug": "frisco-king",
-          "tmdbId": "296244",
-          "type": "series"
-        },
-        {
-          "title": "Dexter: Resurrección",
-          "synopsis": "Dexter Morgan despierta de un coma de diez semanas y, mientras comienza una dolorosa recuperación, se entera de que su hijo Harrison Morgan ha huido a Nueva York. Tanto el padre como el hijo se sienten más cerca de enfrentarse a la oscuridad de la que han intentado escapar.",
-          "rating": 8.57,
-          "year": "2025",
-          "genres": [
-            "Crimen",
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Michael C. Hall, Uma Thurman, Jack Alcott, Dan Stevens, Bokeem Woodbine",
-          "posterUrl": "https://image.tmdb.org/t/p/original/9g3aBbdil24htceqmx7xLdFISOj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-          "slug": "dexter-resurreccion",
-          "tmdbId": "259909",
-          "type": "series"
-        },
-        {
-          "title": "Yellowjackets",
-          "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
-          "rating": 7.4,
-          "year": "2021",
-          "genres": [
-            "Drama",
-            "Misterio"
-          ],
-          "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
-          "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-          "slug": "yellowjackets",
-          "tmdbId": "117488",
           "type": "series"
         }
       ]
