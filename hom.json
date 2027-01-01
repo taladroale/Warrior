@@ -36,23 +36,6 @@
       "duration": "150 min"
     },
     {
-      "title": "Digger",
-      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.4,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
-      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "slug": "digger",
-      "tmdbId": "1248832",
-      "type": "movie",
-      "duration": "129 min"
-    },
-    {
       "title": "Los Juegos del Hambre: Amanecer en la cosecha",
       "synopsis": "Explora Panem 24 años antes de la saga de Katniss, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, donde participa un joven Haymitch Abernathy.",
       "rating": 7.31,
@@ -69,6 +52,23 @@
       "tmdbId": "1300968",
       "type": "movie",
       "duration": "159 min"
+    },
+    {
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.4,
+      "year": "2026",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
+      "type": "movie",
+      "duration": "129 min"
     },
     {
       "title": "La Odisea",
@@ -129,7 +129,7 @@
     {
       "title": "Monogatari",
       "synopsis": "Monogatari se centra en Koyomi Araragi, un estudiante de tercer año de instituto que es ahora casi humano después de haber sido vampiro por un tiempo. Un día, una compañera de clase llamada Hitagi Senjōgahara, quien nunca habla con nadie, cae desde una alta escalera en los brazos de Koyomi. Él descubre que Hitagi no pesa casi nada, una contradicción física. A pesar de ser amenazado por ella, Araragi le ofrece su ayuda, y la presenta a Meme Oshino, un hombre excéntrico de mediana edad viviendo en un edificio abandonado que le ayudó a dejar de ser un vampiro.",
-      "rating": 8.06,
+      "rating": 8.1,
       "year": "2009",
       "genres": [
         "Animación",
@@ -139,7 +139,7 @@
       ],
       "cast": "Hiroshi Kamiya, Chiwa Saito, Yui Horie, Maaya Sakamoto, Satsuki Yukino",
       "posterUrl": "https://image.tmdb.org/t/p/original/f7rhm0NuroxwC8OTVgmNJlsoc4W.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/cHII6sQ91q8H5EMONKCwCQMauCP.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/4GHrNIqfM12P7YeIrsUqYbv3dy9.jpg",
       "slug": "monogatari",
       "tmdbId": "46195",
       "type": "series"
@@ -162,50 +162,48 @@
       "type": "series"
     },
     {
-      "title": "From",
-      "synopsis": "Desvela el misterio de un pueblo de pesadilla en el centro de Norteamérica que atrapa a todos los que entran. Mientras los residentes involuntarios luchan por mantener una sensación de normalidad y buscan una salida, también deben sobrevivir a las amenazas del bosque circundante, incluidas las aterradoras criaturas que salen cuando se pone el sol.",
-      "rating": 8.5,
-      "year": "2022",
+      "title": "Black Snow",
+      "synopsis": "En 1995, Isabel Baker, de diecisiete años, fue asesinada. El crimen conmocionó al pequeño pueblo de Ashford y devastó a la comunidad australiana de isleños del Mar del Sur de Isabel.",
+      "rating": 7,
+      "year": "2023",
       "genres": [
-        "Misterio",
+        "Crimen"
+      ],
+      "cast": "",
+      "posterUrl": "https://image.tmdb.org/t/p/original/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
+      "slug": "black-snow",
+      "tmdbId": "210178",
+      "type": "series"
+    },
+    {
+      "title": "El cuerpo",
+      "synopsis": "La noche de Halloween, un grupo de baile femenino lidia con remordimientos, deseos impuros y visiones fantasmales cuando una novatada sale endemoniadamente mal.",
+      "rating": 7.9,
+      "year": "2026",
+      "genres": [
         "Drama",
         "Ciencia ficción",
         "Fantasía"
       ],
-      "cast": "Harold Perrineau, Catalina Sandino Moreno, Ricky He, David Alpay, Chloe Van Landschoot",
-      "posterUrl": "https://image.tmdb.org/t/p/original/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "slug": "from",
-      "tmdbId": "124364",
-      "type": "series"
-    },
-    {
-      "title": "Sticks: Cracks del golf",
-      "synopsis": "Pryce Cahill estaba destinado al olimpo del golf, pero una crisis en pleno partido acabó con su carrera. Ahora sobrevive como puede y se entrega en cuerpo y alma para entrenar a Santi, un genio adolescente con un potencial inmenso... y quizá salvarse a sí mismo.",
-      "rating": 7.43,
-      "year": "2025",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Owen Wilson, Peter Dager, Lilli Kay, Mariana Treviño, Timothy Olyphant",
-      "posterUrl": "https://image.tmdb.org/t/p/original/h2eNJ4FaLhBIMoFbqrYID3BPyc5.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
-      "slug": "sticks-cracks-del-golf",
-      "tmdbId": "248830",
+      "cast": "Kristina Bogic, Sara Boustany, Geena Meszaros, Nnamdi Asomugha, Louisa Krause",
+      "posterUrl": "https://image.tmdb.org/t/p/original/7GGL8WPqFzBSK3DBVuW7MVBna4g.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "slug": "el-cuerpo",
+      "tmdbId": "291507",
       "type": "series"
     },
     {
       "title": "The Pitt",
       "synopsis": "The Pitt ofrece una visión realista de los retos a los que se enfrenta el personal sanitario en los Estados Unidos de hoy, visto a través de la lente de los héroes de primera línea que trabajan en un hospital de la actualidad en Pittsburgh, Pensilvania.",
-      "rating": 8.74,
+      "rating": 8.71,
       "year": "2025",
       "genres": [
         "Drama"
       ],
-      "cast": "Noah Wyle, Patrick Ball, Katherine LaNasa, Supriya Ganesh, Fiona Dourif",
+      "cast": "Noah Wyle, Patrick Ball, Katherine LaNasa, Fiona Dourif, Taylor Dearden",
       "posterUrl": "https://image.tmdb.org/t/p/original/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/z3BkMbCy5ajZPMyKEUwsPHuz2cV.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/7Sgo1XdCrIpJpiNsTPMi9vwKSuC.jpg",
       "slug": "the-pitt",
       "tmdbId": "250307",
       "type": "series"
