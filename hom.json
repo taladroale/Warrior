@@ -54,23 +54,6 @@
       "duration": "159 min"
     },
     {
-      "title": "Digger",
-      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
-      "rating": 7.4,
-      "year": "2026",
-      "genres": [
-        "Comedia",
-        "Drama"
-      ],
-      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
-      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
-      "slug": "digger",
-      "tmdbId": "1248832",
-      "type": "movie",
-      "duration": "129 min"
-    },
-    {
       "title": "Spider-Man: Brand New Day",
       "synopsis": "Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de crímenes da lugar a una de las amenazas más poderosas a las que se ha enfrentado.",
       "rating": 8.5,
@@ -89,22 +72,37 @@
       "duration": "145 min"
     },
     {
-      "title": "La Odisea",
-      "synopsis": "Tras la caída de Troya, el legendario rey de Ítaca, Odiseo a.k.a. Ulises, emprende un largo y peligroso viaje para regresar junto a su esposa Penélope y su hijo Telémaco. En el camino deberá enfrentarse a criaturas mitológicas, dioses caprichosos y pruebas que pondrán a prueba su ingenio, su resistencia y su humanidad. Mientras tanto, en Ítaca, el futuro de su reino pende de un hilo ante la creciente amenaza de quienes creen que jamás volverá.",
-      "rating": 8,
+      "title": "Digger",
+      "synopsis": "El hombre más poderoso del mundo se embarca en una misión frenética para demostrar que es el salvador de la humanidad antes de que el desastre que ha desencadenado lo destruya todo.",
+      "rating": 7.4,
       "year": "2026",
       "genres": [
-        "Aventura",
-        "Acción",
-        "Fantasía"
+        "Comedia",
+        "Drama"
       ],
-      "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel",
-      "posterUrl": "https://image.tmdb.org/t/p/original/9aeb5U0saB7Tuu0QITaoENZBxFF.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/twiVn9oFXOVR0uoYgawyEBlnFu8.jpg",
-      "slug": "la-odisea-1368337",
-      "tmdbId": "1368337",
+      "cast": "Tom Cruise, Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg",
+      "posterUrl": "https://image.tmdb.org/t/p/original/koqE0V2IgIPVy5o2vVkoGJvnB8b.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
+      "slug": "digger",
+      "tmdbId": "1248832",
       "type": "movie",
-      "duration": "173 min"
+      "duration": "129 min"
+    },
+    {
+      "title": "Licantropo",
+      "synopsis": "Un relato estremecedor sobre la devoción, la condenación y el diablo que habita en nuestro interior.",
+      "rating": 7.63,
+      "year": "2026",
+      "genres": [
+        "Terror"
+      ],
+      "cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp, Vidal Arzoni, Ralph Ineson",
+      "posterUrl": "https://image.tmdb.org/t/p/original/bzJ1pupikR5SvU6eT0zVlgF0CWP.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/1FJ1T657TcQFqavlf4blZayajOr.jpg",
+      "slug": "licantropo",
+      "tmdbId": "1421903",
+      "type": "movie",
+      "duration": "120 min"
     }
   ],
   "seriesHero": [
@@ -199,18 +197,19 @@
       "type": "series"
     },
     {
-      "title": "Black Snow",
-      "synopsis": "En 1995, Isabel Baker, de diecisiete años, fue asesinada. El crimen conmocionó al pequeño pueblo de Ashford y devastó a la comunidad australiana de isleños del Mar del Sur de Isabel.",
-      "rating": 7,
-      "year": "2023",
+      "title": "Yellowjackets",
+      "synopsis": "Después de un accidente de avión en las profundidades de Ontario, los miembros de un equipo de fútbol femenino son los únicos supervivientes del accidente. Las chicas de secundaria tendrán que luchar por su supervivencia contra los clanes caníbales.",
+      "rating": 7.4,
+      "year": "2021",
       "genres": [
-        "Crimen"
+        "Drama",
+        "Misterio"
       ],
-      "cast": "",
-      "posterUrl": "https://image.tmdb.org/t/p/original/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/original/zqkqT0JGAz1x5cRhyOB069bV6ap.jpg",
-      "slug": "black-snow",
-      "tmdbId": "210178",
+      "cast": "Melanie Lynskey, Tawny Cypress, Sophie Nélisse, Jasmin Savoy Brown, Sophie Thatcher",
+      "posterUrl": "https://image.tmdb.org/t/p/original/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/original/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "slug": "yellowjackets",
+      "tmdbId": "117488",
       "type": "series"
     }
   ],
